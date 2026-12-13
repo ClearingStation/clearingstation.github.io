@@ -226,6 +226,7 @@ p { margin-bottom: 16px; color: var(--text-muted); }
 .footer .logo { color: #fff; }
 .footer p, .footer li { color: rgba(255,255,255,0.75); font-size: 15px; }
 .footer-brand p { margin-top: 16px; max-width: 280px; }
+.footer-brand p a { color: #fff; }
 .footer h4 { margin-bottom: 16px; font: 600 15px var(--font-body); color: #fff; }
 .footer-links { list-style: none; }
 .footer-links li { margin-bottom: 10px; line-height: 1.5; }
