@@ -3,15 +3,9 @@
 # image: photo slug in /images/industries/ (<slug>-640.webp and <slug>-1200.webp, 3:2, Pexels License).
 - name: Physicians & MPCs
   url: /bookkeeping-physicians-winnipeg.html
-  note: Billing remittances, salary vs dividends
+  note: MPC books, salary vs dividends
   image: physicians
   alt: Experienced physician in a white coat writing notes at his office desk
-
-- name: Medical Clinics
-  url: /bookkeeping-medical-clinics-winnipeg.html
-  note: Know what each practitioner earns
-  image: medical-clinics
-  alt: Patients checking in at a medical clinic front desk
 
 - name: Real Estate
   url: /bookkeeping-real-estate-winnipeg.html

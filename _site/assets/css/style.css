@@ -418,3 +418,10 @@ details:target { animation: target-flash 2s var(--ease); }
 .not-found h1 { margin-bottom: 16px; }
 .not-found .lead { margin: 0 auto 32px; }
 .not-found .paths { margin-top: 40px; }
+
+/* Five industry cards on wide screens: 3 + 2, with the last row centred (no empty slot) */
+@media (min-width: 1025px) {
+    .card-grid:has(> .industry:nth-child(5):last-child) { grid-template-columns: repeat(6, 1fr); }
+    .card-grid:has(> .industry:nth-child(5):last-child) > .industry { grid-column: span 2; }
+    .card-grid:has(> .industry:nth-child(5):last-child) > .industry:nth-child(4) { grid-column: 2 / span 2; }
+}
