@@ -1,6 +1,6 @@
 ---
 layout: start
-title: "Catch Up Bookkeeping in Winnipeg | ClearingStation"
+title: "Behind on Your Books? Catch-Up Bookkeeping in Winnipeg, Fixed Price | ClearingStation"
 description: "Behind on your books? Catch up bookkeeping in Winnipeg from $199 per month behind, with one fixed total before we start. No lecture. Free 10-minute call."
 extra_css: /assets/css/start.css
 body_class: accents   # mono section labels, step and FAQ numbers, see start.css
@@ -8,14 +8,14 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
 {% comment %}Catch-up price, from _data/services.yml (the single source).{% endcomment %}
 {% assign catchup = site.data.services | where: "url", page.url | first %}
 
-<!-- Hero: mirror the visitor's situation on the left, lead form on the right -->
+<!-- Hero: mirror the visitor’s situation on the left, lead form on the right -->
 <section class="lp-hero">
     <div class="container">
         <div class="lp-hero-grid">
             <div>
                 <span class="lp-eyebrow">Catch-up bookkeeping &middot; Winnipeg</span>
                 <h1>Months or years behind on your books? <span class="highlight">We can fix that.</span></h1>
-                <p class="lp-lead">Behind is normal, and catching owners up is a big part of what we do. No lecture, no judgment, and you don't need to organize anything before you call.</p>
+                <p class="lp-lead">Behind is normal, and catching owners up is a big part of what we do. No lecture, no judgment, and you don’t need to organize anything before you call.</p>
                 <ul class="lp-checks">
                     <li>{% include icons/check.html size=18 %} {{ catchup.price }}, with one fixed total before we start</li>
                     <li>{% include icons/check.html size=18 %} Which months and documents actually matter (often fewer than you fear)</li>
@@ -29,20 +29,20 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
                 </ul>
             </div>
             <div>
-                {% include lead-form.html source="Catch-up bookkeeping" title="Find Out What Your Catch-Up Costs" intro="Leave your name and how to reach you. Jennifer gets back to you for a quick, judgment-free chat." button="Book My Free Call" note="Free, no obligation. Bring the shoebox as it is." success="Jennifer will call you soon. You don't need to prepare anything. Just tell her where things stand." %}
+                {% include lead-form.html source="Catch-up bookkeeping" title="Find out what your catch-up costs" intro="Leave your name and how to reach you. Jennifer gets back to you for a quick, judgment-free chat." button="Book a free 10-minute call" note="Free, no obligation. Bring the shoebox as it is." success="Jennifer will call you soon. You don’t need to prepare anything. Just tell her where things stand." %}
             </div>
         </div>
     </div>
 </section>
 
-<!-- Who you talk to: Jennifer's portrait and record -->
+<!-- Who you talk to: Jennifer’s portrait and record -->
 {% include sections/jennifer.html note="You talk to Jennifer on the first call. She tells you plainly what your catch-up needs and what it costs. No lecture." %}
 
-<!-- Curiosity: what they learn on the call (promise, don't answer) -->
+<!-- Curiosity: what they learn on the call (promise, don’t answer) -->
 <section class="lp-section">
     <div class="container">
         <span class="lp-eyebrow">The first call</span>
-        <h2>What you'll find out on a 10-minute call</h2>
+        <h2>What you’ll find out on a <span class=nowrap>10-minute</span> call</h2>
         <p class="lp-sub">Every catch-up is different. On the call, Jennifer looks at your situation and tells you:</p>
         <div class="lp-cards">
             <div class="lp-card">
@@ -70,7 +70,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
     <div class="container">
         <span class="lp-eyebrow">How it works</span>
         <h2>How catch-up bookkeeping works</h2>
-        <p class="lp-sub">You don't sort, scan or label anything first. We start from wherever you are.</p>
+        <p class="lp-sub">You don’t sort, scan or label anything first. We start from wherever you are.</p>
         <div class="lp-cards">
             <div class="lp-card">
                 <span class="lp-num">Step 01</span>
@@ -120,8 +120,8 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
             <h2>Catch up bookkeeping price</h2>
             <div class="lp-amount">{{ catchup.price }}</div>
             <p>You pay for each month of books we bring current. Six months behind starts at ${{ catchup.price_month | times: 6 }}. Busy months with many transactions cost more, so Jennifer confirms one fixed total on the call. No hourly surprises.</p>
-            <p>Once you're current, monthly plans start from $299/month to keep you there, with a dedicated bookkeeper and GST/PST filing included.</p>
-            <a href="#lead" class="btn btn-primary">Book My Free Call {% include icons/arrow-right.html size=18 %}</a>
+            <p>Once you’re current, monthly plans start from $299/month to keep you there, with a dedicated bookkeeper and GST/PST filing included.</p>
+            <a href="#lead" class="btn btn-primary">Book a free 10-minute call {% include icons/arrow-right.html size=18 %}</a>
         </div>
     </div>
 </section>
@@ -144,7 +144,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
                 <p>{{ catchup.price }}. Six months behind starts at ${{ catchup.price_month | times: 6 }}. The total depends on how many transactions you have, so we confirm one fixed price on a free call before we start. To stay current afterwards, monthly plans start from $299/month.</p>
             </details>
             <details>
-                <summary>I'm years behind on bookkeeping. Is it too late?</summary>
+                <summary>I’m years behind on bookkeeping. Is it too late?</summary>
                 <p>No. We have helped businesses that were years behind get current and stay that way. We assess your situation, recover missing documents and file or amend overdue taxes.</p>
             </details>
             <details>
@@ -172,7 +172,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
     <div class="container lp-narrow">
         <h2>Find out your number in 10 minutes</h2>
         <p>Your fixed catch-up price, how fast it can be done, and what you really need to find. No lecture, no obligation.</p>
-        <a href="#lead" class="btn btn-primary">Book My Free Call {% include icons/arrow-right.html size=18 %}</a>
+        <a href="#lead" class="btn btn-primary">Book a free 10-minute call {% include icons/arrow-right.html size=18 %}</a>
         <a href="tel:{{ site.phone_raw }}" class="btn btn-phone">{% include icons/phone.html size=18 %} {{ site.phone }}</a>
     </div>
 </section>
@@ -184,8 +184,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
   "@graph": [
     {
       "@type": "AccountingService",
-      "name": "ClearingStation Ltd.",
-      "url": "https://www.clearingstation.ca/catch-up-bookkeeping-winnipeg.html",
+      {% include brand-schema.html %}
       "telephone": "+1-204-381-9308",
       "address": {
         "@type": "PostalAddress",

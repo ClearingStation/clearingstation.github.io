@@ -42,6 +42,7 @@ exclude:
   - "*.zip"
   - blog/            # blog is off for now (index and posts), see the note at "Build settings"
   - clearingstation.ca-Performance-on-Search-2026-01-29
+  - searchconsole   # Search Console exports, not for the public site
   - invoice-details.html
   - plumbing_invoice.html
   - view_invoice.html
@@ -68,5 +69,20 @@ region: MB
 postal_code: R3T 1Y6
 geo_lat: 49.8252385
 geo_lng: -97.1690497
+# Brand names for the schema (alternateName). People search both spellings.
+# Use "ClearingStation Ltd." as the name on every directory listing (NAP).
+brand_names: ["ClearingStation", "Clearing Station", "ClearingStation Bookkeeping"]
+# Official profiles of the business (schema sameAs). Add each new listing here,
+# with the same name, address and phone as above.
+same_as:
+  - "https://maps.google.com/?cid=10320793734458170957"   # Google Business Profile
 # Google Business reviews (the "5.0 on Google" lines link here).
 google_reviews_url: "https://www.google.com/maps/place/ClearingStation+Ltd.+Bookkeeping+%26+Accounting+Services/@49.8252385,-97.1716246,770m/data=!3m2!1e3!5s0x52ea743dcb763bad:0x616d1bbbdb27681a!4m8!3m7!1s0x47f090c3808364f9:0x8f3ad3383674de4d!8m2!3d49.8252385!4d-97.1690497!9m1!1b1!16s%2Fg%2F11whrtq1xt"
+
+# Top banner on every page (_includes/promo-banner.html). Delete these lines to remove it.
+# Shown only while the site build date is on or before promo.until.
+promo:
+  text: "Start 2027 caught up. 15% off catch-up and year-end work until Jan 31"
+  short: "Start 2027 caught up. 15% off until Jan 31"   # phones
+  url: /catch-up-bookkeeping-winnipeg.html
+  until: "2027-01-31"

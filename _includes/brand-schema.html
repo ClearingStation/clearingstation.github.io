@@ -1,0 +1,11 @@
+{% comment %}
+The business identity, the same on every page, so Google sees one entity.
+Used inside each AccountingService JSON block (seo.html and the landing pages).
+Names and profile links come from _config.yml (brand_names, same_as).
+{% endcomment %}
+"@id": "{{ '/#business' | absolute_url }}",
+      "name": {{ site.title | jsonify }},
+      "legalName": {{ site.title | jsonify }},
+      "alternateName": {{ site.brand_names | jsonify }},
+      "url": "{{ '/' | absolute_url }}",
+      "sameAs": {{ site.same_as | jsonify }},

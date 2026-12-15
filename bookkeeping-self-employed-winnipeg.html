@@ -12,7 +12,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
         <div class="lp-hero-grid">
             <div>
                 <span class="lp-eyebrow">Self-employed bookkeeping &middot; Winnipeg</span>
-                <h1>Bookkeeping for Freelancers and Self-Employed in Winnipeg &mdash; <span class="highlight">No Surprise Tax Bill in April</span></h1>
+                <h1>Bookkeeping for freelancers and self-employed in Winnipeg &mdash; <span class="highlight">no surprise tax bill in April</span></h1>
                 <p class="lp-lead">No employer takes tax off your pay now. Your T2125, GST and receipts are all on you. We keep your books and tell you what you can claim.</p>
                 <ul class="lp-checks">
                     <li>{% include icons/check.html size=18 %} How to keep business and personal money apart</li>
@@ -27,19 +27,19 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
                 </ul>
                 {% include sections/industry-photo.html %}
             </div>
-            {% include lead-form.html source="Industry: self-employed" title="Book a Free 10-Minute Call About Your Self-Employed Taxes" intro="Leave your name and how to reach you. Jennifer gets back to you and answers your self-employed tax questions in plain words." button="Book My Free Call" note="Free &middot; No obligation &middot; No papers needed for the call" success="Thank you. Jennifer will call you soon. Have a rough idea of what you earned this year." %}
+            {% include lead-form.html source="Industry: self-employed" title="Book a free <span class=nowrap>10-minute</span> call about your self-employed taxes" intro="Leave your name and how to reach you. Jennifer gets back to you and answers your self-employed tax questions in plain words." button="Book a free 10-minute call" note="Free &middot; No obligation &middot; No papers needed for the call" success="Thank you. Jennifer will call you soon. Have a rough idea of what you earned this year." %}
         </div>
     </div>
 </section>
 
-<!-- Who you talk to: Jennifer's portrait and record -->
+<!-- Who you talk to: Jennifer’s portrait and record -->
 {% include sections/jennifer.html note="You talk to Jennifer on the first call. She tells you plainly what your books and your tax return need and what it costs." %}
 
 <!-- Curiosity block: freelancer-specific open loops the call closes -->
 <section class="lp-section">
     <div class="container lp-narrow">
         <span class="lp-eyebrow">The first call</span>
-        <h2>What You'll Find Out on a 10-Minute Call</h2>
+        <h2>What you’ll find out on a <span class=nowrap>10-minute</span> call</h2>
         <p class="lp-sub">Jennifer asks what you do and roughly what you earn. Then she tells you:</p>
         <div class="lp-cards">
             <div class="lp-card">
@@ -66,7 +66,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
 <section class="lp-section alt">
     <div class="container">
         <span class="lp-eyebrow">How it works</span>
-        <h2>How Self-Employed Bookkeeping Works With Us</h2>
+        <h2>How self-employed bookkeeping works with us</h2>
         <p class="lp-sub">Three steps. No accounting words, no software to learn.</p>
         <div class="lp-cards">
             <div class="lp-card">
@@ -93,7 +93,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
 <section class="lp-section">
     <div class="container lp-narrow">
         <span class="lp-eyebrow">Fees</span>
-        <h2>What Self-Employed Tax Help Costs</h2>
+        <h2>What self-employed tax help costs</h2>
         <p class="lp-sub">Many freelancers only need the yearly return. We tell you on the call if that is you.</p>
         <div class="lp-prices">
             {% include sections/tax-prices.html keys="self,self-books" %}
@@ -121,7 +121,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
 <section class="lp-section alt">
     <div class="container lp-narrow lp-faq">
         <span class="lp-eyebrow">Common questions</span>
-        <h2>Self-Employed Tax in Winnipeg: FAQ</h2>
+        <h2>Self-employed tax in Winnipeg: FAQ</h2>
         <details>
             <summary>When is the self-employed tax deadline in Manitoba?</summary>
             <p>If you or your spouse are self-employed, your personal return is due June 15. Any balance owing is still due April 30. Interest starts on unpaid tax after April 30.</p>
@@ -156,9 +156,9 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
 <!-- Final call to action: restate the hook -->
 <section class="lp-final">
     <div class="container lp-narrow">
-        <h2>Get Your Books Ready Before April</h2>
+        <h2>Get your books ready before April</h2>
         <p>Take 10 minutes. Jennifer tells you whether you need GST and which costs you can claim.</p>
-        <a href="#lead" class="btn btn-primary">Book My Free Call {% include icons/arrow-right.html size=18 %}</a>
+        <a href="#lead" class="btn btn-primary">Book a free 10-minute call {% include icons/arrow-right.html size=18 %}</a>
         <a href="tel:{{ site.phone_raw }}" class="btn btn-phone">{% include icons/phone.html size=18 %} {{ site.phone }}</a>
     </div>
 </section>
@@ -170,8 +170,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
   "@graph": [
     {
       "@type": "AccountingService",
-      "name": "ClearingStation Ltd.",
-      "url": "https://www.clearingstation.ca/bookkeeping-self-employed-winnipeg.html",
+      {% include brand-schema.html %}
       "telephone": "+1-204-381-9308",
       "address": {
         "@type": "PostalAddress",

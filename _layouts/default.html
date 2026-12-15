@@ -11,12 +11,22 @@
     {% include footer.html %}
     {% include floating-cta.html %}
 
-    <!-- Header scroll effect -->
+    <!-- Header shadow after the first 50px of scroll: watch a 1px marker instead of every scroll event -->
+    <div id="top-marker" style="position:absolute;top:50px;height:1px;width:1px" aria-hidden="true"></div>
     <script>
-        var header = document.getElementById('header');
-        window.addEventListener('scroll', function() {
-            header.classList.toggle('scrolled', window.scrollY > 50);
-        });
+        new IntersectionObserver(function (e) {
+            document.getElementById('header').classList.toggle('scrolled', !e[0].isIntersecting);
+        }).observe(document.getElementById('top-marker'));
+
+        // Phone call bar: hidden while the hero's own call button is on screen, so the number shows only once.
+        // Pages without a hero call button show the bar at once.
+        (function () {
+            var bar = document.querySelector('.call-bar'), heroCall = document.querySelector('.hero .btn-call');
+            if (!bar || !heroCall) return;
+            new IntersectionObserver(function (e) {
+                bar.classList.toggle('is-hidden', e[0].isIntersecting || e[0].boundingClientRect.top > 0);
+            }).observe(heroCall);
+        })();
     </script>
 </body>
 </html>

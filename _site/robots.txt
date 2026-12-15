@@ -6,6 +6,7 @@ Disallow: /*.pdf$
 Disallow: /*.zip$
 Disallow: /database.org
 Disallow: /worker/
+Disallow: /api/
 Disallow: /searchconsole/
 Disallow: /clearingstation.ca-Performance-on-Search-2026-01-29/
 

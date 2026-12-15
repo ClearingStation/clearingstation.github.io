@@ -1,5 +1,6 @@
 <!-- Mobile call bar (phones only): a labelled, full-width tap-to-call at the bottom of every page -->
-<a href="tel:{{ site.phone_raw }}" class="call-bar">
+{% comment %}Home page: starts hidden, shown by the script in _layouts/default.html once the hero call button scrolls away.{% endcomment %}
+<a href="tel:{{ site.phone_raw }}" class="call-bar{% if page.url == '/' %} is-hidden{% endif %}">
     {% include icons/phone.html size=22 %}
     <span><strong>Call Jennifer &middot; {{ site.phone }}</strong><small>She answers {{ site.answer_hours }}</small></span>
 </a>

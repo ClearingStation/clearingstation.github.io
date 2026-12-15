@@ -10,8 +10,8 @@
 
 
 
-<title>Bookkeeping Services in Winnipeg | Tax & Payroll | ClearingStation</title>
-<meta name="description" content="Bookkeeping, tax filing and payroll for Manitoba businesses, from $299/month. One dedicated in-house bookkeeper who replies within 24 hours. Free 10-minute call.">
+<title>Winnipeg Accountant | Catch-Up Bookkeeping, Tax & Payroll | ClearingStation</title>
+<meta name="description" content="Behind on your books? A Winnipeg accountant who catches you up at one fixed price, with no lecture. Then monthly bookkeeping from $299, tax and payroll. Free 10-minute call.">
 <link rel="canonical" href="https://www.clearingstation.ca/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 
@@ -19,8 +19,8 @@
 <meta property="og:site_name" content="ClearingStation Ltd.">
 <meta property="og:locale" content="en_CA">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Bookkeeping Services in Winnipeg | Tax &amp; Payroll | ClearingStation">
-<meta property="og:description" content="Bookkeeping, tax filing and payroll for Manitoba businesses, from $299/month. One dedicated in-house bookkeeper who replies within 24 hours. Free 10-minute call.">
+<meta property="og:title" content="Winnipeg Accountant | Catch-Up Bookkeeping, Tax &amp; Payroll | ClearingStation">
+<meta property="og:description" content="Behind on your books? A Winnipeg accountant who catches you up at one fixed price, with no lecture. Then monthly bookkeeping from $299, tax and payroll. Free 10-minute call.">
 <meta property="og:url" content="https://www.clearingstation.ca/">
 <meta property="og:image" content="https://www.clearingstation.ca/images/optimized/jennifer.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -32,10 +32,15 @@
 {
   "@context": "https://schema.org",
   "@type": "AccountingService",
-  "@id": "https://www.clearingstation.ca/#business",
-  "name": "ClearingStation Ltd.",
-  "description": "Expert bookkeeping, tax filing & payroll for Manitoba businesses.",
-  "url": "https://www.clearingstation.ca/",
+  
+"@id": "https://www.clearingstation.ca/#business",
+      "name": "ClearingStation Ltd.",
+      "legalName": "ClearingStation Ltd.",
+      "alternateName": ["ClearingStation","Clearing Station","ClearingStation Bookkeeping"],
+      "url": "https://www.clearingstation.ca/",
+      "sameAs": ["https://maps.google.com/?cid=10320793734458170957"],
+
+  "description": "Winnipeg accountant: bookkeeping, tax filing & payroll for Manitoba businesses.",
   "image": "https://www.clearingstation.ca/images/optimized/jennifer.jpg",
   "telephone": "+12043819308",
   "email": "support@clearingstation.ca",
@@ -56,10 +61,24 @@
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Monthly Bookkeeping", "url": "https://www.clearingstation.ca/monthly-bookkeeping-winnipeg.html" } },
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Catch-Up Bookkeeping", "url": "https://www.clearingstation.ca/catch-up-bookkeeping-winnipeg.html" } },
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bookkeeping + Payroll", "url": "https://www.clearingstation.ca/bookkeeping-payroll-winnipeg.html" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tax Filing", "url": "https://www.clearingstation.ca/tax-filing-winnipeg.html" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tax Accountant", "url": "https://www.clearingstation.ca/tax-filing-winnipeg.html" } },
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CRA Audit Support", "url": "https://www.clearingstation.ca/cra-audit-support-winnipeg.html" } },
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Online Bookkeeping", "url": "https://www.clearingstation.ca/online-bookkeeping-manitoba.html" } }
   ]
+}
+</script>
+
+
+
+<!-- Structured data: the site name Google shows in results (home page only) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ClearingStation Ltd.",
+  "alternateName": ["ClearingStation","Clearing Station","ClearingStation Bookkeeping"],
+  "url": "https://www.clearingstation.ca/",
+  "publisher": { "@id": "https://www.clearingstation.ca/#business" }
 }
 </script>
 
@@ -73,9 +92,11 @@
 <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+<!-- Browser bar on phones in the brand navy -->
+<meta name="theme-color" content="#1a365d">
+<!-- Self-hosted variable fonts (assets/fonts, @font-face in style.css). Preload the two upright ones the first screen uses. -->
+<link rel="preload" href="/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/style.css">
 
 
@@ -99,6 +120,12 @@
     <!-- Sticky header. Links from _data/nav.yml; active link via page.nav_active front matter.
      A link with "dropdown: <file>" lists that _data file's entries: on hover/focus (desktop), inline (mobile menu). -->
 <header class="header" id="header">
+    <!-- Top banner, text and end date from site.promo in _config.yml. Checked at build time. -->
+
+
+<a class="promo-banner" href="/catch-up-bookkeeping-winnipeg.html"><span class="promo-long">Start 2027 caught up. 15% off catch-up and year-end work until Jan 31</span><span class="promo-short">Start 2027 caught up. 15% off until Jan 31</span> &rarr;</a>
+
+
     <div class="container">
         <div class="header-inner">
             <a href="/" class="logo">ClearingStation</a>
@@ -123,7 +150,7 @@
                             
                             <li><a href="/bookkeeping-payroll-winnipeg.html"><strong>Bookkeeping + Payroll</strong><span>Pay runs, remittances, T4s and ROEs</span></a></li>
                             
-                            <li><a href="/tax-filing-winnipeg.html"><strong>Tax Filing</strong><span>Personal, self-employed and corporate</span></a></li>
+                            <li><a href="/tax-filing-winnipeg.html"><strong>Tax Accountant</strong><span>Personal, self-employed and corporate</span></a></li>
                             
                             <li><a href="/cra-audit-support-winnipeg.html"><strong>CRA Audit Support</strong><span>Got a CRA letter? Talk to us first.</span></a></li>
                             
@@ -178,7 +205,7 @@
 
                     <span class="header-phone-num">(204) 381-9308</span>
                 </a>
-                <a href="/start.html" class="btn btn-primary btn-sm">Free Consultation</a>
+                <a href="/start.html" class="btn btn-primary btn-sm">Book a free call</a>
                 <!-- Mobile only: opens the nav as a panel under the header -->
                 <button class="mobile-menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"
                         onclick="this.setAttribute('aria-expanded', document.getElementById('header').classList.toggle('nav-open'))">
@@ -190,29 +217,25 @@
 </header>
 
 
-    <!-- Hero: who we are, one promise, a real face -->
+    <!-- Hero: speaks first to owners who are behind (our best clients), answers their four fears in the lead:
+     too late (any state), homework (shoebox), the total (fixed price), shame (no lecture).
+     The small H1 keeps "Winnipeg accountant" for search; the big line is display text. -->
 <section class="hero">
     <div class="container hero-grid">
         <div>
-            <span class="eyebrow">Bookkeeping &middot; Tax &middot; Payroll &middot; Winnipeg</span>
-            <h1>Winnipeg bookkeeping services, with a bookkeeper <span class="highlight">who answers.</span></h1>
-            <p class="lead">Jennifer Flaming and her in-house team keep your books, file your taxes and run your payroll. You get one local person who knows your file and replies within 24 hours.</p>
+            <h1 class="eyebrow">Winnipeg accountant &middot; <span class=nowrap>Catch-up</span> bookkeeping, tax &amp; payroll</h1>
+            <p class="display">Behind on your books? <span class="highlight">We’ll catch you up.</span></p>
+            <p class="lead">Months or years, a shoebox of receipts, a letter from the CRA. Jennifer looks at where you stand and gives you one fixed price. Her team does the rest. No lecture.</p>
             <div class="btn-row">
-                <a href="/start.html" class="btn btn-primary btn-book">Book a free 10-minute call 
+                <a href="/catch-up-bookkeeping-winnipeg.html#lead" class="btn btn-primary btn-book">Get your catch-up price 
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
 </a>
                 <a href="tel:2043819308" class="btn btn-secondary btn-call">
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
  (204) 381-9308</a>
             </div>
-            <p class="answer-note">Jennifer answers the phone Mon&ndash;Fri, 8&ndash;5.</p>
-            <!-- Paths: anxious visitors find their own situation without digging through the menu -->
-            <div class="paths">
-                <span>Or start where you are:</span>
-                <a href="/catch-up-bookkeeping-winnipeg.html">Behind on my books &rarr;</a>
-                <a href="/cra-audit-support-winnipeg.html">Got a CRA letter &rarr;</a>
-                <a href="/tax-filing-winnipeg.html">Just need a tax return &rarr;</a>
-            </div>
+            <!-- For avoiders a call is the hardest step: offer a text (opens the form with "Text" picked) -->
+            <p class="answer-note">Jennifer answers the phone Mon&ndash;Fri, 8&ndash;5. Not ready to talk? <a href="/catch-up-bookkeeping-winnipeg.html?reach=text#lead">Get a text instead</a>.</p>
             
 <ul class="proof">
     <li>
@@ -226,11 +249,22 @@
 
         </div>
         <figure class="hero-photo">
-            <img src="/images/optimized/jennifer.webp" alt="Jennifer Flaming, founder of ClearingStation" width="772" height="1080">
+            <img src="/images/optimized/jennifer-870.webp" srcset="/images/optimized/jennifer-580.webp 580w, /images/optimized/jennifer-870.webp 870w, /images/optimized/jennifer-1160.webp 1160w" sizes="(max-width: 860px) calc(100vw - 48px), 580px" alt="Jennifer Flaming, founder of ClearingStation" width="580" height="812" fetchpriority="high">
             <figcaption><strong>Jennifer Flaming</strong>Founder, ClearingStation &middot; Winnipeg</figcaption>
         </figure>
     </div>
 </section>
+
+<!-- Paths: a slim band under the hero, so anxious visitors find their own situation
+     without digging through the menu, and the hero keeps one clear action -->
+<nav class="paths-band" aria-label="Start where you are">
+    <div class="container paths">
+        <span>Not behind? Start here:</span>
+        <a href="/monthly-bookkeeping-winnipeg.html">Monthly bookkeeping &rarr;</a>
+        <a href="/cra-audit-support-winnipeg.html">Got a CRA letter &rarr;</a>
+        <a href="/tax-filing-winnipeg.html">Just need a tax return &rarr;</a>
+    </div>
+</nav>
 
 <!-- Services: one card per service, each links to its own page -->
 <section class="section">
@@ -261,7 +295,7 @@
         <p>Months or years behind? We sort the backlog, file what is overdue and talk to the CRA for you.</p>
         
         <span class="service-foot">
-            <span class="service-price">From $199 per month behind</span>
+            <span class="service-price">From $199/month behind</span>
             <span class="service-more">Learn more 
 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
 </span>
@@ -283,7 +317,7 @@
     
     <a class="service-card" href="/tax-filing-winnipeg.html">
         <span class="service-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg></span>
-        <h3>Tax Filing</h3>
+        <h3>Tax Accountant</h3>
         <p>Corporate, self-employed and personal returns. We look for the deductions others miss.</p>
         
         <span class="service-foot">
@@ -371,7 +405,7 @@
 </section>
 
 <!-- How it works -->
-<section class="section section-white">
+<section class="section">
     <div class="container">
         <div class="section-head">
             <h2>How it works</h2>
@@ -408,20 +442,20 @@
             
             <figure class="review">
                 <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                <blockquote>Jennifer has been such a great help when it comes to my bookkeeping needs. She's efficient, knowledgeable and timely which is important when it comes to taxes. Definitely recommend!</blockquote>
-                <figcaption><span class="avatar">NK</span><span><strong>Natalie Kuz</strong>Winnipeg, MB</span></figcaption>
+                <blockquote>Jennifer has been such a great help when it comes to my bookkeeping needs. She’s efficient, knowledgeable and timely which is important when it comes to taxes. Definitely recommend!</blockquote>
+                <figcaption><strong>Natalie Kuz</strong>Winnipeg, MB &middot; Google review</figcaption>
             </figure>
             
             <figure class="review">
                 <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
                 <blockquote>Jennifer exhibited a quick grasp of my personal tax position. She prepared the needed papers swiftly and provided me with the information necessary to avoid common pitfalls later on.</blockquote>
-                <figcaption><span class="avatar">AK</span><span><strong>Angie Kan</strong>Selkirk, MB</span></figcaption>
+                <figcaption><strong>Angie Kan</strong>Selkirk, MB &middot; Google review</figcaption>
             </figure>
             
             <figure class="review">
                 <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
                 <blockquote>She makes everything super clear and handles all the nitty-gritty details without any fuss. Takes a lot of stress off my shoulders during tax season. Highly recommend!</blockquote>
-                <figcaption><span class="avatar">DW</span><span><strong>Donald Walters</strong>Winnipeg, MB</span></figcaption>
+                <figcaption><strong>Donald Walters</strong>Winnipeg, MB &middot; Google review</figcaption>
             </figure>
             
         </div>
@@ -448,17 +482,17 @@
         <ul class="check-list">
             <li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
- Dedicated Bookkeeper</li><li>
+ Dedicated bookkeeper</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
  Accurate monthly books</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
- Tax-Ready Year-End Package</li><li>
+ Tax-ready year-end package</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
  Payroll for up to 3 employees</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
- GST/PST & T4/T5 Filing</li><li>
+ GST/PST and T4/T5 filing</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
- Balance Sheet & Income Statement</li><li>
+ Balance sheet and income statement</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
  24-hour response guarantee</li>
         </ul>
@@ -476,13 +510,13 @@
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
  Payroll for up to 10 employees</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
- Quarterly Tax Strategy Sessions</li><li>
+ Quarterly tax strategy sessions</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
- Year-Round Tax Optimization</li><li>
+ Year-round tax planning</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
- Corporate Tax Filing (T2, S1-S203)</li><li>
+ Corporate tax filing (T2, S1–S203)</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
- Owner & Spouse Personal Tax Filing</li><li>
+ Owner and spouse personal tax filing</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
  Priority support</li>
         </ul>
@@ -498,15 +532,15 @@
         <ul class="check-list">
             <li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
- Next-Day Bookkeeping Turnaround</li><li>
+ Next-day bookkeeping turnaround</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
- Cash Management (A/R & A/P)</li><li>
+ Cash management (A/R and A/P)</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
- Rapid Financial Reconciliation</li><li>
+ Rapid reconciliation</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
- Custom Reports Within 24 Hours</li><li>
+ Custom reports within 24 hours</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
- Dedicated Account Manager</li><li>
+ Dedicated account manager</li><li>
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
  Unlimited employees</li>
         </ul>
@@ -524,10 +558,10 @@
     <div class="container note">
         <img src="/images/optimized/avatar.webp" alt="Jennifer Flaming" width="160" height="160" loading="lazy">
         <div>
-            <h2>It's always about time.</h2>
+            <h2>It’s always about time.</h2>
             <p>The moment you owe the CRA, time turns against you. Interest piles up daily, and every month you wait, the weight gets heavier.</p>
-            <p>I've worked with hundreds of businesses over the past eleven years. Years of paperwork, boxes full of receipts: we work through it all, find every deduction we can, and bring down what's owed. We'll even come to your office and pick it up.</p>
-            <p>We're not just here to clean up the past. We're here to clear the way for what comes next.</p>
+            <p>I’ve worked with hundreds of businesses over the past eleven years. Years of paperwork, boxes full of receipts: we work through it all, find every deduction we can, and bring down what’s owed. We’ll even come to your office and pick it up.</p>
+            <p>We’re not just here to clean up the past. We’re here to clear the way for what comes next.</p>
             <p class="signature">&mdash; Jennifer Flaming, Founder</p>
         </div>
     </div>
@@ -536,10 +570,10 @@
 
 <section class="section cta-section" id="contact">
     <div class="container">
-        <h2>Talk to Jennifer for 10 Minutes</h2>
+        <h2>Talk to Jennifer for 10 minutes</h2>
         <p>Free, no obligation. You learn which plan fits, what it costs and what your books are missing.</p>
         <div class="cta-buttons">
-            <a href="/start.html" class="btn btn-primary btn-book">Book a free call 
+            <a href="/start.html" class="btn btn-primary btn-book">Book a free 10-minute call 
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
 </a>
             <a href="tel:2043819308" class="btn btn-ghost btn-call">
@@ -558,7 +592,7 @@
         <div class="footer-grid">
             <div class="footer-brand">
                 <a href="/" class="logo">ClearingStation</a>
-                <p>Bookkeeping, tax filing and payroll for Manitoba businesses. In-house bookkeepers, based in Winnipeg.</p>
+                <p><a href="/">Winnipeg accountant</a> for bookkeeping, tax filing and payroll. Serving Manitoba businesses.</p>
             </div>
             <div>
                 <h4>Services</h4>
@@ -570,7 +604,7 @@
                     
                     <li><a href="/bookkeeping-payroll-winnipeg.html">Bookkeeping + Payroll</a></li>
                     
-                    <li><a href="/tax-filing-winnipeg.html">Tax Filing</a></li>
+                    <li><a href="/tax-filing-winnipeg.html">Tax Accountant</a></li>
                     
                     <li><a href="/cra-audit-support-winnipeg.html">CRA Audit Support</a></li>
                     
@@ -623,7 +657,8 @@
 </footer>
 
     <!-- Mobile call bar (phones only): a labelled, full-width tap-to-call at the bottom of every page -->
-<a href="tel:2043819308" class="call-bar">
+
+<a href="tel:2043819308" class="call-bar is-hidden">
     
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
 
@@ -631,12 +666,22 @@
 </a>
 
 
-    <!-- Header scroll effect -->
+    <!-- Header shadow after the first 50px of scroll: watch a 1px marker instead of every scroll event -->
+    <div id="top-marker" style="position:absolute;top:50px;height:1px;width:1px" aria-hidden="true"></div>
     <script>
-        var header = document.getElementById('header');
-        window.addEventListener('scroll', function() {
-            header.classList.toggle('scrolled', window.scrollY > 50);
-        });
+        new IntersectionObserver(function (e) {
+            document.getElementById('header').classList.toggle('scrolled', !e[0].isIntersecting);
+        }).observe(document.getElementById('top-marker'));
+
+        // Phone call bar: hidden while the hero's own call button is on screen, so the number shows only once.
+        // Pages without a hero call button show the bar at once.
+        (function () {
+            var bar = document.querySelector('.call-bar'), heroCall = document.querySelector('.hero .btn-call');
+            if (!bar || !heroCall) return;
+            new IntersectionObserver(function (e) {
+                bar.classList.toggle('is-hidden', e[0].isIntersecting || e[0].boundingClientRect.top > 0);
+            }).observe(heroCall);
+        })();
     </script>
 </body>
 </html>

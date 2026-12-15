@@ -26,19 +26,19 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
                     <li><strong>$115M</strong> in transactions processed</li>
                 </ul>
             </div>
-            {% include lead-form.html source="Online bookkeeping" title="See How It Works Online" intro="No office visit. Leave your name and how to reach you, and Jennifer gets back to you." button="Book My Free Call" note="Free 10-minute call. No obligation." success="Jennifer will call you soon. That's the first step done, and you didn't leave your desk." %}
+            {% include lead-form.html source="Online bookkeeping" title="See how it works online" intro="No office visit. Leave your name and how to reach you, and Jennifer gets back to you." button="Book a free 10-minute call" note="Free 10-minute call. No obligation." success="Jennifer will call you soon. That’s the first step done, and you didn’t leave your desk." %}
         </div>
     </div>
 </section>
 
-<!-- Who you talk to: Jennifer's portrait and record -->
+<!-- Who you talk to: Jennifer’s portrait and record -->
 {% include sections/jennifer.html note="You talk to Jennifer on the first call. She tells you plainly how online bookkeeping works for your business and what it costs." %}
 
 <!-- Curiosity block: open loops that only the call closes -->
 <section class="lp-section">
     <div class="container lp-narrow">
         <span class="lp-eyebrow">The first call</span>
-        <h2>What you'll find out on a 10-minute call</h2>
+        <h2>What you’ll find out on a <span class=nowrap>10-minute</span> call</h2>
         <p class="lp-sub">No office visit. Even the consult is a phone call. On it, Jennifer shows you:</p>
         <div class="lp-cards">
             <div class="lp-card">
@@ -116,7 +116,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
             <p class="lp-amount">$299<small>/month</small></p>
             <p>For businesses with less than 100 transactions a month. Dedicated bookkeeper, monthly books, GST/PST and T4/T5 filing, payroll for up to 3 employees, a tax-ready year-end package and a 24-hour response guarantee.</p>
             <p>Not sure it fits? The call is free and there is no obligation.</p>
-            <a href="#lead" class="btn btn-primary">Book My Free Call</a>
+            <a href="#lead" class="btn btn-primary">Book a free 10-minute call {% include icons/arrow-right.html size=18 %}</a>
         </div>
     </div>
 </section>
@@ -140,7 +140,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
             </details>
             <details>
                 <summary>I use QuickBooks. Can you take over my books?</summary>
-                <p>Yes. We migrate your bookkeeping from QuickBooks or any other software and keep everything continuous. If you ever leave, you get your full books back in Excel and PDF. We use our own secure systems, so you don't pay for extra third-party software.</p>
+                <p>Yes. We migrate your bookkeeping from QuickBooks or any other software and keep everything continuous. If you ever leave, you get your full books back in Excel and PDF. We use our own secure systems, so you don’t pay for extra third-party software.</p>
             </details>
             <details>
                 <summary>Is my financial data safe with a remote bookkeeper?</summary>
@@ -167,7 +167,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
     <div class="container lp-narrow">
         <h2>See your month with zero office visits</h2>
         <p>In 10 minutes on the phone, Jennifer shows you how your books move online in one step and what you stop doing every month.</p>
-        <a href="#lead" class="btn btn-primary">Book My Free Call</a>
+        <a href="#lead" class="btn btn-primary">Book a free 10-minute call {% include icons/arrow-right.html size=18 %}</a>
         <a href="tel:{{ site.phone_raw }}" class="btn btn-phone">{% include icons/phone.html size=18 %} {{ site.phone }}</a>
     </div>
 </section>
@@ -179,8 +179,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
   "@graph": [
     {
       "@type": "AccountingService",
-      "name": "ClearingStation Ltd.",
-      "url": "https://www.clearingstation.ca/online-bookkeeping-manitoba.html",
+      {% include brand-schema.html %}
       "telephone": "+1-204-381-9308",
       "address": {
         "@type": "PostalAddress",

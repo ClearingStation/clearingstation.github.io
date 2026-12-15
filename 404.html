@@ -1,0 +1,24 @@
+---
+layout: default
+title: "Page not found | ClearingStation"
+description: "This page moved or no longer exists."
+permalink: /404.html
+noindex: true
+sitemap: false
+---
+
+<!-- 404: GitHub Pages serves this file for any missing URL. A real face and the main ways forward. -->
+<main class="not-found">
+    <div class="container narrow">
+        <img src="{{ '/images/optimized/avatar.webp' | relative_url }}" alt="Jennifer Flaming" width="120" height="120">
+        <h1>This page has moved</h1>
+        <p class="lead">The link may be old, or the page is gone. Pick a service below, or call Jennifer and she will point you to the right place.</p>
+        <div class="cta-buttons">
+            <a href="{{ '/' | relative_url }}" class="btn btn-primary">Go to the home page {% include icons/arrow-right.html size=18 %}</a>
+            <a href="tel:{{ site.phone_raw }}" class="btn btn-secondary">{% include icons/phone.html size=18 %} {{ site.phone }}</a>
+        </div>
+        <div class="paths">
+            {% for svc in site.data.services %}<a href="{{ svc.url | relative_url }}">{{ svc.name }}</a>{% endfor %}
+        </div>
+    </div>
+</main>

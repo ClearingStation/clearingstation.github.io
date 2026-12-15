@@ -2,7 +2,7 @@
 <section class="section section-navy">
     <div class="container">
         <div class="section-head">
-            <h2>{{ include.title | default: "What Our Clients Say" }}</h2>
+            <h2>{{ include.title | default: "What business owners say" }}</h2>
             <p>{% include google-rating.html %}{% if site.google_reviews_url %} &middot; <a href="{{ site.google_reviews_url }}" target="_blank" rel="noopener">Read all reviews &rarr;</a>{% endif %}</p>
         </div>
         <div class="card-grid">
@@ -10,7 +10,7 @@
             <figure class="review">
                 <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
                 <blockquote>{{ t.quote }}</blockquote>
-                <figcaption><span class="avatar">{{ t.initials }}</span><span><strong>{{ t.name }}</strong>{{ t.location }}</span></figcaption>
+                <figcaption><strong>{{ t.name }}</strong>{{ t.location }} &middot; Google review</figcaption>
             </figure>
             {% endfor %}
         </div>

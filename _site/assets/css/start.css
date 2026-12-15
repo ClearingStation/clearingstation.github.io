@@ -257,23 +257,8 @@
     border-top: 1px solid var(--border);
 }
 
-.trust-badges {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 32px;
-    flex-wrap: wrap;
-}
 
-.trust-badges img {
-    height: 40px;
-    opacity: 0.7;
-    transition: opacity 0.2s;
-}
 
-.trust-badges img:hover {
-    opacity: 1;
-}
 
 .location-badge {
     display: flex;
@@ -319,13 +304,6 @@
         text-align: center;
     }
 
-    .trust-badges {
-        gap: 24px;
-    }
-
-    .trust-badges img {
-        height: 32px;
-    }
 }
 
 
@@ -396,13 +374,7 @@
 /* Terms cards directly under the price cards */
 .lp-prices + .lp-cards { margin-top: 24px; }
 
-/* FAQ with native <details>, no script needed */
-.lp-faq details { border-bottom: 1px solid var(--border); padding: 20px 0; }
-.lp-faq summary { cursor: pointer; list-style: none; font-weight: 600; font-size: 1.1rem; color: var(--primary); }
-.lp-faq summary::-webkit-details-marker { display: none; }
-.lp-faq summary::after { content: '+'; float: right; margin-left: 16px; color: var(--accent-text); }
-.lp-faq details[open] summary::after { content: '\2212'; }
-.lp-faq details p { margin: 12px 0 0; }
+/* FAQ (.lp-faq): styled together with .faq in style.css */
 
 /* Final call to action: same navy block as sections/cta.html */
 .lp-final { padding: 88px 0; text-align: center; background: var(--primary); }
@@ -422,7 +394,7 @@
 }
 
 /* Consultation page: clear the fixed site header (72px) */
-.consultation-page { min-height: 100vh; padding: 120px 0 72px; }
+.consultation-page { min-height: 0; padding: 140px 0 96px; }
 @media (max-width: 600px) { .consultation-page { padding: 96px 0 48px; } }
 
 /* "What it replaces" box next to a single price card (physicians page) */
@@ -629,3 +601,30 @@ body.accents { --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
     .lp-cal td b { margin-top: 2px; font-size: 10px; letter-spacing: 0; }
     .lp-cal-key { padding: 4px 20px; }
 }
+
+/* ===== LEAD FORM STATES (_includes/lead-form.html) ===== */
+/* A field turns red only after the visitor leaves it wrong (:user-invalid), or on submit when it is empty (.error) */
+.form-group input:user-invalid, .form-group input.error:placeholder-shown { border-color: #c53030; background: #fff5f5; }
+.form-group input.error:not(:placeholder-shown) { border-color: var(--border); background: var(--warm-white); }   /* typing clears the error */
+.field-error { display: none; margin-top: 6px; font-size: 14px; color: #c53030; }
+.form-group input:user-invalid + .field-error, .form-group input.error:placeholder-shown + .field-error { display: block; }
+.form-group input { transition: border-color .2s, background .2s, box-shadow .2s; }
+
+/* Submit: press feedback, and a spinner with "Sending…" while the request runs */
+.btn-submit:active { transform: translateY(0) scale(.98); }
+.btn-sending, .btn-submit .spinner { display: none; }
+.btn-submit.is-sending { opacity: 1; cursor: progress; }
+.btn-submit.is-sending .btn-label, .btn-submit.is-sending svg { display: none; }
+.btn-submit.is-sending .btn-sending { display: inline; }
+.btn-submit.is-sending .spinner { display: inline-block; width: 18px; height: 18px; border: 2px solid rgba(255,255,255,0.4);
+    border-top-color: #fff; border-radius: 50%; animation: spin .7s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Thank-you box: Jennifer's photo with a green check on its edge */
+.success-message { animation: success-in .4s var(--ease); outline: none; }
+@keyframes success-in { from { opacity: 0; transform: translateY(8px); } }
+.success-face { position: relative; width: 88px; margin: 0 auto 20px; }
+.success-face img { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; border: 3px solid #fff; box-shadow: var(--shadow-md); }
+.success-message .success-face .success-icon { position: absolute; right: -4px; bottom: -4px; width: 32px; height: 32px; margin: 0;
+    border: 3px solid #fff; }
+@media (prefers-reduced-motion: reduce) { .btn-submit.is-sending .spinner { animation-duration: 2s; } .success-message { animation: none; } }

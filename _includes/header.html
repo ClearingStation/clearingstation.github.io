@@ -1,6 +1,7 @@
 <!-- Sticky header. Links from _data/nav.yml; active link via page.nav_active front matter.
      A link with "dropdown: <file>" lists that _data file's entries: on hover/focus (desktop), inline (mobile menu). -->
 <header class="header" id="header">
+    {% include promo-banner.html %}
     <div class="container">
         <div class="header-inner">
             <a href="{{ '/' | relative_url }}" class="logo">ClearingStation</a>
@@ -27,7 +28,7 @@
                     {% include icons/phone.html size=18 %}
                     <span class="header-phone-num">{{ site.phone }}</span>
                 </a>
-                <a href="{{ '/start.html' | relative_url }}" class="btn btn-primary btn-sm">Free Consultation</a>
+                <a href="{{ '/start.html' | relative_url }}" class="btn btn-primary btn-sm">Book a free call</a>
                 <!-- Mobile only: opens the nav as a panel under the header -->
                 <button class="mobile-menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"
                         onclick="this.setAttribute('aria-expanded', document.getElementById('header').classList.toggle('nav-open'))">

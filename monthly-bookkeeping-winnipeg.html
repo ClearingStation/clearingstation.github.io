@@ -12,7 +12,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
         <div class="lp-hero-grid">
             <div>
                 <span class="lp-eyebrow">Monthly bookkeeping &middot; Winnipeg</span>
-                <h1>Monthly Bookkeeping in Winnipeg, <span class="highlight">From $299/Month</span> &mdash; With a Bookkeeper Who Answers</h1>
+                <h1>Monthly bookkeeping in Winnipeg, <span class="highlight">from $299/month</span> &mdash; with a bookkeeper who answers</h1>
                 <p class="lp-lead">Tired of doing the books at night, or waiting days for your bookkeeper to reply? Get a dedicated Manitoba bookkeeper, a clear monthly price and a reply within 24 hours.</p>
                 <ul class="lp-checks">
                     <li>{% include icons/check.html size=18 %} Which plan fits your real transaction volume</li>
@@ -26,19 +26,19 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
                     <li><strong>$115M</strong> in transactions processed</li>
                 </ul>
             </div>
-            {% include lead-form.html source="Monthly bookkeeping" title="Find Your Right Plan in 10 Minutes" intro="Leave your name and how to reach you. Jennifer gets back to you and tells you which plan fits &mdash; no sales pitch." button="Book My Free Call" note="Free &middot; No obligation &middot; Jennifer gets back to you" success="Thank you. Jennifer will call you soon to find your right plan. Keep your phone close." %}
+            {% include lead-form.html source="Monthly bookkeeping" title="Find your right plan in 10 minutes" intro="Leave your name and how to reach you. Jennifer gets back to you and tells you which plan fits &mdash; no sales pitch." button="Book a free 10-minute call" note="Free &middot; No obligation &middot; Jennifer gets back to you" success="Thank you. Jennifer will call you soon to find your right plan. Keep your phone close." %}
         </div>
     </div>
 </section>
 
-<!-- Who you talk to: Jennifer's portrait and record -->
+<!-- Who you talk to: Jennifer’s portrait and record -->
 {% include sections/jennifer.html note="You talk to Jennifer on the first call. She tells you plainly which plan fits your business and what it costs." %}
 
 <!-- Curiosity block: open loops only the call closes -->
 <section class="lp-section">
     <div class="container lp-narrow">
         <span class="lp-eyebrow">The first call</span>
-        <h2>What You'll Find Out on a 10-Minute Call</h2>
+        <h2>What you’ll find out on a <span class=nowrap>10-minute</span> call</h2>
         <p class="lp-sub">Jennifer asks a few quick questions about your business. Then she tells you:</p>
         <div class="lp-cards">
             <div class="lp-card">
@@ -65,7 +65,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
 <section class="lp-section alt">
     <div class="container">
         <span class="lp-eyebrow">How it works</span>
-        <h2>How Our Monthly Bookkeeping Services Work</h2>
+        <h2>How our monthly bookkeeping services work</h2>
         <p class="lp-sub">Three steps. No software to learn.</p>
         <div class="lp-cards">
             <div class="lp-card">
@@ -93,7 +93,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
 <section class="lp-section">
     <div class="container lp-narrow">
         <span class="lp-eyebrow">Fees</span>
-        <h2>Monthly Bookkeeping Prices</h2>
+        <h2>Monthly bookkeeping prices</h2>
         <p class="lp-sub">Flat monthly prices. The free call tells you which one you need.</p>
         <div class="lp-prices">
             <div class="lp-price">
@@ -133,7 +133,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
 <section class="lp-section alt">
     <div class="container lp-narrow lp-faq">
         <span class="lp-eyebrow">Common questions</span>
-        <h2>Monthly Bookkeeping FAQ</h2>
+        <h2>Monthly bookkeeping FAQ</h2>
         <details>
             <summary>How much does monthly bookkeeping cost in Winnipeg?</summary>
             <p>Our Bookkeeping plan is $299/month for companies with less than 100 monthly transactions. Bookkeeping &amp; Tax is $499/month and adds corporate and personal tax filing. On a free call, Jennifer tells you which plan fits.</p>
@@ -168,9 +168,9 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
 <!-- Final call to action: restate the hook -->
 <section class="lp-final">
     <div class="container lp-narrow">
-        <h2>Still Comparing Bookkeepers in Winnipeg?</h2>
+        <h2>Still comparing bookkeepers in Winnipeg?</h2>
         <p>Take 10 minutes. Jennifer tells you your right plan, the hours you get back and the deductions you are missing.</p>
-        <a href="#lead" class="btn btn-primary">Book My Free Call {% include icons/arrow-right.html size=18 %}</a>
+        <a href="#lead" class="btn btn-primary">Book a free 10-minute call {% include icons/arrow-right.html size=18 %}</a>
         <a href="tel:{{ site.phone_raw }}" class="btn btn-phone">{% include icons/phone.html size=18 %} {{ site.phone }}</a>
     </div>
 </section>
@@ -182,8 +182,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
   "@graph": [
     {
       "@type": "AccountingService",
-      "name": "ClearingStation Ltd.",
-      "url": "https://www.clearingstation.ca/monthly-bookkeeping-winnipeg.html",
+      {% include brand-schema.html %}
       "telephone": "+1-204-381-9308",
       "priceRange": "$299-$499/month",
       "address": {

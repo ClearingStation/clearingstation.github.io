@@ -39,10 +39,8 @@ Page front matter it reads (all optional except title/description):
 {
   "@context": "https://schema.org",
   "@type": "AccountingService",
-  "@id": "{{ '/#business' | absolute_url }}",
-  "name": {{ site.title | jsonify }},
+  {% include brand-schema.html %}
   "description": {{ site.description | jsonify }},
-  "url": "{{ '/' | absolute_url }}",
   "image": "{{ site.share_image | absolute_url }}",
   "telephone": "+1{{ site.phone_raw }}",
   "email": {{ site.email | jsonify }},
@@ -65,6 +63,20 @@ Page front matter it reads (all optional except title/description):
 }
 </script>
 {% endunless %}
+
+{% if page.url == "/" %}
+<!-- Structured data: the site name Google shows in results (home page only) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": {{ site.title | jsonify }},
+  "alternateName": {{ site.brand_names | jsonify }},
+  "url": "{{ '/' | absolute_url }}",
+  "publisher": { "@id": "{{ '/#business' | absolute_url }}" }
+}
+</script>
+{% endif %}
 
 {% if is_post %}
 <!-- Structured data: the article and its breadcrumb -->

@@ -12,7 +12,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
         <div class="lp-hero-grid">
             <div>
                 <span class="lp-eyebrow">CRA audit support &middot; Winnipeg</span>
-                <h1>Got a Letter From CRA? <span class="highlight">Take a Breath.</span> We've Handled 100+ Audits.</h1>
+                <h1>Got a letter from CRA? <span class="highlight">Take a breath.</span> We’ve handled 100+ audits.</h1>
                 <p class="lp-lead">Audit, review or request for documents: before you call CRA or send anything, talk to us for 10 minutes. Keep the letter in your hand.</p>
                 <ul class="lp-checks">
                     <li>{% include icons/check.html size=18 %} What type of CRA letter you have and how serious it really is</li>
@@ -26,19 +26,19 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
                     <li><strong>11+ years</strong>, Manitoba-based</li>
                 </ul>
             </div>
-            {% include lead-form.html source="CRA audit support" badge="Free &bull; Confidential" title="Talk to Us Before You Talk to CRA" intro="Leave your name and how to reach you. Jennifer gets back to you and reads the letter with you." button="Book My Free Call" note="Free, no obligation. Have your CRA letter ready." success="Jennifer will call you soon. Keep your CRA letter close, and please do not reply to CRA until you speak with her." %}
+            {% include lead-form.html source="CRA audit support" badge="Free &bull; Confidential" title="Talk to us before you talk to CRA" intro="Leave your name and how to reach you. Jennifer gets back to you and reads the letter with you." button="Book a free 10-minute call" note="Free, no obligation. Have your CRA letter ready." success="Jennifer will call you soon. Keep your CRA letter close, and please do not reply to CRA until you speak with her." %}
         </div>
     </div>
 </section>
 
-<!-- Who you talk to: Jennifer's portrait and her CRA record -->
+<!-- Who you talk to: Jennifer’s portrait and her CRA record -->
 {% include sections/jennifer.html note="You talk to Jennifer on the first call. She reads the letter with you. She tells you plainly what CRA asks for, what to do first and what our help costs." %}
 
 <!-- Sample letter: the parts of a CRA review letter, each with a margin note. Our own sample, not a CRA document. -->
 <section class="lp-section">
     <div class="container">
         <span class="lp-eyebrow">Sample letter</span>
-        <h2>How to Read a CRA Letter</h2>
+        <h2>How to read a CRA letter</h2>
         <p class="lp-sub">Look for these four parts on your letter. The notes say what each part means and what we do.</p>
         <div class="lp-report lp-letter">
             <p class="lp-sample"><strong>Sample.</strong> Written by ClearingStation to explain a review letter. Not a CRA document.</p>
@@ -84,7 +84,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
 <section class="lp-section alt">
     <div class="container">
         <span class="lp-eyebrow">The first call</span>
-        <h2>What You'll Find Out on a 10-Minute Call</h2>
+        <h2>What you’ll find out on a <span class=nowrap>10-minute</span> call</h2>
         <p class="lp-sub">Read us the letter. We have seen these many times, so we can tell you a lot, fast.</p>
         <div class="lp-cards">
             <div class="lp-card">
@@ -112,7 +112,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
 <section class="lp-section">
     <div class="container">
         <span class="lp-eyebrow">How it works</span>
-        <h2>How CRA Audit Help Works</h2>
+        <h2>How CRA audit help works</h2>
         <div class="lp-cards">
             <div class="lp-card">
                 <span class="lp-num">Step 01</span>
@@ -137,11 +137,11 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
 <section class="lp-section alt">
     <div class="container lp-narrow">
         <div class="lp-price">
-            <h2>CRA Bookkeeping Support, Start to Finish</h2>
+            <h2>CRA bookkeeping support, start to finish</h2>
             <p>Government communication &middot; Audit preparation and response &middot; Documentation gathering &middot; Representation and advocacy &middot; Post-audit compliance</p>
             <div class="lp-amount">Free first call</div>
-            <p>Every CRA file is different, so we don't guess a price. You get a quote on the call, before you agree to anything.</p>
-            <a href="#lead" class="btn btn-primary">Book My Free Call {% include icons/arrow-right.html size=18 %}</a>
+            <p>Every CRA file is different, so we don’t guess a price. You get a quote on the call, before you agree to anything.</p>
+            <a href="#lead" class="btn btn-primary">Book a free 10-minute call {% include icons/arrow-right.html size=18 %}</a>
         </div>
     </div>
 </section>
@@ -152,7 +152,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
 <section class="lp-section">
     <div class="container lp-narrow">
         <span class="lp-eyebrow">Common questions</span>
-        <h2>CRA Audit Support: Common Questions</h2>
+        <h2>CRA audit support: common questions</h2>
         <div class="lp-faq">
             <details>
                 <summary>Is a CRA review letter the same as an audit?</summary>
@@ -189,9 +189,9 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
 <!-- Final call to action: back to the form, or call now -->
 <section class="lp-final">
     <div class="container lp-narrow">
-        <h2>Don't Call CRA Before You Talk to Us</h2>
+        <h2>Don’t call CRA before you talk to us</h2>
         <p>In 10 minutes, find out how serious your letter is, what to do first, and whether more time is possible. Keep the letter in hand.</p>
-        <a href="#lead" class="btn btn-primary">Book My Free Call {% include icons/arrow-right.html size=18 %}</a>
+        <a href="#lead" class="btn btn-primary">Book a free 10-minute call {% include icons/arrow-right.html size=18 %}</a>
         <a href="tel:{{ site.phone_raw }}" class="btn btn-phone">{% include icons/phone.html size=18 %} {{ site.phone }}</a>
     </div>
 </section>
@@ -203,8 +203,7 @@ body_class: accents   # mono section labels, step and FAQ numbers, see start.css
   "@graph": [
     {
       "@type": "AccountingService",
-      "name": "ClearingStation Ltd.",
-      "url": "https://www.clearingstation.ca/cra-audit-support-winnipeg.html",
+      {% include brand-schema.html %}
       "telephone": "+1-204-381-9308",
       "address": {
         "@type": "PostalAddress",

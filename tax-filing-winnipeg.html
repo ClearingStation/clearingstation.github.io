@@ -16,7 +16,7 @@ body_class: accents   # mono section labels, step numbers and Q1.. in the FAQ, s
                 <p class="lp-lead">Most preparers file what you give them. We look for what you did not give them: the deductions self-employed people and small corporations miss.</p>
                 <ul class="lp-checks">
                     <li>{% include icons/check.html size=18 %} The deductions owners in your situation most often miss</li>
-                    <li>{% include icons/check.html size=18 %} Whether last year's return is worth a second look</li>
+                    <li>{% include icons/check.html size=18 %} Whether last year’s return is worth a second look</li>
                     <li>{% include icons/check.html size=18 %} Your exact deadline, and your penalty exposure if you are late</li>
                 </ul>
                 <ul class="proof">
@@ -26,12 +26,12 @@ body_class: accents   # mono section labels, step numbers and Q1.. in the FAQ, s
                     <li><strong>$115M</strong> in transactions processed</li>
                 </ul>
             </div>
-            {% include lead-form.html source="Tax filing" title="Find Out What Your Return Missed" intro="Leave your name and how to reach you. Jennifer gets back to you for a free 10-minute review of your tax situation." button="Book My Free Call" note="Free, no obligation. No papers needed for the call." success="Thank you. Jennifer will call you soon. Keep last year's return close if you have it." %}
+            {% include lead-form.html source="Tax filing" title="Find out what your return missed" intro="Leave your name and how to reach you. Jennifer gets back to you for a free 10-minute review of your tax situation." button="Book a free 10-minute call" note="Free, no obligation. No papers needed for the call." success="Thank you. Jennifer will call you soon. Keep last year’s return close if you have it." %}
         </div>
     </div>
 </section>
 
-<!-- Who you talk to: Jennifer's portrait and record -->
+<!-- Who you talk to: Jennifer’s portrait and record -->
 {% include sections/jennifer.html note="You talk to Jennifer on the first call. She tells you plainly what your return needs, when it is due and what it costs." %}
 
 <!-- Deadline sheet: CRA filing and payment dates as general rules, each one checked on canada.ca.
@@ -66,7 +66,7 @@ body_class: accents   # mono section labels, step numbers and Q1.. in the FAQ, s
 <section class="lp-section alt">
     <div class="container">
         <span class="lp-eyebrow">The first call</span>
-        <h2>What you will find out on a 10-minute call</h2>
+        <h2>What you will find out on a <span class=nowrap>10-minute</span> call</h2>
         <p class="lp-sub">No forms, no papers. Tell Jennifer what you do and how you file today.</p>
         <div class="lp-cards">
             <div class="lp-card">
@@ -74,7 +74,7 @@ body_class: accents   # mono section labels, step numbers and Q1.. in the FAQ, s
                 <p>Owners in your line of work tend to miss the same few items. We tell you which ones apply to you.</p>
             </div>
             <div class="lp-card">
-                <h3>Is last year's return worth adjusting?</h3>
+                <h3>Is last year’s return worth adjusting?</h3>
                 <p>Sometimes a past return is worth a review. Sometimes it is not. You get a straight answer.</p>
             </div>
             <div class="lp-card">
@@ -138,7 +138,7 @@ body_class: accents   # mono section labels, step numbers and Q1.. in the FAQ, s
         <h2>Tax filing in Winnipeg: common questions</h2>
         <details>
             <summary>What are the tax filing deadlines in Canada?</summary>
-            <p>Personal tax returns are due April 30. If you or your spouse are self-employed, the filing deadline is June 15, but any balance owing is still due April 30. A corporate T2 return is due six months after the end of the corporation's fiscal year.</p>
+            <p>Personal tax returns are due April 30. If you or your spouse are self-employed, the filing deadline is June 15, but any balance owing is still due April 30. A corporate T2 return is due six months after the end of the corporation’s fiscal year.</p>
         </details>
         <details>
             <summary>How much does tax preparation cost in Winnipeg?</summary>
@@ -154,7 +154,7 @@ body_class: accents   # mono section labels, step numbers and Q1.. in the FAQ, s
         </details>
         <details>
             <summary>Can you fix or amend a return from a past year?</summary>
-            <p>Yes. We file and amend overdue or incorrect returns. On the call we tell you if a review of last year's return is worth it. We do not promise a refund before we see the numbers.</p>
+            <p>Yes. We file and amend overdue or incorrect returns. On the call we tell you if a review of last year’s return is worth it. We do not promise a refund before we see the numbers.</p>
         </details>
         <details>
             <summary>Do you file corporate T2 returns for small businesses?</summary>
@@ -170,9 +170,9 @@ body_class: accents   # mono section labels, step numbers and Q1.. in the FAQ, s
 <!-- Final call to action: restate the hook, back to the form or phone -->
 <section class="lp-final">
     <div class="container lp-narrow">
-        <h2>Find out what last year's return missed</h2>
+        <h2>Find out what last year’s return missed</h2>
         <p>Ten minutes with Jennifer. Your deadline, your penalty risk, and the deductions owners like you miss.</p>
-        <a href="#lead" class="btn btn-primary">Book My Free Call {% include icons/arrow-right.html size=18 %}</a>
+        <a href="#lead" class="btn btn-primary">Book a free 10-minute call {% include icons/arrow-right.html size=18 %}</a>
         <a href="tel:{{ site.phone_raw }}" class="btn btn-phone">{% include icons/phone.html size=18 %} {{ site.phone }}</a>
     </div>
 </section>
@@ -184,8 +184,7 @@ body_class: accents   # mono section labels, step numbers and Q1.. in the FAQ, s
   "@graph": [
     {
       "@type": "AccountingService",
-      "name": "ClearingStation Ltd.",
-      "url": "https://www.clearingstation.ca/tax-filing-winnipeg.html",
+      {% include brand-schema.html %}
       "telephone": "+1-204-381-9308",
       "priceRange": "$75-$900 per return",
       "address": {

@@ -6,7 +6,7 @@ extra_css: /assets/css/start.css
 body_class: accents   # mono section labels, step numbers and Q1.. in the FAQ, see start.css
 ---
 
-<!-- Hero: mirror the new employer's worry, form on the right -->
+<!-- Hero: mirror the new employer’s worry, form on the right -->
 <section class="lp-hero">
     <div class="container">
         <div class="lp-hero-grid">
@@ -26,12 +26,12 @@ body_class: accents   # mono section labels, step numbers and Q1.. in the FAQ, s
                     <li><strong>$115M</strong> in transactions processed</li>
                 </ul>
             </div>
-            {% include lead-form.html source="Bookkeeping + payroll" title="Is Payroll Already in Your Plan?" intro="Leave your name and how to reach you. Jennifer gets back to you and checks your headcount in 10 minutes." button="Book My Free Call" note="Free call. No obligation." success="Thank you. Jennifer will call you soon to go over your payroll. Keep your phone close." %}
+            {% include lead-form.html source="Bookkeeping + payroll" title="Is payroll already in your plan?" intro="Leave your name and how to reach you. Jennifer gets back to you and checks your headcount in 10 minutes." button="Book a free 10-minute call" note="Free call. No obligation." success="Thank you. Jennifer will call you soon to go over your payroll. Keep your phone close." %}
         </div>
     </div>
 </section>
 
-<!-- Who you talk to: Jennifer's portrait and record -->
+<!-- Who you talk to: Jennifer’s portrait and record -->
 {% include sections/jennifer.html note="You talk to Jennifer on the first call. She tells you plainly what your payroll needs and what it costs." %}
 
 <!-- Pay-run calendar: one example February with the pay days, the CRA remittance date and the T4 deadline.
@@ -57,8 +57,8 @@ body_class: accents   # mono section labels, step numbers and Q1.. in the FAQ, s
             </table>
             <ol class="lp-cal-key">
                 <li><strong>3 and 17 &middot; Pay day</strong> We run the pay and deduct CPP, EI and income tax.</li>
-                <li><strong>15 &middot; CRA remittance due</strong> We send January's source deductions to the CRA. A regular remitter pays by the 15th of the next month.</li>
-                <li><strong>28 &middot; T4 deadline</strong> We file last year's T4 return. Your employees get their T4 slips by the last day of February.</li>
+                <li><strong>15 &middot; CRA remittance due</strong> We send January’s source deductions to the CRA. A regular remitter pays by the 15th of the next month.</li>
+                <li><strong>28 &middot; T4 deadline</strong> We file last year’s T4 return. Your employees get their T4 slips by the last day of February.</li>
                 <li><strong>All month</strong> Your dedicated bookkeeper enters each pay run in your books.</li>
             </ol>
             <p class="lp-report-note">Your remittance schedule can differ. The CRA sets it by the amount you withhold. If a due date falls on a Saturday, Sunday or public holiday, the due date is the next business day. Source: Canada Revenue Agency, canada.ca.</p>
@@ -71,7 +71,7 @@ body_class: accents   # mono section labels, step numbers and Q1.. in the FAQ, s
 <section class="lp-section alt">
     <div class="container">
         <span class="lp-eyebrow">The first call</span>
-        <h2>What you'll find out on a 10-minute call</h2>
+        <h2>What you’ll find out on a <span class=nowrap>10-minute</span> call</h2>
         <p class="lp-sub">Jennifer asks a few questions about your business. Then she tells you:</p>
         <div class="lp-cards">
             <div class="lp-card"><h3>If payroll costs you $0 extra</h3><p>Some plans already include payroll. Your headcount decides if yours does.</p></div>
@@ -105,7 +105,7 @@ body_class: accents   # mono section labels, step numbers and Q1.. in the FAQ, s
             <div class="lp-amount">$299/month</div>
             <p>The Bookkeeping plan includes payroll for up to 3 employees, monthly books, GST/PST and T4/T5 filing, and a dedicated bookkeeper. The Bookkeeping &amp; Tax plan ($499/month) covers payroll for up to 10 employees.</p>
             <p>The first call is free and has no obligation.</p>
-            <a href="#lead" class="btn btn-primary">Book My Free Call</a>
+            <a href="#lead" class="btn btn-primary">Book a free 10-minute call {% include icons/arrow-right.html size=18 %}</a>
         </div>
     </div>
 </section>
@@ -150,7 +150,7 @@ body_class: accents   # mono section labels, step numbers and Q1.. in the FAQ, s
     <div class="container lp-narrow">
         <h2>Payroll may already be in your plan</h2>
         <p>Find out in 10 minutes if it costs you anything extra, and when your next CRA remittance is due.</p>
-        <a href="#lead" class="btn btn-primary">Book My Free Call</a>
+        <a href="#lead" class="btn btn-primary">Book a free 10-minute call {% include icons/arrow-right.html size=18 %}</a>
         <a href="tel:{{ site.phone_raw }}" class="btn btn-phone">{% include icons/phone.html size=18 %} {{ site.phone }}</a>
     </div>
 </section>
@@ -162,8 +162,7 @@ body_class: accents   # mono section labels, step numbers and Q1.. in the FAQ, s
   "@graph": [
     {
       "@type": "AccountingService",
-      "name": "ClearingStation Ltd.",
-      "url": "https://www.clearingstation.ca/bookkeeping-payroll-winnipeg.html",
+      {% include brand-schema.html %}
       "telephone": "+1-204-381-9308",
       "address": {
         "@type": "PostalAddress",

@@ -1,0 +1,5 @@
+<!-- Top banner, text and end date from site.promo in _config.yml. Checked at build time. -->
+{% assign today = site.time | date: "%Y-%m-%d" %}
+{% if site.promo and today <= site.promo.until %}
+<a class="promo-banner" href="{{ site.promo.url | relative_url }}"><span class="promo-long">{{ site.promo.text }}</span><span class="promo-short">{{ site.promo.short | default: site.promo.text }}</span> &rarr;</a>
+{% endif %}

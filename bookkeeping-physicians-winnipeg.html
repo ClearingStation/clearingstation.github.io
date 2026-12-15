@@ -12,7 +12,7 @@ body_class: chart   # medical chart accents, see start.css
         <div class="lp-hero-grid">
             <div>
                 <span class="lp-eyebrow">Physicians &amp; MPCs &middot; Winnipeg</span>
-                <h1>Bookkeeping for Physicians in Winnipeg, <span class="highlight">Built Around Your MPC</span></h1>
+                <h1>Bookkeeping for physicians in Winnipeg, <span class="highlight">built around your MPC</span></h1>
                 <p class="lp-lead">Manitoba Health remittances, clinic overhead, salary or dividends from your Medical Professional Corporation. You forward the paperwork. Your dedicated bookkeeper handles the rest.</p>
                 <ul class="lp-checks">
                     <li>{% include icons/check.html size=18 %} Monthly books for your MPC, kept by one dedicated bookkeeper</li>
@@ -27,19 +27,19 @@ body_class: chart   # medical chart accents, see start.css
                 </ul>
                 {% include sections/industry-photo.html %}
             </div>
-            {% include lead-form.html source="Industry: physicians" badge="Free &bull; Confidential" title="Book a Free 10-Minute Call About Your MPC" intro="Leave your name and how to reach you. Jennifer gets back to you. Ten minutes, between patients is fine." button="Book My Free Call" note="Free &middot; No obligation &middot; Jennifer gets back to you" success="Thank you. Jennifer will call you soon to talk about your MPC. Keep your phone close." %}
+            {% include lead-form.html source="Industry: physicians" badge="Free &bull; Confidential" title="Book a free <span class=nowrap>10-minute</span> call about your MPC" intro="Leave your name and how to reach you. Jennifer gets back to you. Ten minutes, between patients is fine." button="Book a free 10-minute call" note="Free &middot; No obligation &middot; Jennifer gets back to you" success="Thank you. Jennifer will call you soon to talk about your MPC. Keep your phone close." %}
         </div>
     </div>
 </section>
 
-<!-- Who you talk to: Jennifer's portrait and record -->
+<!-- Who you talk to: Jennifer’s portrait and record -->
 {% include sections/jennifer.html who="physicians and medical practices" note="You talk to Jennifer on the first call. She tells you plainly what your MPC needs and what it costs." %}
 
 <!-- First call: what Jennifer covers in 10 minutes -->
 <section class="lp-section">
     <div class="container lp-narrow">
         <span class="lp-eyebrow">The first call</span>
-        <h2>What We Cover on a 10-Minute Call</h2>
+        <h2>What we cover on a <span class=nowrap>10-minute</span> call</h2>
         <p class="lp-sub">Jennifer asks a few short questions about your practice. Then she tells you what to look at:</p>
         <div class="lp-cards">
             <div class="lp-card">
@@ -66,7 +66,7 @@ body_class: chart   # medical chart accents, see start.css
 <section class="lp-section alt">
     <div class="container">
         <span class="lp-eyebrow">How it works</span>
-        <h2>How Physician Bookkeeping Works With Us</h2>
+        <h2>How physician bookkeeping works with us</h2>
         <p class="lp-sub">Three steps. Then a hands-off month: you forward, we handle.</p>
         <div class="lp-cards">
             <div class="lp-card">
@@ -93,7 +93,7 @@ body_class: chart   # medical chart accents, see start.css
 <section class="lp-section">
     <div class="container lp-narrow">
         <span class="lp-eyebrow">Fees</span>
-        <h2>One Price for Your Whole Practice</h2>
+        <h2>One price for your whole practice</h2>
         <p class="lp-sub">Your books, your corporate return, both personal returns and your payroll. One team, one flat monthly price.</p>
         <div class="lp-prices">
             <div class="lp-price">
@@ -108,7 +108,7 @@ body_class: chart   # medical chart accents, see start.css
                     <li>Payroll for you and your staff</li>
                     <li>Priority support</li>
                 </ul>
-                <a href="#lead" class="btn btn-primary btn-block">Book My Free Call {% include icons/arrow-right.html size=18 %}</a>
+                <a href="#lead" class="btn btn-primary btn-block">Book a free 10-minute call {% include icons/arrow-right.html size=18 %}</a>
                 <small>The call is free and there is no obligation.</small>
             </div>
             <!-- What the one plan replaces -->
@@ -116,7 +116,7 @@ body_class: chart   # medical chart accents, see start.css
                 <h3>What it replaces</h3>
                 <ul>
                     <li><strong>A bookkeeper.</strong> Your books kept every month, with no one to hire, train or replace.</li>
-                    <li><strong>A tax preparer.</strong> Three returns each year: your T2, yours and your spouse's.</li>
+                    <li><strong>A tax preparer.</strong> Three returns each year: your T2, yours and your spouse’s.</li>
                     <li><strong>A payroll service.</strong> Pay runs, T4s and remittances for up to 10 staff.</li>
                     <li><strong>A tax planner.</strong> Four strategy sessions a year on salary, dividends and what to keep in your MPC.</li>
                 </ul>
@@ -144,7 +144,7 @@ body_class: chart   # medical chart accents, see start.css
 <section class="lp-section alt">
     <div class="container lp-narrow lp-faq">
         <span class="lp-eyebrow">Common questions</span>
-        <h2>Physician Bookkeeping FAQ</h2>
+        <h2>Physician bookkeeping FAQ</h2>
         <details>
             <summary>Do you do bookkeeping for Medical Professional Corporations?</summary>
             <p>Yes. Jennifer works with physicians and medical practices. We keep your MPC books each month, file the corporate T2 and file personal returns for you and your spouse.</p>
@@ -183,9 +183,9 @@ body_class: chart   # medical chart accents, see start.css
 <!-- Final call to action: restate the hook -->
 <section class="lp-final">
     <div class="container lp-narrow">
-        <h2>Is Your MPC Set Up Right for Where You Are Now?</h2>
+        <h2>Is your MPC set up right for where you are now?</h2>
         <p>Take 10 minutes between patients. Jennifer asks about your setup, your salary and dividend mix and your expenses. Then she tells you what to look at.</p>
-        <a href="#lead" class="btn btn-primary">Book My Free Call {% include icons/arrow-right.html size=18 %}</a>
+        <a href="#lead" class="btn btn-primary">Book a free 10-minute call {% include icons/arrow-right.html size=18 %}</a>
         <a href="tel:{{ site.phone_raw }}" class="btn btn-phone">{% include icons/phone.html size=18 %} {{ site.phone }}</a>
     </div>
 </section>
@@ -197,8 +197,7 @@ body_class: chart   # medical chart accents, see start.css
   "@graph": [
     {
       "@type": "AccountingService",
-      "name": "ClearingStation Ltd.",
-      "url": "https://www.clearingstation.ca/bookkeeping-physicians-winnipeg.html",
+      {% include brand-schema.html %}
       "telephone": "+1-204-381-9308",
       "priceRange": "$999/month",
       "address": {

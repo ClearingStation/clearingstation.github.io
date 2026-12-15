@@ -1,37 +1,44 @@
 ---
 layout: default
-title: "Accountant in Winnipeg | Bookkeeping, Tax & Payroll | ClearingStation"
-description: "A Winnipeg accountant for your bookkeeping, tax filing and payroll, from $299/month. One dedicated in-house bookkeeper who replies within 24 hours. Free 10-minute call."
+title: "Winnipeg Accountant | Catch-Up Bookkeeping, Tax & Payroll | ClearingStation"
+description: "Behind on your books? A Winnipeg accountant who catches you up at one fixed price, with no lecture. Then monthly bookkeeping from $299, tax and payroll. Free 10-minute call."
 nav_active: home
 ---
 
-<!-- Hero: who we are, one promise, a real face -->
+<!-- Hero: speaks first to owners who are behind (our best clients), answers their four fears in the lead:
+     too late (any state), homework (shoebox), the total (fixed price), shame (no lecture).
+     The small H1 keeps "Winnipeg accountant" for search; the big line is display text. -->
 <section class="hero">
     <div class="container hero-grid">
         <div>
-            <span class="eyebrow">Accounting &middot; Bookkeeping &middot; Tax &middot; Payroll</span>
-            <h1>A Winnipeg accountant <span class="highlight">who answers.</span></h1>
-            <p class="lead">Jennifer Flaming and her in-house team keep your books, file your taxes and run your payroll. You get one local person who knows your file and replies within 24 hours.</p>
+            <h1 class="eyebrow">Winnipeg accountant &middot; <span class=nowrap>Catch-up</span> bookkeeping, tax &amp; payroll</h1>
+            <p class="display">Behind on your books? <span class="highlight">We’ll catch you up.</span></p>
+            <p class="lead">Months or years, a shoebox of receipts, a letter from the CRA. Jennifer looks at where you stand and gives you one fixed price. Her team does the rest. No lecture.</p>
             <div class="btn-row">
-                <a href="{{ '/start.html' | relative_url }}" class="btn btn-primary btn-book">Book a free 10-minute call {% include icons/arrow-right.html %}</a>
+                <a href="{{ '/catch-up-bookkeeping-winnipeg.html' | relative_url }}#lead" class="btn btn-primary btn-book">Get your catch-up price {% include icons/arrow-right.html %}</a>
                 <a href="tel:{{ site.phone_raw }}" class="btn btn-secondary btn-call">{% include icons/phone.html %} {{ site.phone }}</a>
             </div>
-            <p class="answer-note">Jennifer answers the phone {{ site.answer_hours }}.</p>
-            <!-- Paths: anxious visitors find their own situation without digging through the menu -->
-            <div class="paths">
-                <span>Or start where you are:</span>
-                <a href="{{ '/catch-up-bookkeeping-winnipeg.html' | relative_url }}">Behind on my books &rarr;</a>
-                <a href="{{ '/cra-audit-support-winnipeg.html' | relative_url }}">Got a CRA letter &rarr;</a>
-                <a href="{{ '/tax-filing-winnipeg.html' | relative_url }}">Just need a tax return &rarr;</a>
-            </div>
+            <!-- For avoiders a call is the hardest step: offer a text (opens the form with "Text" picked) -->
+            <p class="answer-note">Jennifer answers the phone {{ site.answer_hours }}. Not ready to talk? <a href="{{ '/catch-up-bookkeeping-winnipeg.html' | relative_url }}?reach=text#lead">Get a text instead</a>.</p>
             {% include sections/proof.html %}
         </div>
         <figure class="hero-photo">
-            <img src="{{ '/images/optimized/jennifer.webp' | relative_url }}" alt="Jennifer Flaming, founder of ClearingStation" width="772" height="1080">
+            <img src="{{ '/images/optimized/jennifer-870.webp' | relative_url }}" srcset="{{ '/images/optimized/jennifer-580.webp' | relative_url }} 580w, {{ '/images/optimized/jennifer-870.webp' | relative_url }} 870w, {{ '/images/optimized/jennifer-1160.webp' | relative_url }} 1160w" sizes="(max-width: 860px) calc(100vw - 48px), 580px" alt="Jennifer Flaming, founder of ClearingStation" width="580" height="812" fetchpriority="high">
             <figcaption><strong>Jennifer Flaming</strong>Founder, ClearingStation &middot; Winnipeg</figcaption>
         </figure>
     </div>
 </section>
+
+<!-- Paths: a slim band under the hero, so anxious visitors find their own situation
+     without digging through the menu, and the hero keeps one clear action -->
+<nav class="paths-band" aria-label="Start where you are">
+    <div class="container paths">
+        <span>Not behind? Start here:</span>
+        <a href="{{ '/monthly-bookkeeping-winnipeg.html' | relative_url }}">Monthly bookkeeping &rarr;</a>
+        <a href="{{ '/cra-audit-support-winnipeg.html' | relative_url }}">Got a CRA letter &rarr;</a>
+        <a href="{{ '/tax-filing-winnipeg.html' | relative_url }}">Just need a tax return &rarr;</a>
+    </div>
+</nav>
 
 <!-- Services: one card per service, each links to its own page -->
 <section class="section">
@@ -56,7 +63,7 @@ nav_active: home
 </section>
 
 <!-- How it works -->
-<section class="section section-white">
+<section class="section">
     <div class="container">
         <div class="section-head">
             <h2>How it works</h2>
@@ -79,7 +86,7 @@ nav_active: home
     </div>
 </section>
 
-{% include sections/testimonials.html title="What business owners say" %}
+{% include sections/testimonials.html %}
 
 <!-- Pricing: the same cards as /plans.html -->
 <section class="section" id="pricing">
@@ -98,10 +105,10 @@ nav_active: home
     <div class="container note">
         <img src="{{ '/images/optimized/avatar.webp' | relative_url }}" alt="Jennifer Flaming" width="160" height="160" loading="lazy">
         <div>
-            <h2>It's always about time.</h2>
+            <h2>It’s always about time.</h2>
             <p>The moment you owe the CRA, time turns against you. Interest piles up daily, and every month you wait, the weight gets heavier.</p>
-            <p>I've worked with hundreds of businesses over the past eleven years. Years of paperwork, boxes full of receipts: we work through it all, find every deduction we can, and bring down what's owed. We'll even come to your office and pick it up.</p>
-            <p>We're not just here to clean up the past. We're here to clear the way for what comes next.</p>
+            <p>I’ve worked with hundreds of businesses over the past eleven years. Years of paperwork, boxes full of receipts: we work through it all, find every deduction we can, and bring down what’s owed. We’ll even come to your office and pick it up.</p>
+            <p>We’re not just here to clean up the past. We’re here to clear the way for what comes next.</p>
             <p class="signature">&mdash; Jennifer Flaming, Founder</p>
         </div>
     </div>

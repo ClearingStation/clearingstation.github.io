@@ -2,7 +2,7 @@
 #   - the Services dropdown in the header and the footer column (name, url, note)
 #   - the service cards on the home page (summary, price)
 #   - the detailed cards on /services.html (features)
-# Each url is that service's own landing page. Prices must match _data/pricing.yml.
+# Each url is that service’s own landing page. Prices must match _data/pricing.yml.
 - name: Monthly Bookkeeping
   url: /monthly-bookkeeping-winnipeg.html
   note: A dedicated bookkeeper, from $299/month
@@ -21,7 +21,7 @@
   note: Behind on your books? Get current.
   summary: Months or years behind? We sort the backlog, file what is overdue and talk to the CRA for you.
   # Catch-up is priced per month of books we bring current. Keep both lines in sync.
-  price: From $199 per month behind
+  price: From $199/month behind
   price_month: 199
   icon: '<circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline>'
   features:

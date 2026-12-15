@@ -13,7 +13,7 @@ extra_css: /assets/css/start.css
 
             <!-- Info Side -->
             <div class="info-section">
-                <h2>Why Schedule a Free Consultation?</h2>
+                <h2>What you get from a free call</h2>
 
                 <ul class="benefit-list">
                     <li class="benefit-item">
@@ -25,8 +25,8 @@ extra_css: /assets/css/start.css
                             </svg>
                         </div>
                         <div class="benefit-content">
-                            <h3>Review Your Situation</h3>
-                            <p>Get a second opinion and a clear understanding of where you stand financially.</p>
+                            <h3>A look at where you stand</h3>
+                            <p>Get a second opinion on your books and taxes, and a clear picture of what needs work.</p>
                         </div>
                     </li>
 
@@ -38,8 +38,8 @@ extra_css: /assets/css/start.css
                             </svg>
                         </div>
                         <div class="benefit-content">
-                            <h3>Expert Guidance</h3>
-                            <p>Receive personalized advice and recommendations from an experienced professional.</p>
+                            <h3>Plain advice</h3>
+                            <p>Jennifer tells you which plan fits, what it costs, and when the cheaper plan is enough.</p>
                         </div>
                     </li>
 
@@ -51,15 +51,15 @@ extra_css: /assets/css/start.css
                             </svg>
                         </div>
                         <div class="benefit-content">
-                            <h3>Discover How We Can Help</h3>
-                            <p>Learn how we can simplify your finances and support your growth. No pressure to make decisions—just explore your options.</p>
+                            <h3>No pressure</h3>
+                            <p>Ten minutes, free. You decide later, or never.</p>
                         </div>
                     </li>
                 </ul>
 
                 <!-- Jennifer Card -->
                 <div class="jennifer-card">
-                    <img src="images/optimized/avatar.png" alt="Jennifer Flaming" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2272%22 height=%2272%22 viewBox=%220 0 72 72%22%3E%3Crect fill=%22%23e2e8f0%22 width=%2272%22 height=%2272%22 rx=%2236%22/%3E%3Ctext x=%2236%22 y=%2244%22 text-anchor=%22middle%22 fill=%22%231a365d%22 font-size=%2224%22%3EJF%3C/text%3E%3C/svg%3E'">
+                    <img src="{{ '/images/optimized/avatar.webp' | relative_url }}" alt="Jennifer Flaming" width="72" height="72">
                     <div class="jennifer-card-content">
                         <h4>Jennifer Flaming</h4>
                         <p class="title">Founder, ClearingStation</p>
@@ -72,21 +72,16 @@ extra_css: /assets/css/start.css
 
             <!-- Form Side -->
             <div class="form-wrap">
-                {% include lead-form.html caller=false source="Free consultation" h1=true title="Start Your Free Consultation" intro="Speak directly with Jennifer in a relaxed, no-pressure conversation. We're here to help." success="We're excited to connect with you. Jennifer will call you soon." %}
+                {% include lead-form.html caller=false source="Free consultation" h1=true title="Book a free <span class=nowrap>10-minute</span> call" intro="Talk to Jennifer herself. No sales pitch, no obligation." success="Jennifer will call you soon." %}
 
                 <!-- Trust Section -->
                 <div class="trust-section">
-                    <div class="trust-badges">
-                        <img src="images/optimized/gaap.png" alt="GAAP Compliant" onerror="this.style.display='none'">
-                        <img src="images/optimized/dun.png" alt="Dun & Bradstreet" onerror="this.style.display='none'">
-                        <img src="images/optimized/ssl-badge.png" alt="SSL Secured" onerror="this.style.display='none'">
-                    </div>
                     <div class="location-badge">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                             <circle cx="12" cy="10" r="3"></circle>
                         </svg>
-                        Proudly based in Manitoba, Canada
+                        Based in Winnipeg, Manitoba
                     </div>
                 </div>
             </div>
