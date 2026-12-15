@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+{% comment %}Moves an old URL to its new page. Front matter: permalink (old URL), to (new path).
+The canonical tag tells Google which page counts; the refresh and script move the visitor.{% endcomment %}
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved</title>
+<link rel="canonical" href="{{ page.to | absolute_url }}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={{ page.to | relative_url }}">
+<script>location.replace('{{ page.to | relative_url }}' + location.hash);</script>
+</head>
+<body><p>This page moved to <a href="{{ page.to | relative_url }}">{{ page.to | absolute_url }}</a>.</p></body>
+</html>

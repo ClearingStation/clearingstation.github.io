@@ -24,6 +24,13 @@ author_url: /about.html
 share_image: /images/optimized/jennifer.jpg
 
 defaults:
+  # Redirect stubs for old .htm URLs: out of the sitemap and out of Google
+  - scope:
+      path: "redirects"
+    values:
+      layout: redirect
+      sitemap: false
+      noindex: true
   # Blog posts get pretty URLs; pages keep their .html names (nav links use them)
   - scope:
       path: ""
@@ -52,7 +59,24 @@ exclude:
   # Glob form, because a plain "index.htm" prefix-matches index.html too.
   - "index.ht[m]"
   - worker
-# Root CSS/JS stay in the build: the old .htm pages still load them
+  # Old site and private files: never served. Old URLs with search traffic redirect (see redirects/).
+  - "*.ht[m]"          # all old .htm pages (glob form, so .html pages stay in)
+  - "*.pdf"
+  - "*.org"
+  - "*.sh"
+  - README.md
+  - docs
+  - "New Project*"
+  - style.css
+  - style2.css
+  - stylecomp.css
+  - main.css
+  - pico.css
+  - slick.css
+  - slick-theme.css
+  - dashboard.css
+  - script.js
+  - offer.js
 
 # Site data (used in includes)
 phone: "(204) 381-9308"
