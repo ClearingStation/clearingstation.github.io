@@ -7,23 +7,11 @@
   image: physicians
   alt: Experienced physician in a white coat writing notes at his office desk
 
-- name: Real Estate
-  url: /bookkeeping-real-estate-winnipeg.html
-  note: Agents and landlords
-  image: real-estate
-  alt: Real estate agent handing house keys to a buyer
-
-- name: Contractors & Trucking
-  url: /bookkeeping-contractors-trucking-winnipeg.html
+- name: Contractors
+  url: /bookkeeping-contractors-winnipeg.html
   note: Job costing reports and WIP schedules
-  image: contractors-trucking
+  image: contractors
   alt: Contractor in a hard hat and safety vest on a job site
-
-- name: E-Commerce
-  url: /bookkeeping-ecommerce-winnipeg.html
-  note: Books that match your payouts
-  image: ecommerce
-  alt: Online seller packing an order into a shipping box
 
 - name: Self-Employed
   url: /bookkeeping-self-employed-winnipeg.html
