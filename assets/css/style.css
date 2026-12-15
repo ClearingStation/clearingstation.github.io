@@ -418,3 +418,6 @@ details:target { animation: target-flash 2s var(--ease); }
 .not-found h1 { margin-bottom: 16px; }
 .not-found .lead { margin: 0 auto 32px; }
 .not-found .paths { margin-top: 40px; }
+
+/* Two industry cards: a centred pair */
+.card-grid:has(> .industry:nth-child(2):last-child) { grid-template-columns: repeat(2, 1fr); max-width: 760px; margin-inline: auto; }
