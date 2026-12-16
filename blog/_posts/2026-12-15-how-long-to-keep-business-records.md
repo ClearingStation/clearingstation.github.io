@@ -5,7 +5,7 @@ date: 2026-12-15
 category: cra
 series: records
 part: 1
-service: /cra-audit-support-winnipeg.html
+service: /monthly-bookkeeping-winnipeg.html
 keyword: "how long to keep business records canada"
 short:
   means: "Keep most records six years from the end of the last tax year they relate to. Some must be kept longer."
@@ -77,4 +77,4 @@ If you want a kind of document kept longer than six years, for example ten, tell
 2. Pull out anything about a building, a vehicle or investments you still own. Those stay.
 3. Find your share register and minute book, if you have a corporation.
 
-The next guide in this series explains the different letters CRA sends and what each one means. To have us keep your records, see [CRA audit support in Winnipeg](/cra-audit-support-winnipeg.html).
+The next guide in this series explains the different letters CRA sends and what each one means. To have us keep your records, see [monthly bookkeeping in Winnipeg](/monthly-bookkeeping-winnipeg.html).

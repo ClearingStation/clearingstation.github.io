@@ -519,7 +519,7 @@ body.accents { --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 
 /* ===== SAMPLE SHEETS =====
    Annotated sample documents built on the report sheet (.lp-report):
-   - .lp-letter: annotated sample CRA letter (cra-audit-support-winnipeg.html) and sample pages on the physician pages
+   - .lp-letter: sample pages on the physician pages
    Shared: .lp-sample (the "Sample" strip on top of a sheet). */
 
 /* "Sample" strip: first line of a sheet, same look as the sheet's column heads */

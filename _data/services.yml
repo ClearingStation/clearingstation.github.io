@@ -54,18 +54,8 @@
     - Missed deductions found
     - Tax planning for next year
 
-- name: CRA Audit Support
-  url: /cra-audit-support-winnipeg.html
-  note: Got a CRA letter? Talk to us first.
-  summary: Got a CRA letter? We answer it for you.
-  price: Fixed quote
-  icon: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>'
-  features:
-    - Audits, reviews and document requests
-    - Response prepared and sent
-    - We speak to the CRA for you
-
-# The three letters CRA chases hardest: one page each, linked from the CRA page
+# The three letters CRA chases hardest: one page each, in the footer and from the guides.
+# No general CRA audit page: we do not target people already in an audit.
 - name: CRA Vehicle Expense Audit
   url: /cra-vehicle-expense-audit-winnipeg.html
   note: CRA wants your mileage log?

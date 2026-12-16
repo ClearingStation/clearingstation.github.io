@@ -5,7 +5,7 @@ Each post supports one landing page. Seasonal posts are placed before the deadli
 Pace: 2 posts per week to mid-January, then every second day.
 
 Landing pages: MB = monthly-bookkeeping-winnipeg, CU = catch-up-bookkeeping-winnipeg,
-PR = bookkeeping-payroll-winnipeg, TX = tax-filing-winnipeg, CRA = cra-audit-support-winnipeg,
+PR = bookkeeping-payroll-winnipeg, TX = tax-filing-winnipeg, CRA = the CRA letter pages (vehicle, GST, payroll),
 ON = online-bookkeeping-manitoba, and the 2 industry pages (physicians, contractors).
 
 Published 2026-12-15: three series of guides (physicians 6, contractors 6, records 3).
@@ -35,7 +35,6 @@ Rows 14 and 16 are dropped: the medical clinics and self-employed pages no longe
 | 19 | 2027-01-26 | Bookkeeping for Real Estate Agents in Winnipeg | bookkeeping for real estate winnipeg (11) | industries | real-estate |
 | 20 | 2027-01-28 | Payroll Remittances in Canada: Due Dates and Mistakes | payroll services for small businesses winnipeg | payroll | PR |
 | 21 | 2027-01-30 | Contractor Bookkeeping: Job Costing Made Simple | contractor bookkeeping services winnipeg (7) | industries | contractors-trucking |
-| 22 | 2027-02-01 | What Happens in a CRA Audit (From Someone Who Handled 100+) | tax audit help winnipeg | cra | CRA |
 | 23 | 2027-02-03 | Tax-Ready Bookkeeping: What to Have Ready in March | tax ready bookkeeping winnipeg | tax | TX |
 | 24 | 2027-02-05 | Home Office Expenses for Self-Employed Manitobans | self employed deductions manitoba | tax | TX |
 | 25 | 2027-02-07 | Bookkeeping for E-Commerce: Matching Shopify and Amazon Payouts | bookkeeping for ecommerce winnipeg | industries | ecommerce |

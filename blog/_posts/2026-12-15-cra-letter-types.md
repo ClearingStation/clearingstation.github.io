@@ -5,12 +5,12 @@ date: 2026-12-15
 category: cra
 series: records
 part: 2
-service: /cra-audit-support-winnipeg.html
+service: /monthly-bookkeeping-winnipeg.html
 keyword: "cra letter types"
 short:
   means: "Most CRA letters are not audits. The type of letter decides how fast you answer and what you send."
   we: "Recognize CRA letters in your mail and tell you what each one is and when the reply is due."
-  you: "Send us every CRA letter, and call before you reply to a review or an audit."
+  you: "Send us every CRA letter, and call before you reply to a review."
 faq:
   - q: "Is a CRA review the same as an audit?"
     a: "No. CRA says that when it selects a return for review, it does not represent a tax audit."
@@ -82,6 +82,6 @@ A CRA letter can sit in a box of mail for weeks. The reply date printed in it do
 
 1. Find the letter's type, tax year and reply date. Write the date on the envelope.
 2. Do not send originals. Send copies.
-3. If the letter is a review or audit, call us before you reply.
+3. If the letter is a review or a request for documents, call us before you reply.
 
-See [CRA audit support in Winnipeg](/cra-audit-support-winnipeg.html). If you are behind as well, start with [years of unfiled returns](/blog/unfiled-tax-returns-catching-up/).
+CRA asks about vehicles, GST and payroll most often. See [vehicle expense letters](/cra-vehicle-expense-audit-winnipeg.html), [GST reviews](/cra-gst-review-winnipeg.html) and [payroll letters](/cra-payroll-audit-winnipeg.html). If you are behind as well, start with [years of unfiled returns](/blog/unfiled-tax-returns-catching-up/).
