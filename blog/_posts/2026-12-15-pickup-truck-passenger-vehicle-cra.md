@@ -68,4 +68,4 @@ For the 90% test, a log written up at year-end from memory is weak. A log record
 2. Ask how each truck is really used after hours.
 3. Note the odometer readings on December 31.
 
-See [contractor bookkeeping in Winnipeg](/bookkeeping-contractors-winnipeg.html). The next guide shows how GPS turns your trucks' drives into job costs and a logbook.
+See [contractor bookkeeping in Winnipeg](/bookkeeping-contractors-winnipeg.html). The next guide shows how GPS turns your trucks' drives into job costs and a logbook. If CRA already asked for the log, see [what to send when CRA asks for your mileage log](/blog/cra-asked-for-mileage-log/).

@@ -79,3 +79,5 @@ The split of costs must be fair and reasonable. We write the method down once an
 3. Keep the request letter for each report with its invoice. The purpose decides the tax.
 
 If you want us to check your setup, see [bookkeeping for physicians in Winnipeg](/bookkeeping-physicians-winnipeg.html). The next guide in this series shows how much of the money in your MPC is really yours to take.
+
+If CRA is already reviewing your corporation's GST, see [CRA GST review help](/cra-gst-review-winnipeg.html).

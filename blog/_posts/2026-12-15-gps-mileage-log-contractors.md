@@ -69,3 +69,5 @@ If a crew member drives their own truck and you pay them per kilometre, the same
 3. Call us to talk about trackers for your trucks.
 
 See [contractor bookkeeping in Winnipeg](/bookkeeping-contractors-winnipeg.html). The next series covers records and paper for every client, starting with how long to keep business records.
+
+Already have a CRA letter about a vehicle? Read [what to send when CRA asks for your mileage log](/blog/cra-asked-for-mileage-log/), or see [CRA vehicle expense audit help](/cra-vehicle-expense-audit-winnipeg.html).

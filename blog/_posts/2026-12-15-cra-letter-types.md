@@ -50,6 +50,12 @@ CRA says that when it selects a return for review, "it does not represent a tax 
 
 **What to do:** the letter names the claim and the documents CRA wants. Send exactly that, organized, by the date in the letter. If you need more time, call the number on the letter before the date.
 
+### The reviews owners get most
+
+- **Vehicle expenses.** CRA asks for your mileage log. See [what to send when CRA asks for your mileage log](/blog/cra-asked-for-mileage-log/).
+- **GST/HST.** CRA holds a refund or asks for the invoices behind your input tax credits. See [CRA is holding your GST refund](/blog/cra-holding-gst-refund/).
+- **Payroll.** A PIER report lists CPP or EI shortfalls on your T4s. See [a PIER report from CRA](/blog/pier-report-cra/).
+
 ## Audit
 
 "A CRA auditor will contact you by mail or phone, or both, to start the audit process" ([CRA: RC4188, What you should know about audits](https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4188/what-you-should-know-about-audits.html)). At the end, the auditor sends a proposal letter with the changes. RC4188 says: "You will have 30 days to agree or disagree with the proposal." Then comes a final letter, and a notice of reassessment if the tax changes.

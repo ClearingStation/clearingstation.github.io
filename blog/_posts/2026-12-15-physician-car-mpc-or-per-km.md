@@ -81,3 +81,5 @@ There is a shortcut. After one full 12-month logbook (the base year), you can ke
 3. Find the purchase or lease papers for your car. The price decides a lot.
 
 See [bookkeeping for physicians in Winnipeg](/bookkeeping-physicians-winnipeg.html). The next guide covers what changes for your corporation at 65.
+
+If CRA has asked for your logbook, see [CRA vehicle expense audit help](/cra-vehicle-expense-audit-winnipeg.html).
