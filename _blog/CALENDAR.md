@@ -36,7 +36,7 @@ Rows 14 and 16 are dropped: the medical clinics and self-employed pages no longe
 | 20 | 2027-01-28 | Payroll Remittances in Canada: Due Dates and Mistakes | payroll services for small businesses winnipeg | payroll | PR |
 | 21 | 2027-01-30 | Contractor Bookkeeping: Job Costing Made Simple | contractor bookkeeping services winnipeg (7) | industries | contractors-trucking |
 | 22 | 2027-02-01 | What Happens in a CRA Audit (From Someone Who Handled 100+) | tax audit help winnipeg | cra | CRA |
-| 23 | 2027-02-03 | Tax-Ready Bookkeeping: What Your Accountant Needs in March | tax ready bookkeeping winnipeg | tax | TX |
+| 23 | 2027-02-03 | Tax-Ready Bookkeeping: What to Have Ready in March | tax ready bookkeeping winnipeg | tax | TX |
 | 24 | 2027-02-05 | Home Office Expenses for Self-Employed Manitobans | self employed deductions manitoba | tax | TX |
 | 25 | 2027-02-07 | Bookkeeping for E-Commerce: Matching Shopify and Amazon Payouts | bookkeeping for ecommerce winnipeg | industries | ecommerce |
 | 26 | 2027-02-09 | How Much Does a Bookkeeper Cost in Winnipeg? | bookkeeping company winnipeg (29) | hiring | MB |

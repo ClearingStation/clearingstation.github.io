@@ -26,7 +26,7 @@ faq:
 
 A new corporation "may choose any tax year-end" as long as its first tax year is not longer than 53 weeks from the date it was incorporated ([CRA: Determining your corporation's tax year](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/when-file-your-corporation-income-tax-return/determining-your-corporation-s-tax-year.html)). The first year may be short. One exception matters for physicians: a professional corporation that is a member of a partnership must have a December 31 year-end.
 
-Choose it with your accountant. It decides every deadline below.
+Choose it with us. It decides every deadline below.
 
 ## The corporate deadlines
 
@@ -70,11 +70,11 @@ CPSM says "All permits expire on October 31", and changes must be reported withi
 - If you pay a business cost personally, keep the receipt. The corporation owes it back to you, and the books record that.
 - Do not move money to yourself without deciding what it is: salary, dividend or a loan you will repay.
 
-**How we handle this:** we set up the corporation's books, payroll and a calendar of its deadlines in the first month. Each transfer between you and the corporation is labelled in the month it happens. Your accountant gets a clean first year-end.
+**How we handle this:** we set up the corporation's books, payroll and a calendar of its deadlines in the first month. Each transfer between you and the corporation is labelled in the month it happens. Your first year-end starts from clean books.
 
 ## What to do next
 
-1. Write down the incorporation date, and choose the year-end with your accountant.
+1. Write down the incorporation date, and choose the year-end with us.
 2. Send us the incorporation papers and the bank account details.
 3. Call Jennifer before the first salary payment.
 

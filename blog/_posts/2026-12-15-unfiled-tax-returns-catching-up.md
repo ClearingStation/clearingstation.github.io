@@ -69,7 +69,7 @@ If CRA has already charged penalties or interest, you can ask it to cancel or wa
 1. **Collect the bank and card statements** for each year, for every account the business used. These are the backbone. Receipts come second.
 2. **Rebuild each year, oldest first.** Every bank line gets its receipt or a written reason. You get one list of what is missing, not a call for each item.
 3. **Work out the tax owing for each year** before anything is filed. You see the total, with the penalties and interest estimated both with and without the VDP.
-4. **Decide the route with you and your accountant.** If the VDP fits, the application goes in with the returns and the payment or a request for a payment arrangement.
+4. **Decide the route with you.** If the VDP fits, the application goes in with the returns and the payment or a request for a payment arrangement.
 5. **File, then keep it current.** The year you are in is booked monthly, so it never piles up again.
 
 **How we handle this:** old statements are read line by line, from paper or PDF, for every year. Each bank line is matched to its receipt. The month is not closed until every line has its paper or a written reason. You get one list of what is missing for all the years.

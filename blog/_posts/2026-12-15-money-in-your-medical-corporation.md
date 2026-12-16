@@ -30,7 +30,7 @@ Start with the bank balance and take away:
 
 1. **Corporate tax on this year's profit, less the instalments already paid.** In Manitoba the provincial rate on active business income up to the $500,000 small business limit is 0% ([CRA: Manitoba corporation tax](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/manitoba-provincial-corporation-tax.html)). The federal tax still applies.
 2. **Payroll remittances you hold.** Tax, CPP and EI taken off staff pay belong to CRA from the day you pay the staff.
-3. **Bills you owe and have not paid.** Rent, the EMR licence, the lab, your accountant.
+3. **Bills you owe and have not paid.** Rent, the EMR licence, the lab.
 4. **A buffer for overhead.** Your fees arrive on a schedule. Your rent and staff do not wait for it.
 5. **GST, if your MPC is registered.** Most physicians are not. See [GST for physicians](/blog/gst-for-physicians/).
 

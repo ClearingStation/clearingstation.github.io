@@ -9,7 +9,7 @@ service: /bookkeeping-physicians-winnipeg.html
 keyword: "medical corporation at 65"
 short:
   means: "At 65, dividends to your spouse can fall outside TOSI, and RRIF income can be split. The RRSP must be converted by the end of the year you turn 71."
-  we: "Prepare the numbers in the fall of the year you turn 65, so you and your accountant decide before December."
+  we: "Prepare the numbers in the fall of the year you turn 65, so you can decide before December."
   you: "Tell us the year you and your spouse turn 65."
 faq:
   - q: "Can my MPC pay dividends to my spouse once I turn 65?"
@@ -35,7 +35,7 @@ One detail matters for a medical corporation. CRA's guidance says shares of a pr
 What this means in practice:
 
 - The test is your age at the **end of the year**, not the date of the dividend.
-- The amount must have been an excluded amount in **your** hands. If you work in the practice an average of at least 20 hours a week in the year, or did so in any five earlier years, the practice is generally an excluded business for you. Confirm it with your accountant.
+- The amount must have been an excluded amount in **your** hands. If you work in the practice an average of at least 20 hours a week in the year, or did so in any five earlier years, the practice is generally an excluded business for you. We confirm it with you.
 - Your spouse must hold shares that can receive the dividend. Look at the minute book and the share classes before December, not in April.
 
 ## 2. Pension income splitting

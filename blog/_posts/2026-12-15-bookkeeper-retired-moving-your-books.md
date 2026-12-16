@@ -8,33 +8,33 @@ part: 3
 service: /monthly-bookkeeping-winnipeg.html
 keyword: "bookkeeper retired"
 short:
-  means: "Your books continue from the last year your accountant closed. What you need is in your old bookkeeper's office and software."
+  means: "Your books continue from the last closed year-end. What you need is in your old bookkeeper's office and software."
   we: "Contact your old bookkeeper or accountant for you, start from the last closed year-end, and rebuild any months since."
   you: "Introduce us with one email or call. Tell your old bookkeeper we will ask for the items below."
 faq:
   - q: "Where do the new books start?"
-    a: "At the last year-end your accountant closed. The balances from those final statements are the opening balances. Any months after that are rebuilt from the bank statements."
+    a: "At the last closed year-end. The balances from those final statements are the opening balances. Any months after that are rebuilt from the bank statements."
   - q: "Who keeps the old paper?"
     a: "You do. CRA expects records to be kept for six years from the end of the last tax year they relate to. If your old bookkeeper holds them, get them back before the office closes."
-  - q: "Do I have to change accountants too?"
-    a: "No. We work with your accountant, and send the year-end package to them."
+  - q: "Who does the year-end after the switch?"
+    a: "We do. We keep the books each month, close the year and file the returns."
 ---
 
-**When your bookkeeper retires, the books do not start over.** They continue from the last year-end your accountant closed. Everything after that date has to be rebuilt or carried across. The items below are what to ask for, ideally before the office closes.
+**When your bookkeeper retires, the books do not start over.** They continue from the last closed year-end. Everything after that date has to be rebuilt or carried across. The items below are what to ask for, ideally before the office closes.
 
 ## The list to ask for
 
 **The last closed year**
 
-- The date of the last year-end your accountant finished, and the final financial statements for it.
-- The accountant's adjusting entries for that year, so our opening balances match theirs.
+- The date of the last closed year-end, and the final financial statements for it.
+- The year-end adjusting entries for that year, so our opening balances match the final statements.
 - The general ledger and trial balance at that date, as a backup or export from their software.
 
 **What was still open**
 
 - The list of unpaid customer invoices and unpaid bills at that date.
 - Loan statements and the balance owed between you and your corporation (the shareholder loan).
-- The schedule of equipment and vehicles your accountant claims depreciation on.
+- The schedule of equipment and vehicles claimed for depreciation.
 
 **Payroll, if you have staff or pay yourself a salary**
 
@@ -55,7 +55,7 @@ faq:
 
 ## Where the new books start
 
-1. **Opening balances** come from the accountant's final statements for the last closed year.
+1. **Opening balances** come from the final statements for the last closed year.
 2. **The months since** are rebuilt from the bank statements, line by line. If that is more than a few months, it is a catch-up, and you get a fixed price for it first.
 3. **From then on** the books are kept monthly.
 
