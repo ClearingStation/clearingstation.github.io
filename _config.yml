@@ -83,6 +83,7 @@ answer_hours: "Mon&ndash;Fri, 8&ndash;5"
 email: "support@clearingstation.ca"
 address: "1460 Chevrier Blvd #200<br>Winnipeg, MB R3T 1Y6"
 ga_id: "G-F06R6NDCPK"
+ads_id: "AW-10952607464"   # Google Ads account (docs/google-ads)
 # Structured address and map position for the LocalBusiness schema
 street: "1460 Chevrier Blvd #200"
 city: Winnipeg
