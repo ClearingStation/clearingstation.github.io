@@ -9,14 +9,11 @@ timezone: America/Winnipeg
 
 # Build settings
 markdown: kramdown
-# The blog is off for now. To turn it on again:
-#   1. Remove "blog/" from the exclude list below.
-#   2. Uncomment the plugin and feed lines here, and the jekyll-feed group in the Gemfile.
-#   3. Put {% feed_meta %} back in _includes/head.html, under the seo include.
-# plugins:
-#   - jekyll-feed      # /blog/feed.xml (sitemap.xml is our own template)
-# feed:
-#   path: blog/feed.xml
+# Blog: posts in blog/_posts, series in _data/series.yml, writing rules in _blog/README.md.
+plugins:
+  - jekyll-feed      # /blog/feed.xml (sitemap.xml is our own template)
+feed:
+  path: blog/feed.xml
 
 # Default author and share image for SEO tags (_includes/seo.html)
 author: Jennifer Flaming
@@ -47,7 +44,7 @@ exclude:
   - node_modules
   - vendor
   - "*.zip"
-  - blog/            # blog is off for now (index and posts), see the note at "Build settings"
+  - "blog/_posts/2024-*"   # old plumbing posts: unchecked claims, kept out of the site
   - clearingstation.ca-Performance-on-Search-2026-01-29
   - searchconsole   # Search Console exports, not for the public site
   - invoice-details.html

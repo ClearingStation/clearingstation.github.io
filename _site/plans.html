@@ -75,6 +75,7 @@
 
 
 
+<link type="application/atom+xml" rel="alternate" href="https://www.clearingstation.ca/blog/feed.xml" title="ClearingStation Ltd." />
 <!-- Site icon (same as the ERP app): SVG for modern browsers, PNG for Google results, ICO fallback, Apple home screen -->
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
@@ -136,13 +137,9 @@
                             
                             <li><a href="/catch-up-bookkeeping-winnipeg.html"><strong>Catch-Up Bookkeeping</strong><span>Behind on your books? Get current.</span></a></li>
                             
-                            <li><a href="/bookkeeping-payroll-winnipeg.html"><strong>Bookkeeping + Payroll</strong><span>Pay runs, remittances, T4s and ROEs</span></a></li>
-                            
                             <li><a href="/tax-filing-winnipeg.html"><strong>Tax Accountant</strong><span>Personal, self-employed and corporate</span></a></li>
                             
                             <li><a href="/cra-audit-support-winnipeg.html"><strong>CRA Audit Support</strong><span>Got a CRA letter? Talk to us first.</span></a></li>
-                            
-                            <li><a href="/online-bookkeeping-manitoba.html"><strong>Online Bookkeeping</strong><span>Fully online, anywhere in Manitoba</span></a></li>
                             
                             <li><a href="/services.html"><strong>All Services &rarr;</strong></a></li>
                         </ul>
@@ -304,7 +301,7 @@
             <span class="lp-eyebrow">Who you talk to</span>
             <h2>Jennifer Flaming</h2>
             <p class="lp-role">Founder, ClearingStation Ltd.</p>
-            <p>Jennifer has spent more than eleven years keeping books and filing taxes for Manitoba businesses. She has handled more than 100 CRA audits for clients, from the first letter to the final answer.</p>
+            <p>Jennifer has spent more than eleven years keeping books and filing taxes for Manitoba businesses. She has handled more than 100 CRA audits for clients, from the first letter to the final answer. She has also helped high-income professionals settle large amounts owed to CRA.</p>
             <p>Not sure which plan fits? Call Jennifer for 10 minutes. She tells you plainly what your books need, what it costs, and when the cheaper plan is enough.</p>
             <a href="/start.html" class="btn btn-primary">Book a free 10-minute call 
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
@@ -507,6 +504,8 @@
                     
                     <li><a href="/bookkeeping-contractors-winnipeg.html">Contractors</a></li>
                     
+                    <li><a href="/new-medical-corporation-winnipeg.html">New Medical Corporations</a></li>
+                    
                 </ul>
             </div>
             <div>
@@ -514,6 +513,7 @@
                 <ul class="footer-links">
                     <li><a href="/about.html">About</a></li>
                     <li><a href="/plans.html">Pricing</a></li>
+                    <li><a href="/blog/">Guides</a></li>
                     <li><a href="/security.html">Security</a></li>
                     <li><a href="/support.html">Help</a></li>
                 </ul>
@@ -535,14 +535,19 @@
     </div>
 </footer>
 
-    <!-- Mobile call bar (phones only): a labelled, full-width tap-to-call at the bottom of every page -->
+    <!-- Mobile action bar (phones only): call Jennifer, or leave a number in the lead form.
+     "Leave your number" points to /start.html; the script in _layouts/default.html points it to this page's own
+     form (#lead) when there is one, and hides the bar while that form is on screen. -->
 
-<a href="tel:2043819308" class="call-bar">
-    
-<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+<div class="call-bar">
+    <a class="call-bar-call" href="tel:2043819308">
+        
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
 
-    <span><strong>Call Jennifer &middot; (204) 381-9308</strong><small>She answers Mon&ndash;Fri, 8&ndash;5</small></span>
-</a>
+        <span><strong>Call Jennifer</strong><small>(204) 381-9308</small></span>
+    </a>
+    <a class="call-bar-form" href="/start.html">Leave your number</a>
+</div>
 
 
     <!-- Header shadow after the first 50px of scroll: watch a 1px marker instead of every scroll event -->
@@ -552,14 +557,20 @@
             document.getElementById('header').classList.toggle('scrolled', !e[0].isIntersecting);
         }).observe(document.getElementById('top-marker'));
 
-        // Phone call bar: hidden while the hero's own call button is on screen, so the number shows only once.
-        // Pages without a hero call button show the bar at once.
+        // Phone action bar. Home page: hidden while the hero's own call button is on screen (or still below).
+        // Pages with a lead form: "Leave your number" jumps to it, and the bar hides while the form is on screen.
         (function () {
-            var bar = document.querySelector('.call-bar'), heroCall = document.querySelector('.hero .btn-call');
-            if (!bar || !heroCall) return;
-            new IntersectionObserver(function (e) {
+            var bar = document.querySelector('.call-bar'), heroCall = document.querySelector('.hero .btn-call'),
+                form = document.getElementById('lead');
+            if (!bar) return;
+            if (heroCall) new IntersectionObserver(function (e) {
                 bar.classList.toggle('is-hidden', e[0].isIntersecting || e[0].boundingClientRect.top > 0);
             }).observe(heroCall);
+            if (!form) return;
+            bar.querySelector('.call-bar-form').href = '#lead';
+            new IntersectionObserver(function (e) {
+                bar.classList.toggle('is-hidden', e[0].isIntersecting);
+            }).observe(form);
         })();
     </script>
 </body>

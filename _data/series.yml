@@ -1,0 +1,31 @@
+# Blog series. A post sets `series: <key>` and `part: <n>` (1, 2, 3 ...).
+# Each post links to the next part. The last part links to the first part of `next`.
+# The blog index shows the series first, in this order, each in part order.
+- key: start
+  name: Where most clients start
+  intro: "Behind by years, a bookkeeper who retired, or a new corporation: what happens first, and what you do."
+  landing: /catch-up-bookkeeping-winnipeg.html
+  next: records
+
+- key: physicians
+  name: For physicians
+  intro: "Guides for physicians with a Medical Professional Corporation. Read them in order."
+  landing: /bookkeeping-physicians-winnipeg.html
+  next: records
+
+- key: new-physicians
+  name: For physicians starting out
+  intro: "For physicians who just incorporated or just started practice in Manitoba. Read them in order."
+  landing: /new-medical-corporation-winnipeg.html
+  next: physicians
+
+- key: contractors
+  name: For contractors
+  intro: "Guides for contractors in Manitoba and BC. Read them in order."
+  landing: /bookkeeping-contractors-winnipeg.html
+  next: records
+
+- key: records
+  name: Paper, records and CRA letters
+  intro: "For every client: what to keep, for how long, and what to do when CRA writes."
+  landing: /cra-audit-support-winnipeg.html

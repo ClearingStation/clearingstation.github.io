@@ -1,7 +1,7 @@
 ---
 layout: start
 title: "Bookkeeping for Physicians in Winnipeg | ClearingStation"
-description: "Bookkeeping for physicians in Winnipeg: your MPC books, salary vs dividends, T2 and personal returns. One fixed monthly price. Book a free 10-minute call."
+description: "Bookkeeping for physicians in Winnipeg: hand us the box, we pick it up. Monthly MPC books that show what is yours to take, T2 and personal returns."
 extra_css: /assets/css/start.css
 body_class: chart   # medical chart accents, see start.css
 ---
@@ -13,7 +13,7 @@ body_class: chart   # medical chart accents, see start.css
             <div>
                 <span class="lp-eyebrow">Physicians &amp; MPCs &middot; Winnipeg</span>
                 <h1>Bookkeeping for physicians in Winnipeg, <span class="highlight">built around your MPC</span></h1>
-                <p class="lp-lead">The books, taxes and payroll of your Medical Professional Corporation, and a clear answer on salary or dividends. You forward the paperwork. Your dedicated bookkeeper handles the rest.</p>
+                <p class="lp-lead">Hand us the box of paper, unsorted. We pick it up from your door. Every month you see what is in your Medical Professional Corporation, what of it belongs to CRA, and what is yours to take.</p>
                 <ul class="lp-checks">
                     <li>{% include icons/check.html size=18 %} Monthly books for your MPC, kept by one dedicated bookkeeper</li>
                     <li>{% include icons/check.html size=18 %} Corporate T2 and personal returns for you and your spouse</li>
@@ -27,47 +27,110 @@ body_class: chart   # medical chart accents, see start.css
                 </ul>
                 {% include sections/industry-photo.html %}
             </div>
-            {% include lead-form.html source="Industry: physicians" badge="Free &bull; Confidential" title="Book a free <span class=nowrap>10-minute</span> call about your MPC" intro="Leave your name and how to reach you. Jennifer gets back to you. Ten minutes, between patients is fine." button="Book a free 10-minute call" note="Free &middot; No obligation &middot; Jennifer gets back to you" success="Thank you. Jennifer will call you soon to talk about your MPC. Keep your phone close." %}
+            {% include lead-form.html source="Industry: physicians" badge="Free &bull; Confidential" title="Book a free <span class=nowrap>10-minute</span> call about your MPC" intro="Leave your name and a phone number or email. Jennifer gets back to you. Ten minutes, between patients is fine." button="Talk about my MPC" success="Thank you. Jennifer will call you soon to talk about your MPC. Keep your phone close." %}
         </div>
     </div>
 </section>
+
+<!-- Where you start: the situations people call about first (_data/starts.yml) -->
+{% include sections/starts.html key="physicians" who="physicians" %}
 
 <!-- Who you talk to: Jennifer’s portrait and record -->
 {% include sections/jennifer.html who="physicians and medical practices" note="You talk to Jennifer on the first call. She tells you plainly what your MPC needs and what it costs." %}
 
-<!-- First call: what Jennifer covers in 10 minutes -->
+<!-- Sample monthly summary: what a physician gets back each month. Our own sample with made-up figures, built on the
+     annotated sheet (.lp-letter). Each row: the figure on the left, what it means on the right. -->
 <section class="lp-section">
-    <div class="container lp-narrow">
-        <span class="lp-eyebrow">The first call</span>
-        <h2>What we cover on a <span class=nowrap>10-minute</span> call</h2>
-        <p class="lp-sub">Jennifer asks a few short questions about your practice. Then she tells you what to look at:</p>
-        <div class="lp-cards">
-            <div class="lp-card">
-                <h3>Your MPC setup</h3>
-                <p>New attending, established, or not incorporated yet &mdash; what to check first.</p>
+    <div class="container">
+        <span class="lp-eyebrow">What you get back</span>
+        <h2>One page a month: what is yours to take</h2>
+        <p class="lp-sub">The bank balance is not the answer. This is the page we send each month, with what each line means.</p>
+        <div class="lp-report lp-letter">
+            <p class="lp-sample"><strong>Sample.</strong> Made-up figures for an MPC in Manitoba, to show the layout.</p>
+            <div class="lp-letter-row">
+                <div><p>Cash in the corporation: <strong>$186,400</strong></p></div>
+                <p class="lp-note"><strong>1 &middot; Start</strong> The bank balance. Not all of it is yours.</p>
             </div>
-            <div class="lp-card">
-                <h3>Salary, dividends or a mix</h3>
-                <p>What each choice changes for you personally, and what we need to see to answer.</p>
+            <div class="lp-letter-row">
+                <div>
+                    <p>Corporate tax on this year&rsquo;s profit so far: $14,200</p>
+                    <p>Instalments already paid: $9,000</p>
+                    <p>Still owed to CRA: <strong>&minus;$5,200</strong></p>
+                </div>
+                <p class="lp-note"><strong>2 &middot; Tax</strong> Manitoba&rsquo;s rate on the first $500,000 of practice income is 0%. The federal tax still applies, so we set it aside as the year goes.</p>
             </div>
-            <div class="lp-card">
-                <h3>Expenses doctors often miss</h3>
-                <p>Professional fees and dues, CME, home office, vehicle.</p>
+            <div class="lp-letter-row">
+                <div>
+                    <p>Staff payroll deductions held for CRA: &minus;$3,150</p>
+                    <p>Bills to pay: &minus;$6,800</p>
+                    <p>Two months of overhead: &minus;$24,000</p>
+                </div>
+                <p class="lp-note"><strong>3 &middot; Not yours</strong> Money you hold for CRA and your suppliers, and a buffer so rent and staff never wait for your fees.</p>
             </div>
-            <div class="lp-card">
-                <h3>Paying family members</h3>
-                <p>What the income-splitting rules allow, and what applies to you.</p>
+            <div class="lp-letter-row">
+                <div><p>Available to take: <strong>$147,250</strong></p></div>
+                <p class="lp-note"><strong>4 &middot; Yours</strong> As salary, dividend or shareholder loan. You decide. Each transfer gets its label the month it happens, not at year-end.</p>
+            </div>
+            <div class="lp-letter-row">
+                <div><p>GST paid this year, kept in expenses: $2,940</p></div>
+                <p class="lp-note"><strong>5 &middot; GST</strong> Your medical services are exempt, so the GST you pay is a cost, not a credit. It stays inside the expense.</p>
+            </div>
+            <div class="lp-letter-row">
+                <div><p>Taxable reports, last four quarters: $11,600 of $30,000</p></div>
+                <p class="lp-note"><strong>6 &middot; The $30,000 line</strong> Insurance exams and medical-legal reports are taxable. We count them every quarter and tell you before you reach the line.</p>
             </div>
         </div>
+        {% include sections/lp-cta.html %}
+    </div>
+</section>
+
+<!-- What we check: one numbered fact per row, each links to its guide (blog series "physicians") -->
+<section class="lp-section alt">
+    <div class="container lp-narrow">
+        <span class="lp-eyebrow">What we check</span>
+        <h2>Six things we get right for physicians</h2>
+        <p class="lp-sub">Each one is short here. The full guide has the rules, the numbers and the CRA sources.</p>
+        <ol class="lp-insights">
+            <li>
+                <h3>The GST you pay is a cost, not a credit</h3>
+                <p>Most of your work is GST-exempt, so your MPC cannot claim back the GST it pays. A general setup books it as a refund that never comes. Insurance exams and medical-legal reports are taxable, and they count toward the $30,000 line.</p>
+                <a class="lp-more" href="{{ '/blog/gst-for-physicians/' | relative_url }}">Read: GST for physicians &rarr;</a>
+            </li>
+            <li>
+                <h3>What is in the MPC is not all yours</h3>
+                <p>Tax still owed, staff deductions and bills come first. A transfer with no label becomes a shareholder loan. A loan not repaid within one year after the end of the corporation&rsquo;s tax year in which it was made is generally taxed as income.</p>
+                <a class="lp-more" href="{{ '/blog/money-in-your-medical-corporation/' | relative_url }}">Read: how much is yours to take &rarr;</a>
+            </li>
+            <li>
+                <h3>The CMPA rebate comes back after year-end</h3>
+                <p>Doctors Manitoba&rsquo;s PLIF/CMPA Rebate Program can return the part of an eligible physician&rsquo;s CMPA fee above $1,000. It arrives in the next year. It must go against the same books that paid the fee, so nothing is claimed twice.</p>
+                <a class="lp-more" href="{{ '/blog/cmpa-rebate-and-physician-dues/' | relative_url }}">Read: CMPA rebate and dues &rarr;</a>
+            </li>
+            <li>
+                <h3>Your car: MPC-owned or 73&cent; a kilometre</h3>
+                <p>An MPC car brings a standby charge of 2% of its cost for each 30-day period. Your own car, paid at CRA&rsquo;s 2026 rate, brings a tax-free allowance. Both need a log. A GPS tracker keeps it for you.</p>
+                <a class="lp-more" href="{{ '/blog/physician-car-mpc-or-per-km/' | relative_url }}">Read: a physician&rsquo;s car &rarr;</a>
+            </li>
+            <li>
+                <h3>At 65, three rules change</h3>
+                <p>Dividends to your spouse can fall outside the TOSI rules. RRIF income can be split. And the RRSP must be converted by the end of the year you turn 71. Each one needs numbers ready before December.</p>
+                <a class="lp-more" href="{{ '/blog/medical-corporation-at-65/' | relative_url }}">Read: your MPC at 65 &rarr;</a>
+            </li>
+            <li>
+                <h3>Some records must outlive the corporation</h3>
+                <p>Minutes, share records and the ledger stay two years after the MPC is dissolved. Records of property and share history stay indefinitely. We file each document with its keep-until date.</p>
+                <a class="lp-more" href="{{ '/blog/closing-medical-corporation-records/' | relative_url }}">Read: closing your MPC &rarr;</a>
+            </li>
+        </ol>
     </div>
 </section>
 
 <!-- How it works: three steps, ends in a hands-off month -->
-<section class="lp-section alt">
+<section class="lp-section">
     <div class="container">
         <span class="lp-eyebrow">How it works</span>
         <h2>How physician bookkeeping works with us</h2>
-        <p class="lp-sub">Three steps. Then a hands-off month: you forward, we handle.</p>
+        <p class="lp-sub">Three steps. Then a hands-off month: you hand over the paper, we handle the rest.</p>
         <div class="lp-cards">
             <div class="lp-card">
                 <span class="lp-num">Step 01</span>
@@ -77,12 +140,12 @@ body_class: chart   # medical chart accents, see start.css
             <div class="lp-card">
                 <span class="lp-num">Step 02</span>
                 <h3>We set up your books</h3>
-                <p>We move your file from QuickBooks, other software or your current bookkeeper. Your accounts get sorted.</p>
+                <p>We pick up your box of paper, unsorted, and move your file from QuickBooks, other software or your current bookkeeper. <a href="{{ '/blog/shoebox-bookkeeping-what-to-include/' | relative_url }}">What to put in the box</a>.</p>
             </div>
             <div class="lp-card">
                 <span class="lp-num">Step 03</span>
-                <h3>You forward, we handle</h3>
-                <p>Your dedicated bookkeeper reconciles your income and expenses each month and replies within 24 hours.</p>
+                <h3>You hand over, we handle</h3>
+                <p>Paper in a box or email, whichever is easier. Your dedicated bookkeeper reconciles each month, sends your one-page summary and replies within 24 hours.</p>
             </div>
         </div>
         {% include sections/lp-cta.html %}
@@ -90,7 +153,7 @@ body_class: chart   # medical chart accents, see start.css
 </section>
 
 <!-- Price: one plan for physicians, shown against what it replaces -->
-<section class="lp-section">
+<section class="lp-section alt">
     <div class="container lp-narrow">
         <span class="lp-eyebrow">Fees</span>
         <h2>One price for your whole practice</h2>
@@ -99,7 +162,7 @@ body_class: chart   # medical chart accents, see start.css
             <div class="lp-price">
                 <h3>Professional Corporation</h3>
                 <div class="lp-amount">Fixed<small> monthly price</small></div>
-                <p>Quoted on a free 10-minute call, before you sign anything. A business expense your MPC deducts. Everything included:</p>
+                <p>Quoted on a free 10-minute call, before you sign anything. Everything included:</p>
                 <ul>
                     <li>Monthly bookkeeping for your MPC</li>
                     <li>Corporate tax filing (T2)</li>
@@ -163,7 +226,7 @@ body_class: chart   # medical chart accents, see start.css
         </details>
         <details>
             <summary>Should I incorporate as a physician in Manitoba?</summary>
-            <p>It depends on your income, your spending and your stage, for example a resident finishing training or a locum. There is no single answer. On the call, Jennifer tells you what to look at for your situation.</p>
+            <p>It depends on your income, your spending and your stage, for example a resident finishing training or a locum. There is no single answer. On the call, Jennifer tells you what to look at for your situation. Already incorporated? See <a href="{{ '/new-medical-corporation-winnipeg.html' | relative_url }}">the first year of a new medical corporation</a>.</p>
         </details>
         <details>
             <summary>Should I pay myself salary or dividends from my MPC?</summary>
@@ -171,7 +234,11 @@ body_class: chart   # medical chart accents, see start.css
         </details>
         <details>
             <summary>Do physicians charge GST?</summary>
-            <p>Most medical services are exempt from GST. Some services, such as certain medical-legal reports or cosmetic work, can be taxable. We check what applies to your services.</p>
+            <p>Most medical services are exempt from GST, so you do not charge it and your MPC cannot claim back the GST it pays. Some work is taxable, such as exams for insurance applications, assessments of future care costs for lawsuits and cosmetic work with no medical purpose. You must register and charge GST on it once those taxable sales pass $30,000 in a quarter or over four quarters. <a href="{{ '/blog/gst-for-physicians/' | relative_url }}">GST for physicians</a>.</p>
+        </details>
+        <details>
+            <summary>Do I have to sort my receipts or use an app?</summary>
+            <p>No. Put the paper in a box as it is, and we pick it up from your home or office. We read each page and file it. You never need to log in to anything.</p>
         </details>
         <details>
             <summary>How do you protect my financial information?</summary>
@@ -230,7 +297,9 @@ body_class: chart   # medical chart accents, see start.css
         { "@type": "Question", "name": "Should I pay myself salary or dividends from my MPC?",
           "acceptedAnswer": { "@type": "Answer", "text": "Each has trade-offs. Salary creates RRSP room and CPP contributions; dividends do not. The right mix depends on your income and plans, so we look at your numbers before we answer." } },
         { "@type": "Question", "name": "Do physicians charge GST?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Most medical services are exempt from GST. Some services, such as certain medical-legal reports or cosmetic work, can be taxable. We check what applies to your services." } },
+          "acceptedAnswer": { "@type": "Answer", "text": "Most medical services are exempt from GST, so you do not charge it and your MPC cannot claim back the GST it pays. Some work is taxable, such as exams for insurance applications, assessments of future care costs for lawsuits and cosmetic work with no medical purpose. You must register and charge GST on it once those taxable sales pass $30,000 in a quarter or over four quarters." } },
+        { "@type": "Question", "name": "Do I have to sort my receipts or use an app?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Put the paper in a box as it is, and we pick it up from your home or office. We read each page and file it. You never need to log in to anything." } },
         { "@type": "Question", "name": "How do you protect my financial information?",
           "acceptedAnswer": { "@type": "Answer", "text": "Your data is protected with AES-256 encryption. All our bookkeepers are in-house and located in Manitoba. We handle your records under PIPEDA and PHIA." } }
       ]

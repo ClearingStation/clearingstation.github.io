@@ -1,0 +1,290 @@
+---
+layout: start
+title: "Bookkeeping for a New Medical Corporation in Winnipeg | ClearingStation"
+description: "Just incorporated your medical practice in Manitoba? Books, payroll and every CPSM and CRA date set up from the first month, with a fixed monthly price."
+extra_css: /assets/css/start.css
+body_class: chart   # medical chart accents, see start.css
+---
+
+<!-- Landing page for physicians who just incorporated or just started practice.
+     The page for established MPC owners is bookkeeping-physicians-winnipeg.html.
+     Every rule on this page is sourced in the three guides of the "new-physicians" series. -->
+
+<!-- Hero: the first-year problem in the first screen, form on the right. Graph-paper background (lp-chart). -->
+<section class="lp-hero lp-chart">
+    <div class="container">
+        <div class="lp-hero-grid">
+            <div>
+                <span class="lp-eyebrow">New medical corporations &middot; Winnipeg</span>
+                <h1>Your new medical corporation, <span class="highlight">set up right from the first month</span></h1>
+                <p class="lp-lead">The first year decides the year-end, the payroll account, who gets paid how, and when CRA expects its first instalment. We set it up before the first payment, so nothing needs fixing in year three.</p>
+                <ul class="lp-checks">
+                    <li>{% include icons/check.html size=18 %} Books, payroll and one calendar with every CPSM and CRA date</li>
+                    <li>{% include icons/check.html size=18 %} Your first T2, and your own return for the year you start practice</li>
+                    <li>{% include icons/check.html size=18 %} Every transfer to you labelled the month it happens</li>
+                </ul>
+                <ul class="proof">
+                    <li>{% include google-rating.html %}</li>
+                    <li>Works with <strong>physicians &amp; medical practices</strong></li>
+                    <li><strong>In-house</strong> Manitoba bookkeepers</li>
+                    <li><strong>$115M</strong> in transactions processed</li>
+                </ul>
+            </div>
+            {% include lead-form.html source="Industry: new medical corporation" badge="Free &bull; Confidential" title="Book a free <span class=nowrap>10-minute</span> call about your new MPC" intro="Leave your name and a phone number or email. Jennifer gets back to you. Ten minutes, between patients is fine." button="Talk about my new MPC" note="Have your incorporation date ready, if you have one." success="Thank you. Jennifer will call you soon to talk about your new MPC. Keep your phone close." %}
+        </div>
+    </div>
+</section>
+
+<!-- Who you talk to: Jennifer’s portrait and record -->
+{% include sections/jennifer.html who="physicians and medical practices" note="On the first call, Jennifer asks for your incorporation date and your plans for the first year. Then she tells you which dates come first and what the service costs." %}
+
+<!-- Sample first-year calendar: unique to this page. Made-up dates for one corporation, built on the
+     annotated sheet (.lp-letter). Each row: the date on the left, what it means on the right.
+     Rules and sources: blog post new-medical-corporation-first-year. -->
+<section class="lp-section">
+    <div class="container">
+        <span class="lp-eyebrow">The first year, in dates</span>
+        <h2>One calendar, from the permit to the first T2</h2>
+        <p class="lp-sub">Every new MPC gets its own. This one is for a corporation that was incorporated on July 2, 2026 and chose June 30 as its year-end.</p>
+        <div class="lp-report lp-letter">
+            <p class="lp-sample"><strong>Sample.</strong> Made-up dates for one new MPC in Manitoba, to show the layout.</p>
+            <div class="lp-letter-row">
+                <div><p><strong>July 2, 2026</strong> &middot; Incorporated</p></div>
+                <p class="lp-note"><strong>Start</strong> Every first-year date counts from here. The first tax year can be up to 53 weeks long.</p>
+            </div>
+            <div class="lp-letter-row">
+                <div><p><strong>August 2026</strong> &middot; First salary paid</p>
+                    <p>Payroll account needed by <strong>September 15, 2026</strong></p></div>
+                <p class="lp-note"><strong>Payroll</strong> The account must exist before the first remittance is due: the 15th of the month after the first pay.</p>
+            </div>
+            <div class="lp-letter-row">
+                <div><p><strong>October 31, 2026</strong> &middot; CPSM permit expires</p></div>
+                <p class="lp-note"><strong>Every year</strong> All CPSM permits expire on October 31. The renewal notice comes by email in September.</p>
+            </div>
+            <div class="lp-letter-row">
+                <div><p><strong>March 1, 2027</strong> &middot; T4 and T5 slips for 2026 due</p></div>
+                <p class="lp-note"><strong>Slips</strong> Due by the last day of February. February 28, 2027 is a Sunday, so the next business day counts.</p>
+            </div>
+            <div class="lp-letter-row">
+                <div><p><strong>June 30, 2027</strong> &middot; First year-end</p></div>
+                <p class="lp-note"><strong>No instalments</strong> CRA does not require instalments for most corporate taxes in the first tax year.</p>
+            </div>
+            <div class="lp-letter-row">
+                <div><p><strong>July 31, 2027</strong> &middot; First instalment of the second year</p></div>
+                <p class="lp-note"><strong>The surprise</strong> If the tax for both the first and the second year is over $3,000, instalments can start before the first T2 is filed. We estimate them in the spring.</p>
+            </div>
+            <div class="lp-letter-row">
+                <div><p><strong>September 30, 2027</strong> &middot; First year&rsquo;s tax balance due</p>
+                    <p><strong>December 31, 2027</strong> &middot; First T2 due</p></div>
+                <p class="lp-note"><strong>Two dates</strong> The tax is due three months after the year-end if the corporation meets CRA&rsquo;s conditions, the return six months after.</p>
+            </div>
+        </div>
+        {% include sections/lp-cta.html %}
+    </div>
+</section>
+
+<!-- What we check: one numbered fact per row, each links to its guide (blog series "new-physicians") -->
+<section class="lp-section alt">
+    <div class="container lp-narrow">
+        <span class="lp-eyebrow">What we check</span>
+        <h2>Six things new physicians ask us about</h2>
+        <p class="lp-sub">Each one is short here. The full guide has the rules, the numbers and the sources.</p>
+        <ol class="lp-insights">
+            <li>
+                <h3>Your spouse may own shares. The dividends are another matter</h3>
+                <p>Manitoba lets a spouse, common-law partner or child hold non-voting shares. But the tax on split income usually taxes their dividends at the top rate, and the excluded-shares exception is closed to a medical corporation.</p>
+                <a class="lp-more" href="{{ '/blog/paying-yourself-new-medical-corporation/' | relative_url }}">Read: paying yourself from a new MPC &rarr;</a>
+            </li>
+            <li>
+                <h3>Dividends only? Then your moving costs wait</h3>
+                <p>Moving expenses come off employment or self-employment income at the new location only. A dividend from your MPC is neither. The unused part carries forward to a year with salary or self-employment income earned at the new location.</p>
+                <a class="lp-more" href="{{ '/blog/first-year-of-practice-personal-tax/' | relative_url }}">Read: the year you start practice &rarr;</a>
+            </li>
+            <li>
+                <h3>The bank line of credit gets no student loan credit</h3>
+                <p>The credit for student loan interest is for government student loans only. A government loan combined with another loan loses it.</p>
+                <a class="lp-more" href="{{ '/blog/first-year-of-practice-personal-tax/' | relative_url }}">Read: the year you start practice &rarr;</a>
+            </li>
+            <li>
+                <h3>A year-end bonus has 180 days</h3>
+                <p>The corporation can deduct a bonus in the year it declares it, but only if the bonus is paid within 180 days after the year-end. A journal entry is not a payment.</p>
+                <a class="lp-more" href="{{ '/blog/paying-yourself-new-medical-corporation/' | relative_url }}">Read: paying yourself from a new MPC &rarr;</a>
+            </li>
+            <li>
+                <h3>The name and the owners are CPSM&rsquo;s rules</h3>
+                <p>The name must include &ldquo;medical corporation&rdquo;, and the only personal name in it is the surname (with given names or initials) of a voting shareholder. Voting shares and directors are for CPSM members only. Changes go to CPSM within 15 days.</p>
+                <a class="lp-more" href="{{ '/blog/new-medical-corporation-first-year/' | relative_url }}">Read: your new MPC&rsquo;s first year &rarr;</a>
+            </li>
+            <li>
+                <h3>Tell CRA the year-end before the first payment</h3>
+                <p>If you do not, CRA&rsquo;s system puts the first payment against a December 31 year-end. Then the payment is put against the wrong year.</p>
+                <a class="lp-more" href="{{ '/blog/new-medical-corporation-first-year/' | relative_url }}">Read: your new MPC&rsquo;s first year &rarr;</a>
+            </li>
+        </ol>
+    </div>
+</section>
+
+<!-- How it works: three steps, ends in a hands-off month -->
+<section class="lp-section">
+    <div class="container">
+        <span class="lp-eyebrow">How it works</span>
+        <h2>How we set up a new medical corporation</h2>
+        <p class="lp-sub">Three steps. The sooner after incorporation, the less there is to fix.</p>
+        <div class="lp-cards">
+            <div class="lp-card">
+                <span class="lp-num">Step 01</span>
+                <h3>Leave your name and number</h3>
+                <p>Jennifer calls you back. In 10 minutes you know what comes first for your corporation and what it costs.</p>
+            </div>
+            <div class="lp-card">
+                <span class="lp-num">Step 02</span>
+                <h3>We set up the first month</h3>
+                <p>Send us the articles, the CPSM permit and the bank details. We set up the books, the payroll account and your calendar of dates.</p>
+            </div>
+            <div class="lp-card">
+                <span class="lp-num">Step 03</span>
+                <h3>You send, we handle</h3>
+                <p>Receipts by photo, email or in a box. Your dedicated bookkeeper reconciles each month and replies within 24 hours.</p>
+            </div>
+        </div>
+        {% include sections/lp-cta.html %}
+    </div>
+</section>
+
+<!-- Price: the same Professional Corporation plan as the physicians page -->
+<section class="lp-section alt">
+    <div class="container lp-narrow">
+        <span class="lp-eyebrow">Fees</span>
+        <h2>One price for your whole practice</h2>
+        <p class="lp-sub">Your books, your corporate return, both personal returns and your payroll. One team, one flat monthly price.</p>
+        <div class="lp-prices">
+            <div class="lp-price">
+                <h3>Professional Corporation</h3>
+                <div class="lp-amount">Fixed<small> monthly price</small></div>
+                <p>Quoted on a free 10-minute call, before you sign anything. Everything included:</p>
+                <ul>
+                    <li>Monthly bookkeeping for your MPC</li>
+                    <li>Corporate tax filing (T2)</li>
+                    <li>Owner &amp; spouse personal tax filing</li>
+                    <li>Quarterly tax strategy sessions</li>
+                    <li>Payroll for you and your staff</li>
+                    <li>Priority support</li>
+                </ul>
+                <a href="#lead" class="btn btn-primary btn-block">Book a free 10-minute call {% include icons/arrow-right.html size=18 %}</a>
+                <small>The call is free and there is no obligation.</small>
+            </div>
+            <!-- What the first year needs, and who does it -->
+            <div class="lp-replaces">
+                <h3>What the first year needs</h3>
+                <ul>
+                    <li><strong>Books from day one.</strong> The corporation&rsquo;s first month is in the books, not rebuilt at year-end.</li>
+                    <li><strong>A payroll account in time.</strong> Your first salary, the remittances and the T4.</li>
+                    <li><strong>Three returns.</strong> The first T2, yours and your spouse&rsquo;s.</li>
+                    <li><strong>A plan for paying yourself.</strong> Four strategy sessions a year on salary, dividends and what to keep in your MPC.</li>
+                </ul>
+                <p>One invoice and one person who knows your file from the start.</p>
+            </div>
+        </div>
+        <!-- Terms: the two promises that remove risk (confirmed for physician clients) -->
+        <div class="lp-cards">
+            <div class="lp-card">
+                <h3>Month to month</h3>
+                <p>No contract.</p>
+            </div>
+            <div class="lp-card">
+                <h3>Fixed price</h3>
+                <p>No hourly billing.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Real Google reviews -->
+{% include sections/testimonials.html %}
+
+<!-- FAQ: questions new physicians ask. Same text in the FAQ schema below. -->
+<section class="lp-section alt">
+    <div class="container lp-narrow lp-faq">
+        <span class="lp-eyebrow">Common questions</span>
+        <h2>New medical corporation FAQ</h2>
+        <details>
+            <summary>I just incorporated. When should my books start?</summary>
+            <p>From the date of incorporation. Every first-year deadline counts from that date, and the first T2 covers the corporation from its first day.</p>
+        </details>
+        <details>
+            <summary>Does a new medical corporation pay tax instalments in its first year?</summary>
+            <p>For most corporate taxes, no. CRA does not require instalments for the first tax year after incorporation. The tax is due on the balance-due day. Instalments for the second year can be due before the first T2 is filed. <a href="{{ '/blog/new-medical-corporation-first-year/' | relative_url }}">Your new MPC&rsquo;s first year</a>.</p>
+        </details>
+        <details>
+            <summary>Can my spouse own shares of my medical corporation in Manitoba?</summary>
+            <p>Non-voting shares, yes. A spouse, common-law partner or child of a voting shareholder may hold them. Dividends to them are usually taxed at the top rate under the tax on split income, unless an exception applies. <a href="{{ '/blog/paying-yourself-new-medical-corporation/' | relative_url }}">Paying yourself from a new MPC</a>.</p>
+        </details>
+        <details>
+            <summary>Should I pay myself salary or dividends in the first year?</summary>
+            <p>Each has trade-offs. Salary creates RRSP room and CPP contributions, and salary earned at the new work location can absorb your moving expenses. Dividends do none of these. We look at your numbers before we answer.</p>
+        </details>
+        <details>
+            <summary>Do you do the return for the year I start practice?</summary>
+            <p>Yes. It can hold residency pay, months as a sole proprietor and pay from your corporation. We prepare it with all three. <a href="{{ '/blog/first-year-of-practice-personal-tax/' | relative_url }}">The year you start practice</a>.</p>
+        </details>
+        <details>
+            <summary>Is there a contract?</summary>
+            <p>No. The service is month to month with no contract. The price is fixed and we do not bill by the hour.</p>
+        </details>
+    </div>
+</section>
+
+<!-- Final call to action: restate the hook -->
+<section class="lp-final">
+    <div class="container lp-narrow">
+        <h2>Just incorporated, or about to?</h2>
+        <p>Take 10 minutes. Jennifer asks for your incorporation date, your year-end and how you plan to pay yourself. Then she tells you which dates come first.</p>
+        <a href="#lead" class="btn btn-primary">Book a free 10-minute call {% include icons/arrow-right.html size=18 %}</a>
+        <a href="tel:{{ site.phone_raw }}" class="btn btn-phone">{% include icons/phone.html size=18 %} {{ site.phone }}</a>
+    </div>
+</section>
+
+<!-- Structured data: local business for new medical corporations + FAQ (plain text of the FAQ above) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AccountingService",
+      {% include brand-schema.html %}
+      "telephone": "+1-204-381-9308",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1460 Chevrier Blvd #200",
+        "addressLocality": "Winnipeg",
+        "addressRegion": "MB",
+        "postalCode": "R3T 1Y6",
+        "addressCountry": "CA"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Winnipeg" },
+        { "@type": "State", "name": "Manitoba" }
+      ],
+      "audience": { "@type": "BusinessAudience", "audienceType": "Physicians with a new Medical Professional Corporation" },
+      "knowsAbout": ["Bookkeeping for new medical corporations", "Medical Professional Corporation setup", "Physician tax in Manitoba", "Corporate T2 filing", "Payroll for physicians"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "I just incorporated. When should my books start?",
+          "acceptedAnswer": { "@type": "Answer", "text": "From the date of incorporation. Every first-year deadline counts from that date, and the first T2 covers the corporation from its first day." } },
+        { "@type": "Question", "name": "Does a new medical corporation pay tax instalments in its first year?",
+          "acceptedAnswer": { "@type": "Answer", "text": "For most corporate taxes, no. CRA does not require instalments for the first tax year after incorporation. The tax is due on the balance-due day. Instalments for the second year can be due before the first T2 is filed." } },
+        { "@type": "Question", "name": "Can my spouse own shares of my medical corporation in Manitoba?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Non-voting shares, yes. A spouse, common-law partner or child of a voting shareholder may hold them. Dividends to them are usually taxed at the top rate under the tax on split income, unless an exception applies." } },
+        { "@type": "Question", "name": "Should I pay myself salary or dividends in the first year?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Each has trade-offs. Salary creates RRSP room and CPP contributions, and salary earned at the new work location can absorb your moving expenses. Dividends do none of these. We look at your numbers before we answer." } },
+        { "@type": "Question", "name": "Do you do the return for the year I start practice?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. It can hold residency pay, months as a sole proprietor and pay from your corporation. We prepare it with all three." } },
+        { "@type": "Question", "name": "Is there a contract?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. The service is month to month with no contract. The price is fixed and we do not bill by the hour." } }
+      ]
+    }
+  ]
+}
+</script>

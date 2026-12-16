@@ -1,0 +1,25 @@
+{% comment %}
+"Next in this series" box at the end of a post. Reads page.series and page.part (see _data/series.yml).
+The next part of the same series, else part 1 of the series named in `next`, else nothing.
+{% endcomment %}
+{% assign ser = site.data.series | where: "key", page.series | first %}
+{% if ser %}
+{% assign parts = site.posts | where: "series", ser.key | sort: "part" %}
+{% assign want = page.part | plus: 1 %}
+{% assign nxt = parts | where: "part", want | first %}
+{% assign label = "Next in this series" %}
+{% unless nxt %}
+    {% assign nser = site.data.series | where: "key", ser.next | first %}
+    {% if nser %}
+        {% assign nxt = site.posts | where: "series", nser.key | where: "part", 1 | first %}
+        {% assign label = "Next: " | append: nser.name %}
+    {% endif %}
+{% endunless %}
+{% if nxt %}
+<aside class="post-next">
+    <p class="post-service-label">{{ label }}</p>
+    <h3><a href="{{ nxt.url | relative_url }}">{{ nxt.title | split: " | " | first }}</a></h3>
+    <p>{{ nxt.description }}</p>
+</aside>
+{% endif %}
+{% endif %}

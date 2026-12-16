@@ -1,0 +1,22 @@
+{% comment %}"Where you start": the situations clients are in when they first call, from _data/starts.yml.
+Params: key - the industry key in starts.yml (physicians, contractors)
+        who - the plural used in the heading, e.g. "physicians"{% endcomment %}
+<section class="lp-section">
+    <div class="container">
+        <span class="lp-eyebrow">Where you start</span>
+        <h2>Where most {{ include.who }} start with us</h2>
+        <p class="lp-sub">Most of our clients come to us behind, some by years. No one is judged for it. This is what happens first.</p>
+        <div class="lp-starts">
+            {% for s in site.data.starts[include.key] %}
+            <div class="lp-card lp-start">
+                <h3>&ldquo;{{ s.title }}&rdquo;</h3>
+                <p class="lp-start-looks">{{ s.looks }}</p>
+                <p><strong>What we do first</strong>{{ s.we }}</p>
+                <p><strong>What you do</strong>{{ s.you }}</p>
+                <a class="lp-more" href="{{ s.link | relative_url }}">{{ s.more }} &rarr;</a>
+            </div>
+            {% endfor %}
+        </div>
+        <p class="lp-cta">Not sure which one is yours? Call Jennifer at <a href="tel:{{ site.phone_raw }}">{{ site.phone }}</a>.</p>
+    </div>
+</section>

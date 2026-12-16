@@ -1,26 +1,32 @@
 ---
 layout: default
 title: "Bookkeeping & Tax Blog for Winnipeg Businesses | ClearingStation"
-description: "Plain answers on bookkeeping, payroll, GST/PST, tax filing and CRA audits for Winnipeg and Manitoba business owners. Written by Jennifer Flaming."
+description: "Plain answers for physicians and contractors in Manitoba: GST, MPC money, holdbacks, PST, vehicles, records and CRA letters. Written by Jennifer Flaming."
 extra_css: /assets/css/blog.css
 ---
 {% comment %}
-Blog index: every post, grouped by category (_data/blog_categories.yml).
+Blog index: the series first (_data/series.yml), each in part order,
+then every post outside a series, grouped by category (_data/blog_categories.yml).
 One page with all links is the simplest way for Google to find every post.
 {% endcomment %}
-{% include sections/page-hero.html eyebrow="Blog" title="Bookkeeping & Tax Answers for Manitoba Businesses" subtitle="Plain answers to the questions our clients ask most. Written by Jennifer Flaming and our Winnipeg team." %}
+{% include sections/page-hero.html eyebrow="Blog" title="Bookkeeping & Tax Answers for Manitoba Businesses" subtitle="Plain answers for physicians, contractors and every client with a box of paper. Written by Jennifer Flaming and our Winnipeg team." %}
 
 <section class="section">
     <div class="container">
-        {% if site.posts.size > 0 %}
-        <h2>Latest</h2>
+        {% for ser in site.data.series %}
+        {% assign posts = site.posts | where: "series", ser.key | sort: "part" %}
+        {% if posts.size > 0 %}
+        <h2 id="{{ ser.key }}">{{ ser.name }}</h2>
+        <p>{{ ser.intro }}</p>
         <div class="post-list">
-            {% for p in site.posts limit:3 %}{% include post-card.html post=p %}{% endfor %}
+            {% for p in posts %}{% include post-card.html post=p %}{% endfor %}
         </div>
         {% endif %}
+        {% endfor %}
 
+        {% assign loose = site.posts | where_exp: "p", "p.series == nil" %}
         {% for cat in site.data.blog_categories %}
-        {% assign posts = site.posts | where: "category", cat.key %}
+        {% assign posts = loose | where: "category", cat.key %}
         {% if posts.size > 0 %}
         <h2 id="{{ cat.key }}">{{ cat.name }}</h2>
         <div class="post-list">
@@ -29,7 +35,7 @@ One page with all links is the simplest way for Google to find every post.
         {% endif %}
         {% endfor %}
 
-        {% assign other = site.posts | where_exp: "p", "p.category == nil" %}
+        {% assign other = loose | where_exp: "p", "p.category == nil" %}
         {% if other.size > 0 %}
         <h2 id="more">More articles</h2>
         <div class="post-list">

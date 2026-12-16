@@ -1,8 +1,9 @@
 {% comment %}
-Up to 3 related posts: same category first, else the newest posts.
+Up to 3 related posts: the other parts of the same series, else the same category, else the newest posts.
 Internal links between posts help Google find and rank them.
 {% endcomment %}
-{% assign related = site.posts | where: "category", page.category | where_exp: "p", "p.url != page.url" %}
+{% if page.series %}{% assign related = site.posts | where: "series", page.series | sort: "part" | where_exp: "p", "p.url != page.url" %}
+{% else %}{% assign related = site.posts | where: "category", page.category | where_exp: "p", "p.url != page.url" %}{% endif %}
 {% if related.size == 0 %}{% assign related = site.posts | where_exp: "p", "p.url != page.url" %}{% endif %}
 {% if related.size > 0 %}
 <div class="post-related">

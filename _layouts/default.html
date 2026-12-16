@@ -18,14 +18,20 @@
             document.getElementById('header').classList.toggle('scrolled', !e[0].isIntersecting);
         }).observe(document.getElementById('top-marker'));
 
-        // Phone call bar: hidden while the hero's own call button is on screen, so the number shows only once.
-        // Pages without a hero call button show the bar at once.
+        // Phone action bar. Home page: hidden while the hero's own call button is on screen (or still below).
+        // Pages with a lead form: "Leave your number" jumps to it, and the bar hides while the form is on screen.
         (function () {
-            var bar = document.querySelector('.call-bar'), heroCall = document.querySelector('.hero .btn-call');
-            if (!bar || !heroCall) return;
-            new IntersectionObserver(function (e) {
+            var bar = document.querySelector('.call-bar'), heroCall = document.querySelector('.hero .btn-call'),
+                form = document.getElementById('lead');
+            if (!bar) return;
+            if (heroCall) new IntersectionObserver(function (e) {
                 bar.classList.toggle('is-hidden', e[0].isIntersecting || e[0].boundingClientRect.top > 0);
             }).observe(heroCall);
+            if (!form) return;
+            bar.querySelector('.call-bar-form').href = '#lead';
+            new IntersectionObserver(function (e) {
+                bar.classList.toggle('is-hidden', e[0].isIntersecting);
+            }).observe(form);
         })();
     </script>
 </body>

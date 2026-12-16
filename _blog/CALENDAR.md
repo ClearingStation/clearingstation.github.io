@@ -6,7 +6,13 @@ Pace: 2 posts per week to mid-January, then every second day.
 
 Landing pages: MB = monthly-bookkeeping-winnipeg, CU = catch-up-bookkeeping-winnipeg,
 PR = bookkeeping-payroll-winnipeg, TX = tax-filing-winnipeg, CRA = cra-audit-support-winnipeg,
-ON = online-bookkeeping-manitoba, and the 6 industry pages (bookkeeping-*-winnipeg).
+ON = online-bookkeeping-manitoba, and the 2 industry pages (physicians, contractors).
+
+Published 2026-12-15: three series of guides (physicians 6, contractors 6, records 3).
+The series are set in `_data/series.yml`. A post joins a series with `series:` and `part:` in its front matter.
+Published 2026-12-16: series "For physicians starting out" (3 guides) for the new landing page
+new-medical-corporation-winnipeg.html (physicians who just incorporated or just started practice).
+Rows 14 and 16 are dropped: the medical clinics and self-employed pages no longer exist.
 
 | # | Date | Title (draft) | Main keyword | Cat. | Page |
 |---|---|---|---|---|---|
@@ -23,9 +29,7 @@ ON = online-bookkeeping-manitoba, and the 6 industry pages (bookkeeping-*-winnip
 | 11 | 2027-01-04 | GST and Manitoba RST: When You Must Register | gst bookkeeping services winnipeg | tax | TX |
 | 12 | 2027-01-07 | Bank Reconciliation: What It Is and Why It Matters | bank reconciliation services winnipeg (13) | bookkeeping | MB |
 | 13 | 2027-01-11 | Online Bookkeeping in Manitoba: How It Works | online bookkeeping services winnipeg (56) | bookkeeping | ON |
-| 14 | 2027-01-14 | Bookkeeping for Medical Clinics: Splitting Practitioner Income | bookkeeping for medical clinics winnipeg (11) | industries | medical-clinics |
 | 15 | 2027-01-18 | Salary vs Dividends for Manitoba Physicians (MPCs) | physician corporation salary dividends | industries | physicians |
-| 16 | 2027-01-20 | Self-Employed in Manitoba: The Tax Guide for Your First Year | bookkeeping for self employed winnipeg | industries | self-employed |
 | 17 | 2027-01-22 | Business Expense Tracking: A Simple System That Works | business expense tracking winnipeg (12+13) | bookkeeping | MB |
 | 18 | 2027-01-24 | Late Tax Filing in Canada: Penalties and How to Reduce Them | late tax filing penalties canada | catch-up | CU |
 | 19 | 2027-01-26 | Bookkeeping for Real Estate Agents in Winnipeg | bookkeeping for real estate winnipeg (11) | industries | real-estate |

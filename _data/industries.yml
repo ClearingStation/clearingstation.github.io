@@ -1,18 +1,26 @@
 # Industries we serve. One entry per industry landing page.
 # Fills the Industries dropdown (nav.yml), the footer column, the industry cards and the landing page photos.
 # image: photo slug in /images/industries/ (<slug>-640.webp and <slug>-1200.webp, 3:2).
-# Photos: environmental portraits, the person looks into the camera. Unsplash License (free, no credit needed);
-# source kept in `photo` for our records.
+# Photos: environmental portraits, the person looks into the camera. Free licence (Unsplash or Pexels),
+# no credit needed; source kept in `photo` for our records.
+# extra: true = a landing page for part of an industry. It stays in the footer and is the
+# "How we can help" box on its blog posts, but gets no card on the home page.
 - name: Physicians & MPCs
   url: /bookkeeping-physicians-winnipeg.html
   note: MPC books, salary vs dividends
   image: physicians
-  alt: Physician in a white coat with a stethoscope in his office
-  photo: https://unsplash.com/photos/a-smiling-doctor-with-glasses-and-stethoscope-stands-arms-crossed-XqMo4OlBnh0 (Vitaly Gariev)
+  alt: Physician at her desk in a bright clinic
+  photo: https://www.pexels.com/photo/a-woman-in-white-lab-gown-8376221/ (Tima Miroshnichenko)
 
 - name: Contractors
   url: /bookkeeping-contractors-winnipeg.html
   note: Job costing reports and WIP schedules
   image: contractors
-  alt: Tradesman in a hard hat and plaid shirt beside an electrical panel
-  photo: https://unsplash.com/photos/person-in-hard-hat-and-shirt-zWOgsj3j0wA (Emmanuel Ikwuegbu)
+  alt: Contractor in a cap leaning out of his truck
+  photo: https://unsplash.com/photos/a-man-with-a-mustache-and-a-baseball-cap-leaning-out-the-window-of-a-car-6sAd3wgYDFY (Reed Naliboff)
+
+- name: New Medical Corporations
+  url: /new-medical-corporation-winnipeg.html
+  note: The first year of your MPC, set up right
+  summary: For physicians who just incorporated or are about to. Books, payroll and deadlines set up from the first month.
+  extra: true

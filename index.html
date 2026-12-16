@@ -51,14 +51,32 @@ nav_active: home
     </div>
 </section>
 
-<!-- Industries: visitors spot their own business at a glance -->
+<!-- Industries: the two client groups we serve, each with its photo card and three guides that show
+     what we know about its rules. Guides are blog series (_data/series.yml). -->
 <section class="section section-white">
     <div class="container">
         <div class="section-head">
             <h2>Who we work with</h2>
-            <p>Each industry has its own rules and its own traps. See how we handle yours.</p>
+            <p>Physicians and contractors. Their rules are detailed, so here are a few of them before you call.</p>
         </div>
-        {% include sections/industries.html %}
+        <div class="card-grid card-grid-2">
+            {% for ind in site.data.industries %}{% if ind.extra %}{% continue %}{% endif %}
+            {% assign key = ind.url | remove: '/bookkeeping-' | remove: '-winnipeg.html' %}
+            {% assign guides = site.posts | where: "series", key | sort: "part" %}
+            <div class="door">
+                <a class="industry" href="{{ ind.url | relative_url }}">
+                    <img src="{{ '/images/industries/' | append: ind.image | append: '-640.webp' | relative_url }}" alt="{{ ind.alt }}" width="640" height="427" loading="lazy">
+                    <span><strong>{{ ind.name }}</strong>{{ ind.note }}</span>
+                </a>
+                {% if guides.size > 0 %}
+                <ul class="door-guides">
+                    {% for g in guides limit:3 %}<li><a href="{{ g.url | relative_url }}">{{ g.title | split: " | " | first }}</a></li>{% endfor %}
+                </ul>
+                <a class="door-all" href="{{ '/blog/' | relative_url }}#{{ key }}">All {{ guides.size }} guides &rarr;</a>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
     </div>
 </section>
 
@@ -76,7 +94,7 @@ nav_active: home
             </li>
             <li>
                 <h3>We take over your books</h3>
-                <p>We collect your documents (we even pick them up), move your file from QuickBooks or your old bookkeeper, and set everything up.</p>
+                <p>We collect your documents (we even pick them up, unsorted), move your file from QuickBooks or your old bookkeeper, and set everything up. <a href="{{ '/blog/shoebox-bookkeeping-what-to-include/' | relative_url }}">What to put in the box</a>.</p>
             </li>
             <li>
                 <h3>Your bookkeeper keeps you current</h3>

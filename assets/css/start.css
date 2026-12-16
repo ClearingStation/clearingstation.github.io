@@ -19,8 +19,8 @@
 /* Form Side */
 .form-section {
     background: white;
-    border-radius: 20px;
-    padding: 48px;
+    border-radius: var(--radius-lg);
+    padding: 40px;
     box-shadow: var(--shadow-lg);
     position: relative;
 }
@@ -29,13 +29,13 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    background: #e6fffa;
+    background: color-mix(in srgb, var(--accent) 9%, #fff);
     color: var(--accent);
-    padding: 8px 16px;
+    padding: 6px 14px;
     border-radius: 100px;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 600;
-    margin-bottom: 24px;
+    margin-bottom: 20px;
 }
 
 .form-section h1 {
@@ -43,38 +43,42 @@
 }
 
 .form-intro {
-    font-size: 1.1rem;
-    margin-bottom: 32px;
+    font-size: 1.05rem;
+    margin-bottom: 28px;
 }
 
 .form-group {
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .form-group label {
     display: block;
     font-weight: 600;
     color: var(--text);
-    margin-bottom: 8px;
-    font-size: 15px;
+    margin-bottom: 6px;
+    font-size: 14px;
 }
 
+/* Inputs: 54px tall, 17px text (no iOS zoom), a hairline border that turns green on focus */
 .form-group input {
     width: 100%;
-    padding: 16px 20px;
-    font-size: 16px;
+    height: 54px;
+    padding: 0 16px;
+    font-size: 17px;
     font-family: var(--font-body);
-    border: 2px solid var(--border);
-    border-radius: 10px;
-    transition: all 0.2s ease;
-    background: var(--warm-white);
+    color: var(--text);
+    border: 1.5px solid #d9d2c2;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: inset 0 1px 2px rgba(26, 54, 93, 0.04);
 }
+
+.form-group input::placeholder { color: #9a9384; }
 
 .form-group input:focus {
     outline: none;
     border-color: var(--accent);
-    background: white;
-    box-shadow: 0 0 0 4px rgba(56, 161, 105, 0.1);
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 16%, transparent);
 }
 
 .form-group input.error {
@@ -104,29 +108,34 @@
     cursor: wait;
 }
 
+/* Submit: one solid green bar, a quiet shadow, darker on hover. No glow, no jump. */
 .btn-submit {
     width: 100%;
-    padding: 18px 32px;
+    min-height: 56px;
+    padding: 14px 24px;
     font-family: var(--font-body);
     font-size: 17px;
     font-weight: 600;
     color: white;
     background: var(--accent);
     border: none;
-    border-radius: 10px;
+    border-radius: 12px;
     cursor: pointer;
-    transition: all 0.3s ease;
+    transition: background .2s var(--ease), transform .1s var(--ease);
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 10px;
-    box-shadow: 0 4px 14px rgba(56, 161, 105, 0.4);
+    box-shadow: 0 1px 2px rgba(39, 103, 73, 0.25), 0 6px 16px rgba(39, 103, 73, 0.16);
 }
 
 .btn-submit:hover {
     background: var(--accent-hover);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(56, 161, 105, 0.5);
+}
+
+.btn-submit:focus-visible {
+    outline: 3px solid color-mix(in srgb, var(--accent) 45%, transparent);
+    outline-offset: 3px;
 }
 
 .btn-submit svg {
@@ -311,11 +320,13 @@
 .form-section { border: 1px solid var(--border); }
 .form-badge { color: var(--accent-text); }
 .form-title { margin-bottom: 12px; }
+/* The form heading is a step below the page's h1, so the two do not compete (start.html keeps its h1 size) */
+.form-section h2.form-title { font-size: clamp(1.5rem, 2.2vw, 1.85rem); line-height: 1.15; }
 .form-note { font-size: 14px; text-align: center; margin: 12px 0 0; }
 /* "Jennifer calls you back" row under the button (lead-form.html, param caller) */
-.form-caller { display: flex; align-items: center; gap: 12px; margin-top: 20px; padding-top: 20px;
-    border-top: 1px solid var(--border); font-size: 15px; color: var(--text-muted); }
-.form-caller img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; }
+.form-caller { display: flex; align-items: center; gap: 12px; margin-top: 20px; padding-top: 18px;
+    border-top: 1px solid var(--border); font-size: 14px; line-height: 1.5; color: var(--text-muted); }
+.form-caller img { width: 44px; height: 44px; flex-shrink: 0; border-radius: 50%; object-fit: cover; }
 .form-caller strong { color: var(--primary); }
 
 /* ===== LANDING PAGES (*-winnipeg.html, online-bookkeeping-manitoba.html) =====
@@ -323,9 +334,9 @@
 
 /* Hero: hook on the left, lead form on the right */
 .lp-hero { padding: 128px 0 80px; background: linear-gradient(180deg, var(--cream), var(--warm-white)); }
-.lp-hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: center; }
+.lp-hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: start; }   /* form top-aligned: the button stays in the first screen */
 /* Industry photo under the hero proof line (sections/industry-photo.html) */
-.lp-photo { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: center 20%; margin-top: 28px; border-radius: var(--radius-lg); }
+.lp-photo { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: center top; margin-top: 28px; border-radius: var(--radius-lg); }
 .lp-eyebrow { display: inline-block; margin-bottom: 16px; font-size: 14px; font-weight: 600;
     letter-spacing: .06em; text-transform: uppercase; color: var(--accent-text); }
 .lp-hero h1 { margin-bottom: 20px; font-size: clamp(2.1rem, 3.8vw, 3rem); }
@@ -406,7 +417,7 @@
 .lp-replaces p { font-weight: 600; color: var(--primary); margin: 0; }
 @media (max-width: 640px) { .lp-replaces { padding: 8px 0 0; } }
 
-/* Lead form: "How should Jennifer reach you?" as three pill buttons */
+/* Lead form thank-you box: "Call or text?" and "Best time?" as pill buttons (optional second step) */
 .form-reach { border: 0; padding: 0; margin: 0 0 20px; }
 .form-reach legend { font-weight: 600; color: var(--text); font-size: 15px; margin-bottom: 8px; }
 .form-reach label { display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; margin: 0 6px 6px 0;
@@ -480,7 +491,7 @@ body.chart { --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; }
 .chart .lp-faq details { counter-increment: q; }
 .chart .lp-faq summary::before { content: 'Q' counter(q); margin-right: 12px; font-family: var(--font-mono); font-size: 13px; font-weight: 500; color: var(--accent-text); }
 /* Lead form: larger photo of Jennifer under the button */
-.chart .form-caller img { width: 72px; height: 72px; }
+.chart .form-caller img { width: 56px; height: 56px; }
 
 /* ===== INDUSTRY PAGE ACCENTS (body.accents) =====
    The small details of the chart accents, without the graph-paper hero: mono section labels,
@@ -506,10 +517,9 @@ body.accents { --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 .lp-person .lp-report { margin-top: 24px; }
 @media (min-width: 701px) { .lp-person .lp-report td:first-child { width: 34%; } }
 
-/* ===== CRA + CATCH-UP VISUALS =====
-   Two sample documents, both built on the report sheet (.lp-report):
-   - .lp-letter: annotated sample CRA letter (cra-audit-support-winnipeg.html)
-   - .lp-steps:  example catch-up sheet, one row per year (catch-up-bookkeeping-winnipeg.html)
+/* ===== SAMPLE SHEETS =====
+   Annotated sample documents built on the report sheet (.lp-report):
+   - .lp-letter: annotated sample CRA letter (cra-audit-support-winnipeg.html) and sample pages on the physician pages
    Shared: .lp-sample (the "Sample" strip on top of a sheet). */
 
 /* "Sample" strip: first line of a sheet, same look as the sheet's column heads */
@@ -529,24 +539,11 @@ body.accents { --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 .lp-note { margin: 0; padding: 22px 24px; border-left: 2px solid var(--accent); font-family: var(--font-body); font-size: 15px; line-height: 1.55; }
 .lp-note strong { display: block; margin-bottom: 6px; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent-text); }
 
-/* Catch-up sheet. Structure: .lp-report.lp-steps > table. Cell state: .done, .now (no class = not started) */
-.lp-steps table { table-layout: fixed; }   /* three even step columns */
-.lp-steps th { vertical-align: top; }
-.lp-steps td:first-child { width: 22%; }
-.lp-steps th small { display: block; margin-top: 4px; font-size: 12px; font-weight: 400; letter-spacing: 0; text-transform: none; }
-.lp-steps td { color: var(--text-muted); border-left: 1px solid var(--border); }
-.lp-steps td:first-child { border-left: 0; }
-.lp-steps .done { font-weight: 600; color: var(--accent-text); background: color-mix(in srgb, var(--accent) 12%, #fff); }
-.lp-steps .now { font-weight: 600; color: var(--primary); background: var(--cream); }
-
-/* Phones: the note goes under its letter part; each year becomes a block with the step name in front of the state */
+/* Phones: the note goes under its letter part */
 @media (max-width: 700px) {
     .lp-letter-row { grid-template-columns: 1fr; }
     .lp-note { border-left: 0; border-top: 2px solid var(--accent); }
     .lp-sample, .lp-letter-row > div, .lp-note { padding-left: 20px; padding-right: 20px; }
-    .lp-steps tr { padding: 0; }
-    .lp-steps td, .lp-steps td:first-child { width: auto; padding: 8px 20px; border-left: 0; }
-    .lp-steps td[data-label]::before { content: attr(data-label) ': '; font-weight: 400; color: var(--text-muted); }
 }
 
 /* ===== TAX FILING + PAYROLL VISUALS =====
@@ -628,3 +625,72 @@ body.accents { --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 .success-message .success-face .success-icon { position: absolute; right: -4px; bottom: -4px; width: 32px; height: 32px; margin: 0;
     border: 3px solid #fff; }
 @media (prefers-reduced-motion: reduce) { .btn-submit.is-sending .spinner { animation-duration: 2s; } .success-message { animation: none; } }
+
+/* ===== INSIGHT LIST (physicians and contractors pages) =====
+   "What we check": one numbered fact per row, a short answer, and a link to the full guide.
+   Structure: ol.lp-insights > li > h3 + p + a.lp-more. The number comes from a CSS counter. */
+.lp-insights { list-style: none; margin: 0; padding: 0; counter-reset: ins; border-top: 1px solid var(--primary); }
+.lp-insights li { counter-increment: ins; display: grid; grid-template-columns: 56px 1fr; column-gap: 8px;
+    padding: 28px 0; border-bottom: 1px solid var(--border); }
+.lp-insights li::before { content: counter(ins, decimal-leading-zero); grid-row: 1 / span 3; padding-top: 4px;
+    font-family: var(--font-mono, ui-monospace, monospace); font-size: 13px; font-weight: 600; color: var(--accent-text); }
+.lp-insights h3 { margin: 0 0 8px; font-size: 1.2rem; }
+.lp-insights p { margin: 0 0 10px; font-size: 16px; }
+.lp-more { font-size: 15px; font-weight: 600; text-decoration: none; }
+.lp-more:hover { text-decoration: underline; }
+@media (max-width: 700px) { .lp-insights li { grid-template-columns: 36px 1fr; } }
+
+/* Sample WIP schedule (.lp-report.lp-wip, contractors page): eight narrow columns, numbers right-aligned.
+   Phones: each job becomes a block, each figure shows its column name in front (data-label). */
+.lp-wip td:first-child { width: auto; }
+.lp-wip th, .lp-wip td { padding-left: 12px; padding-right: 12px; }
+.lp-wip td:not(:first-child), .lp-wip th:not(:first-child) { text-align: right; white-space: nowrap; }
+.lp-wip .lp-report-note { border-top: 1px solid var(--border); }
+.lp-wip .lp-report-note strong { color: var(--primary); }
+@media (max-width: 900px) {
+    .lp-wip thead { display: none; }
+    .lp-wip tr { display: block; padding: 14px 0; border-bottom: 1px solid var(--border); }
+    .lp-wip td, .lp-wip td:first-child { display: block; width: auto; padding: 2px 20px; border: 0; text-align: left !important; }
+    .lp-wip td[data-label]::before { content: attr(data-label) ': '; color: var(--text-muted); }
+}
+
+/* Where you start: situation cards (sections/starts.html) */
+.lp-starts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; max-width: 980px; margin: 0 auto; }
+.lp-start { display: flex; flex-direction: column; gap: 14px; }
+.lp-start h3 { margin: 0; }
+.lp-start .lp-start-looks { color: var(--text-muted); }
+.lp-start strong { display: block; margin-bottom: 2px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-text); }
+.lp-start .lp-more { margin-top: auto; }
+@media (max-width: 760px) { .lp-starts { grid-template-columns: 1fr; } }
+
+/* Lead form: promo line, the "Rather talk now?" phone link, and the optional second step */
+.form-promo { margin: 10px 0 0; font-size: 14px; font-weight: 600; text-align: center; color: var(--accent-text); }
+.form-caller a { color: var(--primary); font-weight: 600; white-space: nowrap; }
+.lead-more { margin-top: 24px; padding-top: 20px; border-top: 1px solid rgba(0,0,0,.08); text-align: left; }
+.lead-more-title { font-weight: 600; color: var(--primary) !important; margin: 0 0 12px !important; }
+.lead-more-title span { font-weight: 400; color: var(--text-muted); }
+.lead-more .form-reach { margin-bottom: 12px; }
+.lead-more-done { font-weight: 600; color: var(--accent-text) !important; }
+
+/* ===== PHONES: the form comes right after the promise =====
+   Under 900px the hero is one column. The left column dissolves (display: contents) so its parts
+   and the form share one order: eyebrow, h1, lead, FORM, checks, proof, photo.
+   The reader meets the form on the first scroll, not after the whole sales pitch. */
+@media (max-width: 900px) {
+    .lp-hero-grid { gap: 0; }
+    .lp-hero-grid > div:first-child { display: contents; }
+    .lp-hero-grid > :last-child { order: 4; margin: 4px 0 36px; }
+    .lp-hero .lp-checks { order: 5; }
+    .lp-hero .proof { order: 6; }
+    .lp-hero .lp-photo { order: 7; }
+}
+@media (max-width: 600px) {
+    .lp-hero { padding-top: 96px; }
+    .lp-hero .lp-lead { font-size: 1.05rem; margin-bottom: 24px; }
+    .form-section { padding: 26px 20px 22px; border-radius: 16px; box-shadow: var(--shadow-md); }
+    .form-intro { font-size: 15px; margin-bottom: 20px; }
+    .form-section .form-title { margin-bottom: 8px; }
+    .form-badge { margin-bottom: 14px; }
+    /* proof line: two short columns instead of four stacked lines */
+    .lp-hero .proof { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px; font-size: 14px; }
+}

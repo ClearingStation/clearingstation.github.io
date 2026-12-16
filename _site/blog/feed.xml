@@ -1,0 +1,855 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-CA"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.clearingstation.ca/blog/feed.xml" rel="self" type="application/atom+xml" /><link href="https://www.clearingstation.ca/" rel="alternate" type="text/html" hreflang="en-CA" /><updated>2026-12-16T12:38:17-05:00</updated><id>https://www.clearingstation.ca/blog/feed.xml</id><title type="html">ClearingStation Ltd.</title><subtitle>Winnipeg accountant: bookkeeping, tax filing &amp; payroll for Manitoba businesses.</subtitle><author><name>Jennifer Flaming</name></author><entry><title type="html">Paying Yourself From a New Medical Corporation | ClearingStation</title><link href="https://www.clearingstation.ca/blog/paying-yourself-new-medical-corporation/" rel="alternate" type="text/html" title="Paying Yourself From a New Medical Corporation | ClearingStation" /><published>2026-12-16T00:00:00-05:00</published><updated>2026-12-16T00:00:00-05:00</updated><id>https://www.clearingstation.ca/blog/paying-yourself-new-medical-corporation</id><content type="html" xml:base="https://www.clearingstation.ca/blog/paying-yourself-new-medical-corporation/"><![CDATA[<p><strong>The first time your new Medical Professional Corporation (MPC) pays you, it starts a paper trail.</strong> A salary needs a payroll account. A dividend needs a resolution and a T5. A bonus declared at year-end has a deadline. This guide covers each first payment, and the question of dividends to your spouse.</p>
+
+<p>For what part of the corporation’s cash is yours to take, see <a href="/blog/money-in-your-medical-corporation/">how much is yours to take</a>.</p>
+
+<h2 id="the-first-salary">The first salary</h2>
+
+<ul>
+  <li><strong>Payroll account first.</strong> A corporation that pays a salary must register for a payroll account before the first remittance due date. That is the 15th day of the month after the month it started withholding (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/open-manage-payroll-account/determine-need-register.html">CRA: Do you need a payroll account</a>).</li>
+  <li><strong>CPP on both sides.</strong> The corporation takes off your CPP and pays its own employer part as well.</li>
+  <li><strong>T4 by the end of February.</strong> T4 slips are due by the last day of February after the calendar year (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/file-information-returns-slip-summaries/when-to-file.html">CRA: When to file</a>).</li>
+  <li><strong>RRSP room.</strong> Salary is earned income, so it gives you RRSP room for the next year.</li>
+</ul>
+
+<h2 id="the-first-dividend">The first dividend</h2>
+
+<ul>
+  <li><strong>A resolution.</strong> The directors declare it, and the minute book records it.</li>
+  <li><strong>T5 by the end of February.</strong> The T5 slips and summary are due by the last day of February after the calendar year (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/financial-slips-summaries/return-investment-income-t5/t5-information-return/date.html">CRA: T5 due date</a>).</li>
+  <li><strong>Usually non-eligible.</strong> A dividend is non-eligible unless the corporation designates it as eligible. A corporation can pay eligible dividends up to its general rate income pool (GRIP) without extra tax. GRIP reflects income that did not get the small business rate (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/eligible-dividends/general-rate-income-pool-grip.html">CRA: GRIP</a>). Most income of a new MPC is taxed at the small business rate.</li>
+  <li><strong>No RRSP room and no CPP.</strong></li>
+</ul>
+
+<h2 id="a-year-end-bonus-the-180-day-rule">A year-end bonus: the 180-day rule</h2>
+
+<p>A bonus can be declared at year-end and deducted by the corporation in that year. But if the bonus is still unpaid 180 days after the end of the tax year, the corporation cannot deduct it in that year. It can deduct it only in the year it is paid (<a href="https://laws-lois.justice.gc.ca/eng/acts/i-3.3/section-78.html">Income Tax Act, s. 78(4)</a>).</p>
+
+<p>A journal entry is not a payment. The bonus goes through payroll, with its deductions remitted.</p>
+
+<p><strong>An example.</strong> A corporation with a June 30, 2027 year-end declares a bonus. The 180th day after June 30, 2027 is December 27, 2027. That falls in the Christmas holidays, so pay it through payroll well before then.</p>
+
+<h2 id="dividends-to-your-spouse">Dividends to your spouse</h2>
+
+<p>Manitoba allows your spouse, common-law partner or child to hold non-voting shares of your medical corporation (<a href="https://web2.gov.mb.ca/laws/statutes/ccsm/r117.php">The Regulated Health Professions Act</a>, s. 60(1)(d)). The tax rules are stricter.</p>
+
+<p>Dividends to an adult family member are usually “split income”, taxed at the top rate. The exceptions that matter for a physician:</p>
+
+<ul>
+  <li><strong>Excluded shares: not for you.</strong> This exception does not apply when the corporation is a professional corporation. CRA’s list names the medical doctor (<a href="https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults/excluded-shares.html">CRA: Excluded shares</a>).</li>
+  <li><strong>Excluded business: only with real work.</strong> The family member is deemed actively engaged if they work in the business an average of at least 20 hours a week in the year, or did so in any five earlier years (<a href="https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults.html">CRA: Guidance on split income rules for adults</a>). A spouse who runs the clinic office may meet it. A spouse with another full-time job usually does not.</li>
+  <li><strong>At 65.</strong> Different rules apply when you are 65 or older. See <a href="/blog/medical-corporation-at-65/">your MPC at 65</a>.</li>
+</ul>
+
+<p>The share structure is set when you incorporate, by your lawyer. The tax result shows only when the first dividend is paid. Ask us before then.</p>
+
+<h2 id="business-costs-you-paid-yourself">Business costs you paid yourself</h2>
+
+<p>If you paid the corporation’s own costs before its bank account existed, such as its CPSM permit fee, keep the receipts. The books record what the corporation owes you, and it can repay you without tax.</p>
+
+<p>Equipment you bought before incorporation is yours, not the corporation’s. Moving it to the corporation is a sale, not a refund. Ask us before you move it.</p>
+
+<p>From then on, pay business costs from the corporate account. Do not move money to yourself without deciding what it is: salary, a dividend or a loan you will repay.</p>
+
+<h2 id="how-we-handle-this-for-your-new-mpc">How we handle this for your new MPC</h2>
+
+<ul>
+  <li>We register the payroll account before your first salary, and run the pay through payroll.</li>
+  <li>Each transfer to you is labelled the month it happens: salary, dividend, repayment or loan.</li>
+  <li>We prepare the T4 and T5 slips, and give you the dividend figures for the resolution in your minute book.</li>
+  <li>A declared bonus goes on your calendar with its 180-day date.</li>
+</ul>
+
+<h2 id="what-to-do-next">What to do next</h2>
+
+<ol>
+  <li>Look in the minute book: who holds which class of shares?</li>
+  <li>Collect the receipts for business costs you paid personally.</li>
+  <li>Call us before the first payment to yourself.</li>
+</ol>
+
+<p>See <a href="/new-medical-corporation-winnipeg.html">bookkeeping for new medical corporations</a>. The next series has guides for every physician with an MPC, starting with GST.</p>]]></content><author><name>Jennifer Flaming</name></author><category term="industries" /><summary type="html"><![CDATA[Your first salary, first dividend and first year-end bonus from a new MPC: the payroll account, T4 and T5 dates, the 180-day bonus rule and dividends to a spouse.]]></summary></entry><entry><title type="html">The Year You Start Practice: Your Own Tax Return | ClearingStation</title><link href="https://www.clearingstation.ca/blog/first-year-of-practice-personal-tax/" rel="alternate" type="text/html" title="The Year You Start Practice: Your Own Tax Return | ClearingStation" /><published>2026-12-16T00:00:00-05:00</published><updated>2026-12-16T00:00:00-05:00</updated><id>https://www.clearingstation.ca/blog/first-year-of-practice-personal-tax</id><content type="html" xml:base="https://www.clearingstation.ca/blog/first-year-of-practice-personal-tax/"><![CDATA[<p><strong>The year you start practice, one personal return can hold three kinds of income.</strong> Residency pay for part of the year. Fees you billed yourself before the corporation existed. Then salary or dividends from your Medical Professional Corporation (MPC). Each kind has its own rules, and two of them change what you can deduct.</p>
+
+<h2 id="three-kinds-of-income-on-one-return">Three kinds of income on one return</h2>
+
+<ol>
+  <li><strong>Residency pay.</strong> If it came on a T4, it is employment income. Tax was taken off at source.</li>
+  <li><strong>Fees before the corporation.</strong> Work you did before the corporation existed was not the corporation’s work. If you billed it as a sole proprietor, it goes on your own return as self-employment income. Agree the cut-off date with us before the first year-end, so nothing is reported twice or not at all.</li>
+  <li><strong>Pay from the MPC.</strong> Salary comes on a T4 from your corporation. Dividends come on a T5.</li>
+</ol>
+
+<h2 id="the-months-as-a-sole-proprietor">The months as a sole proprietor</h2>
+
+<ul>
+  <li><strong>Two dates.</strong> If you or your spouse were self-employed, the return is due June 15. The balance is still due April 30 (<a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/important-dates-individuals.html">CRA: Important dates for individuals</a>).</li>
+  <li><strong>CPP twice.</strong> A self-employed person pays both the employee and the employer part of CPP, on the return (<a href="https://www.canada.ca/en/revenue-agency/services/tax/canada-pension-plan-cpp-employment-insurance-ei-rulings/cpp-ei-explained/employees-self-employed-workers-responsibilities-benefits-entitlements.html">CRA: Employees and self-employed workers</a>).</li>
+  <li><strong>No payroll deductions.</strong> Fees you bill as a sole proprietor have no tax taken off. So the first April can bring a large bill.</li>
+</ul>
+
+<p><strong>Then the instalment reminders.</strong> You must pay personal instalments when your net tax owing is more than $3,000 this year and was also more than $3,000 in either of the two years before (<a href="https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments/who-pays-instalments.html">CRA: Who pays instalments</a>). A large balance in the year you start practice can bring reminders for the year after. Instalments are due March 15, June 15, September 15 and December 15.</p>
+
+<h2 id="moving-to-start-practice-watch-what-the-mpc-pays-you">Moving to start practice: watch what the MPC pays you</h2>
+
+<p>You can deduct moving expenses if your new home is at least 40 km closer to your new work location. But you can deduct them only “from the employment or self-employment income you earned at your new work location”. Not from “any other type of income, such as investment income” (<a href="https://www.canada.ca/line-21900">CRA: Line 21900</a>).</p>
+
+<p><strong>Dividends from your MPC are not employment or self-employment income.</strong> If the corporation pays you only dividends, the moving costs can come off only the fees you earned as a sole proprietor at the new location, if any. The unused part carries forward, but only against employment or self-employment income at the new location in a later year (same page).</p>
+
+<p>So the first salary-or-dividend decision also decides whether your moving costs count this year. Make it with the moving receipts on the table.</p>
+
+<h2 id="student-loans-the-government-loan-only">Student loans: the government loan only</h2>
+
+<p>The credit for interest on student loans is only for government student loans: loans under the Canada Student Loans Act, the Canada Student Financial Assistance Act or a provincial law like them. Interest “on loans that are not government student loans” does not qualify. Neither does a loan that was combined or renegotiated with another loan (<a href="https://www.canada.ca/line-31900">CRA: Line 31900</a>).</p>
+
+<p>The interest on a professional line of credit from a bank is not on that list. A government loan rolled into it loses the credit.</p>
+
+<p>Canada Student Loans have charged no interest since April 1, 2023. Interest that built up before then is still owed (<a href="https://www.canada.ca/en/employment-social-development/news/2023/03/government-of-canada-provides-interest-free-loans-for-students-effective-april1.html">Government of Canada: Interest-free loans for students</a>). So the credit matters mainly for interest paid before that date, and for provincial loans that still charge interest.</p>
+
+<p>If you have no tax to pay in the year you pay the interest, carry the credit forward. You can claim it in any of the next five years (same page). After residency, you will have tax to use it against.</p>
+
+<h2 id="rrsp-room-from-residency">RRSP room from residency</h2>
+
+<p>RRSP room is 18% of the previous year’s earned income, up to the annual limit ($35,390 for 2027), minus any pension adjustment (<a href="https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html">CRA: RRSP limits</a>). If your residency employer had a pension plan, it can reduce the room. Residency pay on a T4 is earned income, so your last residency year gives you room. Salary from your MPC gives you more room. Dividends give you none. See <a href="/blog/money-in-your-medical-corporation/">how much of your MPC’s money is yours</a>.</p>
+
+<h2 id="how-we-handle-this-for-you">How we handle this for you</h2>
+
+<ul>
+  <li>We prepare your return with the residency T4, the months before the corporation and the slips from your MPC.</li>
+  <li>We set the cut-off date between you and the corporation in writing, the first month.</li>
+  <li>Before you choose salary or dividends, we show what each does to your moving expenses and your RRSP room.</li>
+  <li>You know the April 30 amount before April.</li>
+</ul>
+
+<h2 id="what-to-do-next">What to do next</h2>
+
+<ol>
+  <li>Find your last residency T4 and your government student loan statements.</li>
+  <li>Keep every moving receipt, and note the distance from your old home and your new home to the new work location.</li>
+  <li>Write down the date you first billed as a sole proprietor, and the date of incorporation.</li>
+</ol>
+
+<p>See <a href="/new-medical-corporation-winnipeg.html">bookkeeping for new medical corporations</a>. The next guide covers how to pay yourself from the corporation.</p>]]></content><author><name>Jennifer Flaming</name></author><category term="industries" /><summary type="html"><![CDATA[Residency T4, months as a sole proprietor, then salary or dividends from your MPC: one return. Plus the moving-expense trap, student loans and the April 30 bill.]]></summary></entry><entry><title type="html">Your New Medical Corporation: The First Year in Manitoba | ClearingStation</title><link href="https://www.clearingstation.ca/blog/new-medical-corporation-first-year/" rel="alternate" type="text/html" title="Your New Medical Corporation: The First Year in Manitoba | ClearingStation" /><published>2026-12-16T00:00:00-05:00</published><updated>2026-12-16T00:00:00-05:00</updated><id>https://www.clearingstation.ca/blog/new-medical-corporation-first-year</id><content type="html" xml:base="https://www.clearingstation.ca/blog/new-medical-corporation-first-year/"><![CDATA[<p><strong>A medical corporation answers to two offices: CPSM and CRA.</strong> CPSM decides who may own it, what it may be called and when its permit expires. CRA decides its deadlines. This guide puts both in the order you meet them in the first year.</p>
+
+<p>It is for physicians who just incorporated in Manitoba, or who are about to.</p>
+
+<h2 id="before-the-corporation-exists">Before the corporation exists</h2>
+
+<p>The College of Physicians and Surgeons of Manitoba (CPSM) lists the steps (<a href="https://cpsm.mb.ca/registration/medical-corporations">CPSM: Medical corporations</a>):</p>
+
+<ol>
+  <li>File a request for name reservation with the Companies Office.</li>
+  <li>Send the approved name reservation to CPSM.</li>
+  <li>Receive CPSM’s consent to incorporation.</li>
+  <li>Incorporate, then complete CPSM’s online application for a Permit to Practise as a Professional Corporation. CPSM asks for a copy of the articles and a current certificate of status.</li>
+</ol>
+
+<p><strong>The name.</strong> The CPSM registrar approves a name only if it includes the words “medical corporation”, and if it “includes only the surname or the surname in any combination of the given names or initials” of one or more voting shareholders who are CPSM members (<a href="https://web2.gov.mb.ca/laws/regs/current/163-2018.php">CPSM General Regulation, M.R. 163/2018</a>, s. 11.7). A corporation with more than one physician can ask for a name without a surname (s. 11.7(2)).</p>
+
+<p><strong>The fees.</strong> The Companies Office charges $45 to reserve a name, and the reservation holds for 90 days. Articles of incorporation cost $350 (<a href="https://companiesoffice.gov.mb.ca/forms_mbcorporations.html">Companies Office: Fees</a>). The CPSM Fee Bylaw sets the medical corporation registration fee at $434 and the renewal fee at $246 for the 2026–27 certificate of practice year (<a href="https://cpsm.mb.ca/assets/ByLaws/Fee%20Bylaw.pdf">CPSM Fee Bylaw</a>).</p>
+
+<h2 id="who-may-own-it">Who may own it</h2>
+
+<p>The Regulated Health Professions Act sets the rules (<a href="https://web2.gov.mb.ca/laws/statutes/ccsm/r117.php">C.C.S.M. c. R117</a>, s. 60(1)):</p>
+
+<ul>
+  <li><strong>Voting shares:</strong> only a CPSM member, or another health profession corporation of the same profession.</li>
+  <li><strong>Other shares:</strong> a voting shareholder; a spouse, common-law partner or child of a voting shareholder (as the Income Tax Act defines them); or a corporation owned only by those people.</li>
+  <li><strong>Directors and the president:</strong> CPSM members only.</li>
+</ul>
+
+<p><strong>Allowed to own is not the same as tax-free.</strong> Your spouse may hold non-voting shares. But dividends to a spouse or an adult child are usually caught by the tax on split income. See <a href="/blog/paying-yourself-new-medical-corporation/">paying yourself from a new MPC</a>.</p>
+
+<h2 id="every-year-after-the-october-31-permit">Every year after: the October 31 permit</h2>
+
+<p>CPSM says “All permits expire on October 31”. It sends a renewal notice by email in September. A change to the president, directors, officers, addresses or shareholders must be reported within 15 days, to medcorps@cpsm.mb.ca (<a href="https://cpsm.mb.ca/registration/medical-corporations">CPSM: Medical corporations</a>). A late renewal costs $100 more in the first 30 days (<a href="https://cpsm.mb.ca/assets/ByLaws/Fee%20Bylaw.pdf">CPSM Fee Bylaw</a>).</p>
+
+<p>A permit that lapses is not a bookkeeping problem. It is a practice problem. We put the date on your calendar with the CRA dates.</p>
+
+<h2 id="the-year-end-you-choose-once">The year-end you choose once</h2>
+
+<p>A new corporation “may choose any tax year-end as long as its first tax year is not longer than 53 weeks” from the date it was incorporated (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/when-file-your-corporation-income-tax-return/determining-your-corporation-s-tax-year.html">CRA: Determining your corporation’s tax year</a>). After that, the year-end generally stays the same. To change it, you write to CRA and ask for approval.</p>
+
+<p>One exception: a professional corporation that is a member of a partnership and carries on business in Canada must have a December 31 year-end (same page).</p>
+
+<h2 id="first-year-no-instalments-second-year-maybe-before-the-first-t2">First year: no instalments. Second year: maybe before the first T2</h2>
+
+<p>CRA says a corporation does not have to pay instalments for most corporate taxes “for the first tax year after the date of incorporation”. The tax for that year is due on the balance-due day (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-payments/paying-instalments/instalment-requirements.html">CRA: Instalment requirements</a>).</p>
+
+<p>The same page warns that you may need to start instalments for the second year “even before you pay your balance due for your first tax year or file your first return”.</p>
+
+<p><strong>An example.</strong> A corporation that was incorporated on July 2, 2026 chooses June 30 as its year-end:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Date</th>
+      <th>What</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>June 30, 2027</td>
+      <td>First tax year ends. No instalments were due in it.</td>
+    </tr>
+    <tr>
+      <td>July 31, 2027</td>
+      <td>First monthly instalment for the second year, if instalments apply</td>
+    </tr>
+    <tr>
+      <td>September 30, 2027</td>
+      <td>Balance of the first year’s tax, if the corporation meets the three-month conditions</td>
+    </tr>
+    <tr>
+      <td>December 31, 2027</td>
+      <td>First T2 return due, six months after the year-end</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Corporations generally pay instalments unless the tax is $3,000 or less for either the current or the previous year. So the second-year instalments apply only if the tax for both years is over $3,000. For the three-month balance-due conditions, see <a href="/blog/first-year-after-incorporating/">the first year after you incorporate</a>.</p>
+
+<p><strong>One more CRA instruction:</strong> “Establish your tax year-end before you make the first payment” (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-payments/paying-instalments/instalment-requirements.html">CRA: Instalment requirements</a>). If you do not, CRA’s system puts the first payment against a December 31 year-end (<a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t7b-corp/corporation-instalment-guide.html">CRA: Corporation Instalment Guide</a>).</p>
+
+<h2 id="manitoba-health-pays-twice-a-month">Manitoba Health pays twice a month</h2>
+
+<p>Manitoba Health’s 2027 schedule has two pay periods a month, on the 15th and the last day. Each pay period has a claims cut-off date, about one to two weeks before, at 5:00 p.m. (<a href="https://gov.mb.ca/health/claims/cutoffs2027.html">Manitoba Health: Claims cut-off dates 2027</a>). A claim sent after a cut-off waits for the next pay period.</p>
+
+<p>Since August 31, 2014, all fee-for-service payments go by direct deposit (EFT), set up with the “Practitioner Application for Electronic Funds Transfer” (<a href="https://gov.mb.ca/health/claims/faq.html">Manitoba Health: Claims FAQ</a>). Changes to the banking information for EFT go through Manitoba Health’s Practitioner Registry (204-788-2567, practitionerregistry@gov.mb.ca) (<a href="https://www.gov.mb.ca/health/claims/contact.html">Manitoba Health: Claims contacts</a>). When you incorporate, ask them which account your payments will go to.</p>
+
+<p>For the books, each deposit is matched to the remittance advice for that pay period.</p>
+
+<h2 id="help-from-doctors-manitoba">Help from Doctors Manitoba</h2>
+
+<p>Doctors Manitoba offers New to Practice support for physicians near the end of residency and in their first few years of practice (<a href="https://doctorsmanitoba.ca/career-resources/career-transitions/new-to-practice">Doctors Manitoba: New to practice</a>).</p>
+
+<h2 id="how-we-handle-this-for-a-new-mpc">How we handle this for a new MPC</h2>
+
+<ul>
+  <li>In the first month we set up the books, the payroll and one calendar with every CPSM and CRA date.</li>
+  <li>We check the year-end with you before the first payment to CRA.</li>
+  <li>Each Manitoba Health deposit is matched to its remittance advice.</li>
+  <li>In the last months of the first year, we estimate the tax. Then you know the balance and any second-year instalments before they are due.</li>
+</ul>
+
+<h2 id="what-to-do-next">What to do next</h2>
+
+<ol>
+  <li>Find the date on your certificate of incorporation. The first tax year starts on it.</li>
+  <li>Check who holds which shares in the minute book.</li>
+  <li>Put October 31 in your calendar.</li>
+</ol>
+
+<p>See <a href="/new-medical-corporation-winnipeg.html">bookkeeping for new medical corporations</a>. The next guide covers your own tax return for the year you start practice.</p>]]></content><author><name>Jennifer Flaming</name></author><category term="industries" /><summary type="html"><![CDATA[From the CPSM permit to the first T2: who may own shares, the name rule, the October 31 permit renewal, the year-end choice and the second-year instalments.]]></summary></entry><entry><title type="html">The First Year After You Incorporate: Deadlines and Setup | ClearingStation</title><link href="https://www.clearingstation.ca/blog/first-year-after-incorporating/" rel="alternate" type="text/html" title="The First Year After You Incorporate: Deadlines and Setup | ClearingStation" /><published>2026-12-15T00:00:00-05:00</published><updated>2026-12-15T00:00:00-05:00</updated><id>https://www.clearingstation.ca/blog/first-year-after-incorporating</id><content type="html" xml:base="https://www.clearingstation.ca/blog/first-year-after-incorporating/"><![CDATA[<p><strong>Once you incorporate, there are two taxpayers: you and the corporation.</strong> Each has its own returns and deadlines. The first year sets habits that are hard to change later. Here is what to decide and set up, with the CRA rules for each.</p>
+
+<h2 id="choose-the-year-end">Choose the year-end</h2>
+
+<p>A new corporation “may choose any tax year-end” as long as its first tax year is not longer than 53 weeks from the date it was incorporated (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/when-file-your-corporation-income-tax-return/determining-your-corporation-s-tax-year.html">CRA: Determining your corporation’s tax year</a>). The first year may be short. One exception matters for physicians: a professional corporation that is a member of a partnership must have a December 31 year-end.</p>
+
+<p>Choose it with your accountant. It decides every deadline below.</p>
+
+<h2 id="the-corporate-deadlines">The corporate deadlines</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>What</th>
+      <th>When</th>
+      <th>Source</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Business number confirmation</td>
+      <td>You should receive it within 45 days of incorporation</td>
+      <td><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/important-dates-businesses/important-dates-corporations.html">CRA: Important dates</a></td>
+    </tr>
+    <tr>
+      <td>T2 return</td>
+      <td>Within six months of the year-end</td>
+      <td><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/when-file-your-corporation-income-tax-return.html">CRA: When to file</a></td>
+    </tr>
+    <tr>
+      <td>Tax balance owing</td>
+      <td>Two months after the year-end, or three months for a CCPC that meets all three conditions below</td>
+      <td><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-payments/paying-instalments/instalment-dates.html">CRA: Instalment and balance-due dates</a></td>
+    </tr>
+    <tr>
+      <td>Instalments</td>
+      <td>Not required for most corporate taxes in the first tax year after incorporation</td>
+      <td><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-payments/paying-instalments/instalment-requirements.html">CRA: Instalment requirements</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>The three conditions for three months.</strong> The corporation is a CCPC throughout the year. It claimed the small business deduction for this year or the previous year. And its taxable income for the previous year was not more than its business limit (for associated corporations, their combined income against their combined limits).</p>
+
+<p><strong>Instalments from the second year.</strong> Generally, corporations pay tax by monthly or quarterly instalments. They are not needed if the tax payable is $3,000 or less for either the current or the previous year. Monthly is the default. Quarterly is allowed for a small CCPC with a perfect compliance history, taxable income of $500,000 or less and taxable capital of $10 million or less, together with associates (same pages).</p>
+
+<h2 id="paying-yourself">Paying yourself</h2>
+
+<p><strong>Salary.</strong> If the corporation pays you a salary, it withholds and remits deductions like any employer. It must register for a payroll account “before the first remittance due date”, which is the 15th day of the month after the month it started withholding (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/open-manage-payroll-account/determine-need-register.html">CRA: Do you need a payroll account</a>). T4 slips are due by the last day of February after the year (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/file-information-returns-slip-summaries/when-to-file.html">CRA: When to file</a>).</p>
+
+<p><strong>Everything else.</strong> Money you take that is not salary or a declared dividend is a shareholder loan. A loan not repaid in time is generally taxed as income. See <a href="/blog/money-in-your-medical-corporation/">how much of your corporation’s money is yours</a>, which applies to any owner-managed corporation.</p>
+
+<h2 id="for-physicians-the-cpsm-permit">For physicians: the CPSM permit</h2>
+
+<p>To practise through a medical corporation you need a Permit to Practise Medicine as a Professional Corporation from the College of Physicians and Surgeons of Manitoba (<a href="https://cpsm.mb.ca/registration/medical-corporations">CPSM: Medical corporations</a>). The steps on CPSM’s page:</p>
+
+<ol>
+  <li>File a request for name reservation with the Companies Office.</li>
+  <li>Send the approved name reservation to CPSM.</li>
+  <li>Receive CPSM’s consent to incorporation.</li>
+  <li>Complete CPSM’s online application for the permit.</li>
+</ol>
+
+<p>CPSM says “All permits expire on October 31”, and changes must be reported within 15 days. Most of your work is GST-exempt. See <a href="/blog/gst-for-physicians/">GST for physicians</a>. For the rest of a medical corporation’s first year (who may own shares, the name rule and paying yourself), see <a href="/blog/new-medical-corporation-first-year/">your new medical corporation: the first year</a>.</p>
+
+<h2 id="for-contractors-wcb-and-sales-tax">For contractors: WCB and sales tax</h2>
+
+<ul>
+  <li><strong>WCB.</strong> Construction is a mandatory industry in Manitoba: “everyone who works for your business is considered a worker” (<a href="https://www.wcb.mb.ca/employers/register-a-business-for-wcb-coverage/">WCB: Register a business</a>). Coverage for owners and directors is optional (<a href="https://www.wcb.mb.ca/employers/optional-coverage/optional-coverage-for-business-owners/">WCB: Optional coverage</a>).</li>
+  <li><strong>Manitoba RST.</strong> Contractors must register with the Taxation Division if they sell taxable goods or services, for example when they supply and install goods that stay tangible personal property (<a href="https://www.gov.mb.ca/finance/taxation/pubs/bulletins/005.pdf">Bulletin 005</a>). See <a href="/blog/manitoba-rst-for-contractors/">Manitoba RST for contractors</a>.</li>
+  <li><strong>GST.</strong> Register once your taxable sales pass $30,000 in a single calendar quarter or over four consecutive quarters (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html">CRA: When to register</a>).</li>
+</ul>
+
+<h2 id="keep-the-money-apart">Keep the money apart</h2>
+
+<ul>
+  <li>Open the corporate bank account first, and pay business costs from it.</li>
+  <li>If you pay a business cost personally, keep the receipt. The corporation owes it back to you, and the books record that.</li>
+  <li>Do not move money to yourself without deciding what it is: salary, dividend or a loan you will repay.</li>
+</ul>
+
+<p><strong>How we handle this:</strong> we set up the corporation’s books, payroll and a calendar of its deadlines in the first month. Each transfer between you and the corporation is labelled in the month it happens. Your accountant gets a clean first year-end.</p>
+
+<h2 id="what-to-do-next">What to do next</h2>
+
+<ol>
+  <li>Write down the incorporation date, and choose the year-end with your accountant.</li>
+  <li>Send us the incorporation papers and the bank account details.</li>
+  <li>Call Jennifer before the first salary payment.</li>
+</ol>
+
+<p>See <a href="/monthly-bookkeeping-winnipeg.html">monthly bookkeeping in Winnipeg</a>. The next series covers records: what to keep, for how long, and what to do when CRA writes.</p>]]></content><author><name>Jennifer Flaming</name></author><category term="catch-up" /><summary type="html"><![CDATA[Just incorporated in Manitoba? Choosing the year-end, the T2 and balance-due dates, instalments, payroll for your own salary, and the CPSM, WCB and RST steps.]]></summary></entry><entry><title type="html">GPS Mileage Logs for Contractors: CRA-Ready | ClearingStation</title><link href="https://www.clearingstation.ca/blog/gps-mileage-log-contractors/" rel="alternate" type="text/html" title="GPS Mileage Logs for Contractors: CRA-Ready | ClearingStation" /><published>2026-12-15T00:00:00-05:00</published><updated>2026-12-15T00:00:00-05:00</updated><id>https://www.clearingstation.ca/blog/gps-mileage-log-contractors</id><content type="html" xml:base="https://www.clearingstation.ca/blog/gps-mileage-log-contractors/"><![CDATA[<p><strong>A GPS tracker gives you three of the four things CRA asks for in a logbook: the date, the destination and the kilometres, recorded at the time.</strong> The fourth is the purpose. For a contractor, the purpose is almost always a job, a supplier or the shop. When each job has an address, the purpose fills itself in. That is how a truck’s drives become a logbook and job costs without anyone writing anything.</p>
+
+<h2 id="what-cra-asks-for">What CRA asks for</h2>
+
+<p>For each business trip: the date, the destination, the purpose and the kilometres. And the odometer reading at the start and end of the period (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/small-businesses-self-employed-income/business-income-tax-reporting/business-expenses/motor-vehicle-expenses.html">CRA: Motor vehicle expenses</a>).</p>
+
+<p>After one full 12-month logbook (the base year), CRA allows a three-month sample in later years, if the use stays within 10% of the base year. With GPS, there is no reason to sample. Every year is a full year.</p>
+
+<h2 id="from-drive-to-logbook">From drive to logbook</h2>
+
+<ol>
+  <li><strong>The tracker records the drive.</strong> A small device in the truck sends the route, the start, the end and the kilometres. If the cell signal drops on a highway, the drive is still kept as one trip.</li>
+  <li><strong>Places get names.</strong> “Shop”, “Lumber yard”, “Smith reno, 12 Oak St”. You name a place once. No drawing of fences on a map.</li>
+  <li><strong>Rules sort the routine.</strong> “Drives to the shop are business.” “Drives to a job site belong to that job.” You see what a rule would change before you turn it on, and you can undo it.</li>
+  <li><strong>The driver answers the rest.</strong> Drives the rules cannot place go to a short list on the phone: business or personal, and which job.</li>
+  <li><strong>Round trips are joined.</strong> Out to a site and back counts as one visit, not two unrelated drives.</li>
+</ol>
+
+<p>The year-end logbook is then a printout of what was recorded, not a reconstruction.</p>
+
+<h2 id="from-drive-to-job-cost">From drive to job cost</h2>
+
+<p>Every drive to a job site is tied to that job. That gives you two things you did not have before:</p>
+
+<ul>
+  <li><strong>The drives per job.</strong> A job across the city costs more in truck time than one around the corner. Now each drive is on record with its job.</li>
+  <li><strong>Time on site.</strong> The tracker knows when the truck arrived and left. Those stays can fill in the timesheet for that job.</li>
+</ul>
+
+<p><strong>A job added late still finds its past.</strong> If the truck parked at 12 Oak Street on Monday and Tuesday and you only create the job on Wednesday, the job finds the two earlier visits, and the drives and hours move onto it. Nothing is lost because the paperwork came late.</p>
+
+<h2 id="kilometres-must-match-the-odometer">Kilometres must match the odometer</h2>
+
+<p>A log is believable when its kilometres add up to what the odometer shows. Each vehicle’s recorded kilometres for the year are checked against its odometer readings, and the gap is shown, not hidden. A tracker that went quiet for two days shows up as a gap to look at.</p>
+
+<h2 id="employees-in-their-own-vehicles">Employees in their own vehicles</h2>
+
+<p>If a crew member drives their own truck and you pay them per kilometre, the same records work. For 2026 the prescribed rates are <strong>73¢ per km for the first 5,000 km and 67¢ after</strong> (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/benefits-allowances/automobile/automobile-motor-vehicle-allowances.html">CRA: Automobile and motor vehicle allowances</a>). The month’s claim is built from the drives. The employee sends it and you approve it. The approved claim is filed as a PDF and goes to payroll as a draft for payment.</p>
+
+<h2 id="how-we-handle-this-for-your-company">How we handle this for your company</h2>
+
+<ul>
+  <li>We help you get the trackers into the trucks and set up your places and rules in the first week.</li>
+  <li>Each month the drives are sorted and placed on jobs, together with the rest of your books.</li>
+  <li>At year-end you get the logbook for each vehicle and one page with business and personal kilometres, the business-use percentage and the vehicle’s costs.</li>
+  <li>We use the same page to work through the <a href="/blog/pickup-truck-passenger-vehicle-cra/">passenger vehicle tests for your pickups</a>.</li>
+</ul>
+
+<h2 id="what-to-do-next">What to do next</h2>
+
+<ol>
+  <li>Write down the odometer of each truck on December 31.</li>
+  <li>List your regular places: shop, yard, main suppliers.</li>
+  <li>Call us to talk about trackers for your trucks.</li>
+</ol>
+
+<p>See <a href="/bookkeeping-contractors-winnipeg.html">contractor bookkeeping in Winnipeg</a>. The next series covers records and paper for every client, starting with how long to keep business records.</p>]]></content><author><name>Jennifer Flaming</name></author><category term="industries" /><summary type="html"><![CDATA[A tracker records the date, the place and the kilometres. CRA also wants the purpose. How GPS drives become a logbook and job costs without anyone writing.]]></summary></entry><entry><title type="html">GST for Physicians: A Cost, Not a Credit | ClearingStation</title><link href="https://www.clearingstation.ca/blog/gst-for-physicians/" rel="alternate" type="text/html" title="GST for Physicians: A Cost, Not a Credit | ClearingStation" /><published>2026-12-15T00:00:00-05:00</published><updated>2026-12-15T00:00:00-05:00</updated><id>https://www.clearingstation.ca/blog/gst-for-physicians</id><content type="html" xml:base="https://www.clearingstation.ca/blog/gst-for-physicians/"><![CDATA[<p><strong>Most services a physician performs for medical reasons are exempt from GST. Exempt means two things.</strong> You do not charge GST to your patients or to Manitoba Health. And your Medical Professional Corporation (MPC) cannot claim back the GST it pays on rent, equipment, software or supplies. That GST is part of the cost, the same as the price before tax.</p>
+
+<p>This guide is for physicians with an MPC. At the end you will know which of your work is taxable and how your books should show the GST you pay.</p>
+
+<h2 id="why-the-gst-you-pay-is-a-cost">Why the GST you pay is a cost</h2>
+
+<p>A business that charges GST gets back the GST it pays. That refund is called an input tax credit (ITC). CRA says it plainly about exempt supplies: when you make them, you “generally cannot claim input tax credits to recover GST/HST paid or payable” (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-type-supply.html">CRA: Type of supply</a>).</p>
+
+<p>A standard bookkeeping setup splits every bill into “expense” and “GST receivable”. For a contractor or a store, that is right. For an MPC with only exempt income, it is wrong:</p>
+
+<ul>
+  <li>Costs that carry GST look about 5% smaller than they really are.</li>
+  <li>A “GST receivable” balance grows on the balance sheet. Nobody will ever pay it.</li>
+  <li>At year-end, someone has to find and fix it before the T2. If nobody does, the corporation’s expenses on the return are too low.</li>
+</ul>
+
+<p><strong>The fix is simple.</strong> For costs that go into exempt work, record the GST as part of the expense, not as a receivable.</p>
+
+<h2 id="which-work-is-taxable">Which work is taxable</h2>
+
+<p>The test is the purpose of the service. CRA explains it in GST/HST Policy Statement P-256 (<a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/p-256/qualifying-health-care-supplies-application-gst-hst-supplies-medical-examinations-assessments-reports-certificates.html">CRA: P-256</a>). A physician’s service is exempt only when it is also a “qualifying health care supply”: done to maintain health, prevent disease, treat, or for similar health purposes. It must also not be a cosmetic service supply. When the purpose is something else, it is taxable.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Your work</th>
+      <th>GST status</th>
+      <th>In P-256</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Seeing and treating patients</td>
+      <td>Exempt</td>
+      <td>Qualifying health care supply</td>
+    </tr>
+    <tr>
+      <td>Exam for an insurance policy application</td>
+      <td>Taxable</td>
+      <td>Example 11</td>
+    </tr>
+    <tr>
+      <td>Exam and disability certificate an insurer requires before paying benefits</td>
+      <td>Taxable</td>
+      <td>Example 12</td>
+    </tr>
+    <tr>
+      <td>Assessment of future care costs for a civil lawsuit</td>
+      <td>Taxable</td>
+      <td>Example 17</td>
+    </tr>
+    <tr>
+      <td>Cosmetic procedure with no medical or reconstructive purpose</td>
+      <td>Taxable</td>
+      <td>Excluded as a “cosmetic service supply” (Schedule V, Part II, s. 1.1)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The examples in P-256 depend on their facts. Two reports that look alike can be different if their purpose is different. We read the request letter that came with each report, not only the invoice.</p>
+
+<h2 id="the-30000-small-supplier-rule">The $30,000 small supplier rule</h2>
+
+<p>You charge GST on taxable work only when you are registered. You must register when you are no longer a small supplier. CRA counts <strong>worldwide taxable supplies, including those of associates</strong>, and you stay a small supplier only while they are <strong>$30,000 or less in a single calendar quarter and over the last four consecutive calendar quarters</strong> (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html">CRA: When to register for and start charging the GST/HST</a>; the quoted wording is from <a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4027/doing-business-canada-gst-hst-information-non-residents.html">CRA: RC4027</a>).</p>
+
+<p>Three things in that sentence matter for physicians:</p>
+
+<ol>
+  <li><strong>Exempt fees do not count.</strong> Only taxable supplies count. A physician who bills $900,000 to Manitoba Health and $12,000 for insurance reports is at $12,000.</li>
+  <li><strong>It is a rolling count.</strong> It is not the calendar year. Four busy quarters of medical-legal work can push you over in the middle of a year.</li>
+  <li><strong>Associates count.</strong> If your MPC is associated with another corporation that makes taxable supplies, its sales are part of the count, if they were associated at the beginning of the quarter.</li>
+</ol>
+
+<h2 id="what-changes-after-you-register">What changes after you register</h2>
+
+<p>Once registered, the MPC charges GST on its taxable reports and files GST returns. It may now claim ITCs, but only for the part of its costs used to make taxable supplies. The GST on costs used for exempt medical work is still a cost.</p>
+
+<p>The split of costs must be fair and reasonable. We write the method down once and use the same one every year.</p>
+
+<h2 id="how-we-handle-this-for-your-mpc">How we handle this for your MPC</h2>
+
+<ul>
+  <li>We set up your MPC’s books as exempt from the first day. GST you pay stays inside the expense, so your monthly numbers are true and there is nothing to fix at year-end.</li>
+  <li>Taxable work (insurance exams, medical-legal reports) goes to its own income account. You see it on its own line every month.</li>
+  <li>Every quarter we count your taxable supplies against the $30,000 test, by quarter and over the last four. If you get close, we tell you before you pass it, not after.</li>
+</ul>
+
+<h2 id="what-to-do-next">What to do next</h2>
+
+<ol>
+  <li>Look at last year’s balance sheet. If it shows “GST receivable” or “ITC” and your MPC is not registered, ask why.</li>
+  <li>Make a list of the non-patient work you did this year: insurance exams, file reviews, reports for lawyers.</li>
+  <li>Keep the request letter for each report with its invoice. The purpose decides the tax.</li>
+</ol>
+
+<p>If you want us to check your setup, see <a href="/bookkeeping-physicians-winnipeg.html">bookkeeping for physicians in Winnipeg</a>. The next guide in this series shows how much of the money in your MPC is really yours to take.</p>]]></content><author><name>Jennifer Flaming</name></author><category term="industries" /><summary type="html"><![CDATA[Most physician services are GST-exempt, so the GST your MPC pays is a cost it cannot claim back. Which reports are taxable, and the $30,000 rule.]]></summary></entry><entry><title type="html">Holdback in Manitoba: Not a Late Payment | ClearingStation</title><link href="https://www.clearingstation.ca/blog/holdback-manitoba-contractors/" rel="alternate" type="text/html" title="Holdback in Manitoba: Not a Late Payment | ClearingStation" /><published>2026-12-15T00:00:00-05:00</published><updated>2026-12-15T00:00:00-05:00</updated><id>https://www.clearingstation.ca/blog/holdback-manitoba-contractors</id><content type="html" xml:base="https://www.clearingstation.ca/blog/holdback-manitoba-contractors/"><![CDATA[<p><strong>In Manitoba the person who pays you must keep back 7.5% of each payment</strong> under The Builders’ Liens Act. In BC it is 10%. That money is not late and it is not lost. The law holds it, and it has its own date. Your receivables, your GST and your cash forecast should all treat it as its own amount, not as part of what customers owe you today.</p>
+
+<p>This guide is for contractors in Manitoba and BC. At the end you will know how holdback should show in your books, when the GST on it is due, and what the new prompt payment rules change.</p>
+
+<h2 id="how-much-and-for-how-long">How much, and for how long</h2>
+
+<p>The Act says the payer must “deduct 7.5% of each payment to be made by the person in respect of the contract” (s. 24(1), <a href="https://web2.gov.mb.ca/laws/statutes/ccsm/b091.php">The Builders’ Liens Act, C.C.S.M. c. B91</a>). The payer keeps it for <strong>at least 60 days after the earliest of</strong>:</p>
+
+<ul>
+  <li>a certificate of substantial performance,</li>
+  <li>completion of the work, or</li>
+  <li>abandonment of the work.</li>
+</ul>
+
+<p>In BC the payer “must retain a holdback equal to 10% of the greater of” the value of the work or material provided and the payment made (<a href="https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/97045_01">Builders Lien Act, s. 4(1)</a>).</p>
+
+<p>On a $400,000 job in Manitoba, that is $30,000 that comes in after the job ends, often months after the last progress invoice.</p>
+
+<h2 id="why-it-must-not-show-as-overdue">Why it must not show as overdue</h2>
+
+<p>Most bookkeeping software ages an invoice by its due date. If the invoice is $100,000 and the customer paid $92,500, the software shows $7,500 overdue after 30 days. Then:</p>
+
+<ul>
+  <li>Your aged receivables look worse than they are. A bank or bonding company sees “overdue”.</li>
+  <li>Someone sends a reminder to a customer who did exactly what the law says.</li>
+  <li>The real overdue amounts get lost among the holdbacks.</li>
+</ul>
+
+<p><strong>Holdback is money owed but not due yet.</strong> Your aging report should show it in its own column, with its own release date.</p>
+
+<h2 id="the-gst-on-holdback-has-its-own-date">The GST on holdback has its own date</h2>
+
+<p>This is the part that is easy to pay too early. CRA says: “tax is payable on the amount held back on the earlier of the day that the holdback is paid out” and “the day the holdback period expires pursuant to the written agreement or applicable legislation” (<a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/19-1/real-property-gst-hst.html">GST/HST Memorandum 19.1, Real Property, paras 81 to 84</a>).</p>
+
+<p>So on a progress invoice, the GST on the 7.5% held back is not due when you issue the invoice. It is due when the holdback is released or the holdback period ends, whichever is earlier. Two notes:</p>
+
+<ul>
+  <li>This applies to holdbacks under a written construction agreement or required by law.</li>
+  <li>If you actually collect the GST on the holdback early, you remit it for the period you collected it.</li>
+</ul>
+
+<p>On the $400,000 job, the GST on the $30,000 holdback is $1,500. If you remit it with each progress invoice, you lend CRA that money for months.</p>
+
+<h2 id="prompt-payment-the-28-day-rule">Prompt payment: the 28-day rule</h2>
+
+<p>Manitoba added prompt payment rules to the same Act. They apply to contracts and subcontracts <strong>entered into on or after April 1, 2025</strong> (s. 80(1)). For those contracts:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Rule</th>
+      <th>Days</th>
+      <th>Section</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Contractor gives the owner a proper invoice</td>
+      <td>Monthly, unless the contract says otherwise</td>
+      <td>s. 86</td>
+    </tr>
+    <tr>
+      <td>Owner pays the proper invoice</td>
+      <td>Within 28 days</td>
+      <td>s. 90(1)</td>
+    </tr>
+    <tr>
+      <td>Owner disputes with a notice of non-payment</td>
+      <td>Within 14 days of the invoice</td>
+      <td>s. 90(2)</td>
+    </tr>
+    <tr>
+      <td>Contractor pays subcontractors after it is paid</td>
+      <td>Within 7 days</td>
+      <td>s. 92(1)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Source: <a href="https://web2.gov.mb.ca/laws/statutes/ccsm/b091.php">The Builders’ Liens Act</a>. Contracts signed before April 1, 2025 follow the old rules.</p>
+
+<p>Two things follow for your books:</p>
+
+<ol>
+  <li><strong>The date of the proper invoice now matters.</strong> It starts the 28-day clock. The invoice date in your books must be the day you gave it to the owner.</li>
+  <li><strong>A disputed amount is different from a late amount.</strong> If the owner gave a notice of non-payment in time, the disputed part is not late. If no notice came within 14 days, the full amount must be paid within 28 days. A notice holds back only the disputed part; the rest is still due.</li>
+</ol>
+
+<h2 id="how-we-handle-this-for-your-company">How we handle this for your company</h2>
+
+<ul>
+  <li>Each invoice carries its holdback rate: 7.5% under the Manitoba Act, or the rate we set for a BC job or for your contract.</li>
+  <li>Our receivables report keeps holdback, and amounts disputed with a notice given in time, apart from what is due now. Only what is due now can be late.</li>
+  <li>The GST on each holdback is reported when the holdback is released or its period ends, not with the progress invoice.</li>
+  <li>We keep a list of each holdback owed to you, with its release date, so none is forgotten when it comes due.</li>
+</ul>
+
+<h2 id="what-to-do-next">What to do next</h2>
+
+<ol>
+  <li>Add up the holdbacks owed to you today. Write the release date next to each.</li>
+  <li>Check your last GST return. Did it include GST on holdbacks not yet released?</li>
+  <li>For each contract entered into on or after April 1, 2025, note the date you gave each invoice to the owner.</li>
+</ol>
+
+<p>See <a href="/bookkeeping-contractors-winnipeg.html">contractor bookkeeping in Winnipeg</a> for our job costing and WIP reports. The next guide covers Manitoba RST, where your trade decides the tax.</p>]]></content><author><name>Jennifer Flaming</name></author><category term="industries" /><summary type="html"><![CDATA[Manitoba holds back 7.5% of each payment, BC 10%. Why holdback is not overdue, when the GST on it is due, and the new 28-day prompt payment rules.]]></summary></entry><entry><title type="html">How Long to Keep Business Records in Canada | ClearingStation</title><link href="https://www.clearingstation.ca/blog/how-long-to-keep-business-records/" rel="alternate" type="text/html" title="How Long to Keep Business Records in Canada | ClearingStation" /><published>2026-12-15T00:00:00-05:00</published><updated>2026-12-15T00:00:00-05:00</updated><id>https://www.clearingstation.ca/blog/how-long-to-keep-business-records</id><content type="html" xml:base="https://www.clearingstation.ca/blog/how-long-to-keep-business-records/"><![CDATA[<p><strong>CRA’s basic rule is six years from the end of the last tax year the records relate to.</strong> For a business with a December 31 year-end, a receipt from March 2026 belongs to the 2026 tax year, which ends December 31, 2026. So you keep it until the end of 2032. Some records must be kept longer, and a few must be kept forever.</p>
+
+<p>This guide gives CRA’s rules in plain words, with the sources, and shows how we keep each kind.</p>
+
+<h2 id="the-rules">The rules</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Situation</th>
+      <th>Keep for</th>
+      <th>Source</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Normal records (receipts, invoices, statements, ledgers)</td>
+      <td>6 years from the end of the last tax year they relate to</td>
+      <td>IC78-10R5</td>
+    </tr>
+    <tr>
+      <td>A return filed late</td>
+      <td>6 years from the day it was filed</td>
+      <td>IC78-10R5</td>
+    </tr>
+    <tr>
+      <td>A matter under objection or appeal</td>
+      <td>Until the latest of: resolved, time for a further appeal ended, six years ended</td>
+      <td>CRA: How long to keep</td>
+    </tr>
+    <tr>
+      <td>A dissolved corporation</td>
+      <td>2 years from the date of dissolution</td>
+      <td>IC78-10R5</td>
+    </tr>
+    <tr>
+      <td>Long-term property, share registry and similar history</td>
+      <td>Indefinitely</td>
+      <td>CRA: How long to keep (current page)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Sources: <a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic78-10/books-records-retention-destruction.html">CRA: IC78-10R5, Books and records retention</a> and <a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/keeping-records/where-keep-your-records-long-request-permission-destroy-them-early.html">CRA: Where to keep your records, how long, and how to request permission to destroy them early</a>.</p>
+
+<h2 id="the-last-tax-year-they-relate-to">“The last tax year they relate to”</h2>
+
+<p>This phrase moves the date more often than people think.</p>
+
+<ul>
+  <li><strong>A vehicle log for a simplified method.</strong> CRA says to keep the base-year logbook for six years after the last year you use it (<a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/small-businesses-self-employed-income/business-income-tax-reporting/business-expenses/motor-vehicle-expenses.html">CRA: Motor vehicle expenses</a>). If 2026 is your base year and you use it until 2030, you keep the 2026 log until the end of 2036.</li>
+  <li><strong>Equipment you depreciate.</strong> The purchase invoice for a truck bought in 2026 relates to every year you claim depreciation on it, and to the year you sell it.</li>
+  <li><strong>A building or investments.</strong> These are long-term property. CRA now says to keep those records indefinitely.</li>
+</ul>
+
+<h2 id="paper-or-electronic">Paper or electronic</h2>
+
+<p>CRA accepts electronic records, kept “in an electronically readable format” (IC78-10R5). The risk is not the format. The risk is that in eight years nobody knows where the scan is, or the program that opens it is gone.</p>
+
+<h2 id="destroying-early">Destroying early</h2>
+
+<p>You need CRA’s permission to destroy records before their time. You ask with Form T137, Request for Destruction of Records, or in writing.</p>
+
+<h2 id="how-we-keep-your-records">How we keep your records</h2>
+
+<p>When your box of paper comes to us, each document is read, put upright, split from the pages it was scanned with, checked by a bookkeeper and filed. Each document has a class and a keep-until date:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Class</th>
+      <th>What</th>
+      <th>Keep until</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Voucher</td>
+      <td>Receipts, invoices, bank and card statements</td>
+      <td>End of the 6th year after its year</td>
+    </tr>
+    <tr>
+      <td>Books</td>
+      <td>Ledgers, year-end statements</td>
+      <td>End of the 6th year after its year</td>
+    </tr>
+    <tr>
+      <td>Correspondence</td>
+      <td>Letters, including CRA letters</td>
+      <td>End of the 6th year after its year</td>
+    </tr>
+    <tr>
+      <td>Permanent</td>
+      <td>Share history, property purchases, minute book items</td>
+      <td>No end date</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Three rules protect your file:</p>
+
+<ol>
+  <li><strong>Nothing is deleted automatically.</strong> When a document passes its date, it is listed for a person to decide.</li>
+  <li><strong>Evidence cannot be deleted early.</strong> A document behind a booked entry, or one a bank statement was read from, is refused for deletion until its date, and the system says why.</li>
+  <li><strong>A hold stops deletion completely.</strong> During a CRA review the owner (or an administrator) of your account can put documents on hold with the reason. A held document, and each of its pages, cannot be deleted by anyone until the hold is released.</li>
+</ol>
+
+<p>If you want a kind of document kept longer than six years, for example ten, tell us and we mark it permanent. Nothing permanent is ever listed for deletion.</p>
+
+<h2 id="what-to-do-next">What to do next</h2>
+
+<ol>
+  <li>Keep everything from 2020 and later for now. With a December 31 year-end, most records for the 2020 tax year may go after December 31, 2026, unless one of the exceptions above applies.</li>
+  <li>Pull out anything about a building, a vehicle or investments you still own. Those stay.</li>
+  <li>Find your share register and minute book, if you have a corporation.</li>
+</ol>
+
+<p>The next guide in this series explains the different letters CRA sends and what each one means. To have us keep your records, see <a href="/cra-audit-support-winnipeg.html">CRA audit support in Winnipeg</a>.</p>]]></content><author><name>Jennifer Flaming</name></author><category term="cra" /><summary type="html"><![CDATA[CRA's record rules in plain words: six years from the end of the year, longer for late returns and disputes, two years after dissolution, some forever.]]></summary></entry><entry><title type="html">Manitoba RST for Contractors: Your Trade Decides | ClearingStation</title><link href="https://www.clearingstation.ca/blog/manitoba-rst-for-contractors/" rel="alternate" type="text/html" title="Manitoba RST for Contractors: Your Trade Decides | ClearingStation" /><published>2026-12-15T00:00:00-05:00</published><updated>2026-12-15T00:00:00-05:00</updated><id>https://www.clearingstation.ca/blog/manitoba-rst-for-contractors</id><content type="html" xml:base="https://www.clearingstation.ca/blog/manitoba-rst-for-contractors/"><![CDATA[<p><strong>In Manitoba, the trade you are in decides how retail sales tax (RST) works on your jobs.</strong> A framer, roofer or window installer works on real property: they pay 7% RST on the materials and charge no RST to the customer. A plumber, electrician or HVAC contractor works on systems the law calls tangible personal property (TPP): they buy the materials RST-exempt and charge RST on the whole contract, labour included.</p>
+
+<p>Get this backwards and either you pay RST twice or you do not collect it at all, and the audit finds it years later. This guide shows where your work falls, with the Manitoba Finance bulletins as the source.</p>
+
+<h2 id="the-rule-in-one-table">The rule in one table</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>You install</th>
+      <th>It becomes</th>
+      <th>You pay RST on materials?</th>
+      <th>You charge RST to the customer?</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Lumber, drywall, shingles, windows, doors, concrete</td>
+      <td>Real property</td>
+      <td>Yes, on your cost</td>
+      <td>No</td>
+    </tr>
+    <tr>
+      <td>Plumbing, heating, cooling, electrical, telecom systems</td>
+      <td>TPP (M&amp;E systems)</td>
+      <td>No, buy them exempt (you must be registered for RST)</td>
+      <td>Yes, on the total contract price, labour included</td>
+    </tr>
+    <tr>
+      <td>Machinery and equipment</td>
+      <td>TPP</td>
+      <td>No, buy them exempt</td>
+      <td>Yes, on the total contract price</td>
+    </tr>
+    <tr>
+      <td>Supply only, no installation</td>
+      <td>Sold goods</td>
+      <td>No</td>
+      <td>Yes, on the selling price</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The rate is <strong>7%</strong> (<a href="https://www.gov.mb.ca/finance/taxation/taxes/retail.html">Manitoba Finance: Retail sales tax</a>).</p>
+
+<h2 id="real-property-work">Real property work</h2>
+
+<p>Manitoba Finance Bulletin No. 008 says that when a contractor “supplies and installs” materials into real property, “the contractor is the consumer of the materials used. The contractor does not collect RST on the amount charged under the contract, but the contractor is required to pay RST on the purchase price of the materials” (<a href="https://www.gov.mb.ca/finance/taxation/pubs/bulletins/008.pdf">Bulletin No. 008, Installation, Repairs and Improvements to Real Property</a>). The labour to install is not taxable.</p>
+
+<p>The bulletin’s examples: building or painting a house, garage or fence; a concrete or asphalt driveway; doors and windows; eavestroughs, soffits and fascia; footings, basement walls and pilings; placing rebar; landscaping.</p>
+
+<h2 id="me-systems-stay-tpp">M&amp;E systems stay TPP</h2>
+
+<p>This is where Manitoba surprises people. The Act defines certain goods as TPP <strong>even after they are installed in a building</strong>. Bulletin 008 lists “plumbing, heating, cooling, vacuum, electrical, electronic, and telecommunication systems and components (commonly referred to as M&amp;E systems)” and machinery, equipment and apparatus.</p>
+
+<p>For these, the bulletin says the contractor “purchases the materials used in the performance of the contract RST exempt and collects the tax from the customer on the total contract price.” Its list of items that stay TPP includes heating systems, hot water heaters, plumbing fixtures (taps, toilets, showers, tubs), electrical systems, light fixtures in buildings, fire alarm and fire protection systems, and ventilation systems.</p>
+
+<p><strong>Repairs follow the same line.</strong> Bulletin No. 005 says contractors “must collect RST on their labour charge for taxable services to TPP, such as repair, maintenance, installation and testing, even if the service does not require any parts” (<a href="https://www.gov.mb.ca/finance/taxation/pubs/bulletins/005.pdf">Bulletin No. 005, Information for Contractors</a>). A service call to fix a furnace is taxable labour. A service call to fix a door frame is not.</p>
+
+<h2 id="your-own-tools-and-supplies">Your own tools and supplies</h2>
+
+<p>Every contractor pays RST on their own equipment, its repairs and the supplies they use. Bulletin 005 is clear: “Goods for a contractor’s own use are not considered to be resold to the customer, even when itemized as a (taxable) line charge on the invoice to the customer for the supply and install job.” So a “shop supplies” line on your invoice does not let you buy those supplies exempt.</p>
+
+<h2 id="if-you-build-it-in-your-shop">If you build it in your shop</h2>
+
+<p>A cabinet maker or millwork shop that builds goods and installs them into real property pays RST on more than the materials. Bulletin 005 says RST is payable on the cost of materials, the cost of direct labour, and manufacturing overhead at 150% of direct labour or the actual overhead rate, whichever is less. Residential kitchen cabinet makers can instead use 70% of the contract price (excluding GST and the RST paid on materials).</p>
+
+<h2 id="mixed-jobs">Mixed jobs</h2>
+
+<p>A renovation often has both kinds of work: new walls (real property) and a new furnace (TPP). The materials for each go to a different tax treatment, and the invoice must show the TPP part with its RST. One code for “materials” on the whole job cannot get this right.</p>
+
+<h2 id="how-we-handle-this-for-your-company">How we handle this for your company</h2>
+
+<ul>
+  <li>Each of your purchase and sales lines gets a tax treatment by the kind of work, not one default for the whole company.</li>
+  <li>Materials for real property work carry the RST you paid as part of the job’s cost, so your job costing shows the true cost.</li>
+  <li>Materials bought exempt for M&amp;E work are matched to the jobs where you charged RST.</li>
+  <li>We file your RST return from the same lines, so the return and the job costs agree.</li>
+</ul>
+
+<h2 id="what-to-do-next">What to do next</h2>
+
+<ol>
+  <li>Write down which of your jobs are real property work and which are M&amp;E or equipment work.</li>
+  <li>Check three recent invoices for M&amp;E or service work. Did they charge RST on labour?</li>
+  <li>Check whether your supplier charges you RST on materials for M&amp;E jobs. If they do, ask how to buy those exempt.</li>
+</ol>
+
+<p><strong>BC note:</strong> BC’s PST works on a similar idea, but the lines are drawn differently. Read the <a href="https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/pst/charge-collect/pst-real-property-contractors">BC guide for real property contractors</a>.</p>
+
+<p>See <a href="/bookkeeping-contractors-winnipeg.html">contractor bookkeeping in Winnipeg</a>. The next guide covers the real cost of a labour hour.</p>]]></content><author><name>Jennifer Flaming</name></author><category term="industries" /><summary type="html"><![CDATA[A roofer pays RST on materials. An electrician charges RST on the whole job, labour included. How Manitoba's real property and M&E rules work, with sources.]]></summary></entry><entry><title type="html">Your Medical Corporation at 65: What Changes | ClearingStation</title><link href="https://www.clearingstation.ca/blog/medical-corporation-at-65/" rel="alternate" type="text/html" title="Your Medical Corporation at 65: What Changes | ClearingStation" /><published>2026-12-15T00:00:00-05:00</published><updated>2026-12-15T00:00:00-05:00</updated><id>https://www.clearingstation.ca/blog/medical-corporation-at-65</id><content type="html" xml:base="https://www.clearingstation.ca/blog/medical-corporation-at-65/"><![CDATA[<p><strong>Turning 65 changes three tax rules that matter to a physician with a corporation.</strong> Dividends paid to your spouse are treated differently. Pension income splitting opens up. And the clock on your RRSP runs toward 71. None of this happens by itself in your books. Each one needs a decision, and some need paperwork before the year ends.</p>
+
+<p>This guide states what each rule says, with the CRA source. It is not advice for your case. It is the list of questions to bring to your next strategy session.</p>
+
+<h2 id="1-dividends-to-your-spouse-the-tosi-rule-eases">1. Dividends to your spouse: the TOSI rule eases</h2>
+
+<p>Since 2018, dividends that an adult family member receives from a private corporation can be taxed at the top rate. This is the tax on split income (TOSI).</p>
+
+<p>At 65 the rule eases. An amount your spouse receives is excluded from TOSI if it would be an excluded amount for you, and you were at least 65 at the end of the year (<a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40424-federal-tax-on-split-income.html">CRA: Line 40424, tax on split income</a>).</p>
+
+<p>One detail matters for a medical corporation. CRA’s guidance says shares of a professional corporation cannot be “excluded shares” (<a href="https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults.html">CRA: Guidance on the split income rules for adults</a>, Example 3C). So for an MPC, the route is that the dividend would be an excluded amount for you, usually through the “excluded business” test.</p>
+
+<p>What this means in practice:</p>
+
+<ul>
+  <li>The test is your age at the <strong>end of the year</strong>, not the date of the dividend.</li>
+  <li>The amount must have been an excluded amount in <strong>your</strong> hands. If you work in the practice an average of at least 20 hours a week in the year, or did so in any five earlier years, the practice is generally an excluded business for you. Confirm it with your accountant.</li>
+  <li>Your spouse must hold shares that can receive the dividend. Look at the minute book and the share classes before December, not in April.</li>
+</ul>
+
+<h2 id="2-pension-income-splitting">2. Pension income splitting</h2>
+
+<p>At 65, more of your income can be split with your spouse on the tax return. CRA lists eligible pension income. For people 65 or older at the end of the year, it includes “annuity and registered retirement income fund (RRIF), including life income fund payments” (<a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html">CRA: Pension income splitting</a>).</p>
+
+<p>CRA lists Old Age Security and CPP as not eligible, and dividends from your corporation are not on the eligible list. So a RRIF can be split at 65, but a dividend is not split this way. It is paid to the spouse as a shareholder, under the TOSI rule above.</p>
+
+<h2 id="3-rrsp-to-rrif-by-71">3. RRSP to RRIF by 71</h2>
+
+<p>CRA: “In the year you turn 71 years old, you have to choose one of the following options for your RRSPs” (<a href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/rrsp-options-when-you-turn-71/options-your-rrsps.html">CRA: Options for your RRSPs</a>). You withdraw it, transfer it to a RRIF, or buy an annuity. That year is also the last year you can contribute to your own RRSP. A spousal RRSP can still take contributions until the end of the year your spouse turns 71, if you have room.</p>
+
+<p>For an MPC owner this connects to the salary choice. RRSP room comes from salary, not dividends. If you plan to contribute in your last years before 71, the room must come from the salary of the year before. See <a href="/blog/money-in-your-medical-corporation/">how much of your MPC’s money is yours to take</a>.</p>
+
+<h2 id="4-the-money-that-stays-in-the-corporation">4. The money that stays in the corporation</h2>
+
+<p>If you reach 65 with a large balance in the MPC or a holding company, two rules matter more each year:</p>
+
+<ul>
+  <li><strong>Investment income and the small business limit.</strong> Over $50,000 of investment income a year, the small business limit shrinks by $5 for every $1, and it is gone at $150,000 (<a href="https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/budget-2018-equality-growth-strong-middle-class/passive-investment-income/small-business-deduction-rules.html">CRA: Small business deduction rules</a>). If you still practise, this can raise the tax on your practice income.</li>
+  <li><strong>Individual pension plans.</strong> An individual pension plan (IPP) is a defined benefit registered pension plan with fewer than four members, at least one of whom is related to the employer (<a href="https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-pension-plans-glossary.html">CRA: Registered pension plans glossary</a>). Some incorporated professionals use one. It needs an actuary and a plan administrator. We record what the corporation pays into it. We do not sell pension plans.</li>
+</ul>
+
+<h2 id="what-your-books-must-show-by-december">What your books must show by December</h2>
+
+<p>The decisions are yours and your advisers’. The numbers must be ready before the year ends:</p>
+
+<ol>
+  <li>Your age and your spouse’s age at December 31. It sounds simple. It decides which rules apply.</li>
+  <li>The share register: who holds which class.</li>
+  <li>The year’s profit to date, and the tax on it.</li>
+  <li>The corporation’s investment income for this year and last year.</li>
+  <li>The salary paid this year, for next year’s RRSP room.</li>
+</ol>
+
+<h2 id="how-we-handle-this-for-your-mpc">How we handle this for your MPC</h2>
+
+<ul>
+  <li>We keep the minute book items we need for the books (share classes, dividend resolutions) together with the books, not in a drawer.</li>
+  <li>In the fall we prepare these five numbers, so you can decide in December with them in front of you.</li>
+  <li>Your quarterly strategy session in the year you turn 65 covers these rules.</li>
+</ul>
+
+<p>See <a href="/bookkeeping-physicians-winnipeg.html">bookkeeping for physicians in Winnipeg</a>. The next guide covers winding down your corporation and the records that must outlive it.</p>]]></content><author><name>Jennifer Flaming</name></author><category term="industries" /><summary type="html"><![CDATA[At 65 the rules for dividends to your spouse change, pension splitting opens up, and your RRSP clock runs toward 71. What each rule says, with CRA sources.]]></summary></entry></feed>

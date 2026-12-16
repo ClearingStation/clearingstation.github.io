@@ -7,6 +7,8 @@ Blog post layout. Front matter it reads:
   category   - one of the categories in _data/blog_categories.yml
   service    - url of the landing page this post supports (from _data/services.yml or industries.yml)
   faq        - list of {q, a}, shown at the end and sent to Google as FAQ schema
+  series, part - optional: the post is part <part> of a series in _data/series.yml
+  short      - optional {means, we, you}: three lines shown above the post for the reader in a hurry
 {% endcomment %}
 {% assign cat = site.data.blog_categories | where: "key", page.category | first %}
 {% assign svc = site.data.services | where: "url", page.service | first %}
@@ -14,7 +16,8 @@ Blog post layout. Front matter it reads:
 {% assign minutes = content | number_of_words | divided_by: 200 | plus: 1 %}
 
 {% capture crumb %}<a href="{{ '/blog/' | relative_url }}">Blog</a>{% if cat %} &middot; <a href="{{ '/blog/' | relative_url }}#{{ cat.key }}">{{ cat.name }}</a>{% endif %}{% endcapture %}
-{% include sections/page-hero.html eyebrow=crumb title=page.title subtitle=page.description %}
+{% assign heading = page.title | split: " | " | first %}{% comment %}the " | ClearingStation" part is for the browser tab only{% endcomment %}
+{% include sections/page-hero.html eyebrow=crumb title=heading subtitle=page.description %}
 
 <section class="section">
     <div class="container">
@@ -24,7 +27,18 @@ Blog post layout. Front matter it reads:
                 &middot; <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
                 {% if page.last_modified_at %}&middot; Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%B %-d, %Y" }}</time>{% endif %}
                 &middot; {{ minutes }} min read
+                {% assign ser = site.data.series | where: "key", page.series | first %}
+                {% if ser %}{% assign parts = site.posts | where: "series", ser.key %}<br>Part {{ page.part }} of {{ parts.size }} &middot; <a href="{{ '/blog/' | relative_url }}#{{ ser.key }}">{{ ser.name }}</a>{% endif %}
             </div>
+
+            {% if page.short %}
+            <!-- In short: what it means, what we do, what you do. For the owner or spouse who reads only this. -->
+            <aside class="post-short">
+                <p><strong>What it means for you</strong>{{ page.short.means }}</p>
+                <p><strong>What we do</strong>{{ page.short.we }}</p>
+                <p><strong>What you do</strong>{{ page.short.you }}</p>
+            </aside>
+            {% endif %}
 
             {{ content }}
 
@@ -35,6 +49,8 @@ Blog post layout. Front matter it reads:
             <p>{{ f.a }}</p>
             {% endfor %}
             {% endif %}
+
+            {% include post-series.html %}
 
             {% if svc %}
             <!-- The landing page this post supports: the main internal link -->

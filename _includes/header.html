@@ -13,7 +13,7 @@
                         <a href="{{ link.url | relative_url }}"{% if page.nav_active == link.key %} class="active"{% endif %}>{{ link.title }}</a>
                         {% if subs %}
                         <ul class="sub-menu">
-                            {% for sub in subs %}
+                            {% for sub in subs %}{% if sub.extra %}{% continue %}{% endif %}
                             <li><a href="{{ sub.url | relative_url }}"><strong>{{ sub.name }}</strong><span>{{ sub.note }}</span></a></li>
                             {% endfor %}
                             <li><a href="{{ link.url | relative_url }}"><strong>All {{ link.title }} &rarr;</strong></a></li>

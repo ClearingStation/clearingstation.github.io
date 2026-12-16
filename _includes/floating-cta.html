@@ -1,6 +1,11 @@
-<!-- Mobile call bar (phones only): a labelled, full-width tap-to-call at the bottom of every page -->
-{% comment %}Home page: starts hidden, shown by the script in _layouts/default.html once the hero call button scrolls away.{% endcomment %}
-<a href="tel:{{ site.phone_raw }}" class="call-bar{% if page.url == '/' %} is-hidden{% endif %}">
-    {% include icons/phone.html size=22 %}
-    <span><strong>Call Jennifer &middot; {{ site.phone }}</strong><small>She answers {{ site.answer_hours }}</small></span>
-</a>
+<!-- Mobile action bar (phones only): call Jennifer, or leave a number in the lead form.
+     "Leave your number" points to /start.html; the script in _layouts/default.html points it to this page's own
+     form (#lead) when there is one, and hides the bar while that form is on screen. -->
+{% comment %}Home page: starts hidden, shown by the same script once the hero call button scrolls away.{% endcomment %}
+<div class="call-bar{% if page.url == '/' %} is-hidden{% endif %}">
+    <a class="call-bar-call" href="tel:{{ site.phone_raw }}">
+        {% include icons/phone.html size=20 %}
+        <span><strong>Call Jennifer</strong><small>{{ site.phone }}</small></span>
+    </a>
+    <a class="call-bar-form" href="{{ '/start.html' | relative_url }}">Leave your number</a>
+</div>
